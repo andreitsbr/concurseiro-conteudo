@@ -169,11 +169,11 @@ MATERIAS = [
  "Os beneficiários do RGPS são os segurados e os seus dependentes. Os dependentes estão divididos em três classes (art. 16 da Lei nº 8.213/1991).",
  "Classe I: cônjuge, companheiro(a) e filho não emancipado, de qualquer condição, menor de 21 anos ou inválido ou que tenha deficiência intelectual, mental ou grave. Classe II: os pais. Classe III: o irmão não emancipado, menor de 21 anos ou inválido ou com deficiência intelectual, mental ou grave.",
  "A dependência econômica da classe I é presumida. A das demais classes deve ser comprovada. A existência de dependente de uma classe exclui do direito os das classes seguintes.",
- "O enteado e o menor tutelado equiparam-se a filho, mediante declaração do segurado e comprovação da dependência econômica."
+ "O enteado, o menor sob tutela e o menor sob guarda judicial equiparam-se a filho, mediante declaração do segurado e desde que não possuam condições suficientes para o próprio sustento e educação (redação dada pela Lei nº 15.108/2025)."
 ], [
  ("A existência de dependente da classe I exclui do direito às prestações os dependentes das classes II e III.", True, "Correto. Art. 16, § 1º, da Lei nº 8.213/1991."),
  ("A dependência econômica dos pais do segurado é presumida.", False, "Errado. Só é presumida a dependência da classe I. Pais (classe II) precisam comprovar."),
- ("O enteado equipara-se a filho para fins previdenciários, mediante declaração do segurado e comprovação de dependência econômica.", True, "Correto. Art. 16, § 2º, da Lei nº 8.213/1991."),
+ ("O enteado e o menor sob guarda judicial equiparam-se a filho para fins previdenciários, mediante declaração do segurado e desde que não possuam condições suficientes para o próprio sustento e educação.", True, "Correto. Art. 16, § 2º, da Lei nº 8.213/1991, com a redação da Lei nº 15.108/2025, que voltou a incluir o menor sob guarda judicial."),
  ("O filho não emancipado é dependente até completar 24 anos, se estiver cursando ensino superior.", False, "Errado. A Lei nº 8.213/1991 fixa o limite em 21 anos, sem prorrogação por estudo universitário."),
 ]),
 

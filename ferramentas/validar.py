@@ -47,11 +47,43 @@ def validar(caminho):
                     avisos.append(f"{qid}: sem explicação")
                 if len(o) == 5:
                     letras["ABCDE"[q["c"]]] += 1
+    n_leis = 0
+    for lei in pk.get("leis", []):
+        if not lei.get("nome") or not isinstance(lei.get("artigos"), list):
+            erros.append(f"lei inválida: {lei.get('nome')}")
+            continue
+        for art in lei["artigos"]:
+            onde = f"{lei['nome']} > {art.get('ref')}"
+            if art.get("imp") not in ("alta", "media", "baixa"):
+                erros.append(f"{onde}: importância inválida")
+            texto = art.get("texto") or []
+            if not texto:
+                erros.append(f"{onde}: sem texto da lei")
+            for linha in texto:
+                if linha.count("[[") != linha.count("]]"):
+                    erros.append(f"{onde}: grifo [[ ]] aberto e não fechado")
+            if len(art.get("questoes", [])) < 2:
+                avisos.append(f"{onde}: menos de 2 questões de literalidade")
+            for q in art.get("questoes", []):
+                n_leis += 1
+                qid = q.get("id")
+                if not qid or qid in ids:
+                    erros.append(f"{onde}: id ausente ou repetido ({qid})")
+                ids.add(qid)
+                o = q.get("o", [])
+                if not q.get("e") or not isinstance(o, list) or not 2 <= len(o) <= 5 or not isinstance(q.get("c"), int) or not 0 <= q["c"] < len(o):
+                    erros.append(f"{qid}: questão inválida")
+    nomes = [m.get("nome") for m in pk["materias"]]
+    for k, v in (pk.get("pesos") or {}).items():
+        if k not in nomes:
+            erros.append(f"pesos: matéria inexistente '{k}'")
+        if not isinstance(v, (int, float)) or v <= 0:
+            erros.append(f"pesos: valor inválido para '{k}'")
     if total and letras:
         maior = max(letras.values()) / sum(letras.values())
         if maior > 0.35:
             avisos.append(f"gabarito concentrado numa letra ({dict(letras)}); o app embaralha, mas vale equilibrar")
-    return erros, avisos, {"questoes": total, "assuntos": n_assuntos, "materias": len(pk["materias"])}
+    return erros, avisos, {"questoes": total, "assuntos": n_assuntos, "materias": len(pk["materias"]), "questoes_lei_seca": n_leis}
 
 if __name__ == "__main__":
     ok = True

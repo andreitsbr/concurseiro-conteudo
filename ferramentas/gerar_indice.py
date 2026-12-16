@@ -20,6 +20,7 @@ for caminho in sorted(glob.glob(os.path.join(raiz, "pacotes", "*.json"))):
         "atualizado": pk.get("atualizado", ""),
         "questoes": n,
         "assuntos": sum(len(m["assuntos"]) for m in pk["materias"]),
+        "questoes_lei_seca": sum(len(a["questoes"]) for l in pk.get("leis", []) for a in l["artigos"]),
         "arquivo": "pacotes/" + os.path.basename(caminho),
         "tamanho_kb": round(os.path.getsize(caminho) / 1024),
     })

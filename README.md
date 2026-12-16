@@ -15,7 +15,7 @@ Para atualizar um concurso (apostila nova, mais questões, correções), edite o
 
 | Concurso | Base | Questões | Fonte do conteúdo |
 | --- | --- | --- | --- |
-| INSS — Técnico do Seguro Social | Edital nº 1/2022 (Cebraspe) | 255, Certo ou Errado | `fontes/inss/` |
+| INSS — Técnico do Seguro Social | Edital nº 1/2022 (Cebraspe) | 255 + 97 de lei seca (34 artigos), Certo ou Errado | `fontes/inss/` |
 
 Os pacotes gerados a partir de um edital ou apostila ficam com a fonte editável em `fontes/<concurso>/`. O passo a passo completo para criar ou atualizar um concurso está em [`CLAUDE.md`](CLAUDE.md): é o roteiro que o Claude segue no app de computador ou no Claude Code.
 

@@ -15,6 +15,17 @@ A pasta precisa ter:
         ]),
       ]
 
+Opcional em meta.py:
+  PESOS = {"Nome da matéria": itens na prova, ...}  -> o ciclo de estudos do app divide o tempo por esse peso
+  PESOS_NOTA = "de onde veio o peso"                  -> aparece para o aluno
+  LEIS = "leis"                                       -> módulo com a lei seca grifada (lista LEIS):
+      LEIS = [
+        ("Lei nº 8.213/1991 · Benefícios", "url do Planalto", [
+          ("Art. 15", "alta", "nota curta", ["linha do texto com [[trecho grifado]]", ...], [questões]),
+        ]),
+      ]
+      importância: "alta" (cai muito), "media" (cai às vezes) ou "baixa" (leitura de apoio)
+
 Os ids das questões são formados por prefixo + matéria + assunto + posição. Para não
 apagar o progresso dos alunos: nunca renomeie matérias ou assuntos já publicados e
 acrescente questões novas sempre no FIM da lista do assunto.
@@ -50,18 +61,40 @@ def gerar(pasta):
                 qs = [questao(f"{base}-{i:02d}", item) for i, item in enumerate(questoes, 1)]
                 lista.append({"nome": nome_a, "texto": texto, "questoes": qs})
             materias.append({"nome": nome_m, "assuntos": lista})
+    leis = []
+    if getattr(meta, "LEIS", None):
+        for nome_l, url, artigos in importlib.import_module(meta.LEIS).LEIS:
+            arts = []
+            for ref, imp, nota, texto, questoes in artigos:
+                if imp not in ("alta", "media", "baixa"):
+                    raise ValueError(f"{nome_l} {ref}: importância deve ser alta, media ou baixa")
+                base = f"{prefixo}-lei-{slug(nome_l, 14)}-{slug(ref, 24)}"
+                qs = [questao(f"{base}-{i:02d}", item) for i, item in enumerate(questoes, 1)]
+                arts.append({"ref": ref, "imp": imp, "nota": nota, "texto": texto, "questoes": qs})
+            leis.append({"nome": nome_l, "fonte": url, "artigos": arts})
     pacote = {
         "id": meta.ID, "nome": meta.NOME, "banca": meta.BANCA, "descricao": meta.DESCRICAO,
         "versao": meta.VERSAO, "atualizado": datetime.date.today().isoformat(),
         "fonte": meta.FONTE, "materias": materias,
     }
+    if getattr(meta, "PESOS", None):
+        nomes = [m["nome"] for m in materias]
+        for k in meta.PESOS:
+            if k not in nomes:
+                raise ValueError(f"PESOS: a matéria '{k}' não existe no pacote")
+        pacote["pesos"] = meta.PESOS
+        pacote["pesos_nota"] = getattr(meta, "PESOS_NOTA", "")
+    if leis:
+        pacote["leis"] = leis
     raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     destino = os.path.join(raiz, "pacotes", meta.ID + ".json")
     with open(destino, "w", encoding="utf-8") as f:
         json.dump(pacote, f, ensure_ascii=False, indent=1)
     n = sum(len(a["questoes"]) for m in materias for a in m["assuntos"])
     print(f"pacotes/{meta.ID}.json: versão {meta.VERSAO}, {len(materias)} matérias, "
-          f"{sum(len(m['assuntos']) for m in materias)} assuntos, {n} questões")
+          f"{sum(len(m['assuntos']) for m in materias)} assuntos, {n} questões"
+          + (f", lei seca: {sum(len(l['artigos']) for l in leis)} artigos e "
+             f"{sum(len(a['questoes']) for l in leis for a in l['artigos'])} questões" if leis else ""))
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:

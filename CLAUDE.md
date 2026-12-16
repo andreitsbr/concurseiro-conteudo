@@ -54,6 +54,21 @@ Formato de cada item da lista de questões:
 ("Enunciado?", ["Alt. A", "Alt. B", "Alt. C", "Alt. D", "Alt. E"], 3, "Explicação.")  # múltipla escolha, índice 3 = D
 ```
 
+## 4-A. Peso das matérias (ciclo de estudos)
+
+Em `meta.py`, preencha `PESOS` com o número de itens (ou pontos) de cada matéria na prova, usando o nome exato da matéria. O app divide o tempo do ciclo de estudos por esse peso. Se o edital só der o total por bloco (ex.: 50 itens de básicos), reparta por igual dentro do bloco e diga isso em `PESOS_NOTA`, que aparece para o aluno.
+
+## 4-B. Lei seca grifada (concursos com legislação)
+
+Em `meta.py`, ponha `LEIS = "leis"` e crie `fontes/<id>/leis.py` com a lista `LEIS` (formato em `ferramentas/gerar_pacote.py`). Use `fontes/inss/leis.py` como modelo.
+
+- **Texto literal e vigente.** Copie o texto oficial do Planalto, sem os trechos revogados (riscados) e sem as notas "(Redação dada pela...)". `ferramentas/leis.py` extrai o texto vigente de um artigo a partir das capturas do Planalto publicadas em `github.com/Licitei/leis` (`raw.githubusercontent.com/Licitei/leis/main/federal/br-federal-lei-AAAA-MM-DD-NUMERO.md`). Confira a data da captura.
+- Escolha os artigos que mais caem e, em cada um, só os dispositivos cobrados. Não altere uma palavra do texto da lei.
+- **Grifo:** marque entre `[[ ]]` os prazos, números, exceções e palavras que a banca costuma trocar. Pouco grifo por artigo: se tudo estiver grifado, nada está.
+- **Importância:** `alta` (cai muito), `media` (cai às vezes), `baixa` (leitura de apoio). Escreva uma `nota` de uma linha dizendo o que decorar.
+- **Questões de literalidade:** de 2 a 7 por artigo, no estilo da banca: a certa repete a lei; a errada troca um prazo, uma palavra ou uma exceção. Equilibre Certo e Errado e cite o artigo na explicação.
+- Confira se as questões das matérias continuam de acordo com a redação atual da lei. Se a lei mudou, corrija a questão no mesmo lugar.
+
 ## 5. Gere, valide e confira
 
 ```bash
@@ -94,6 +109,7 @@ Na próxima vez que o aluno abrir a tela de concursos no app, o concurso novo ap
 ## 8. Ao terminar, responda ao usuário com
 
 - O concurso, a base usada (edital ou apostila, com número e data) e o formato das questões.
+- Se houver lei seca: quantos artigos e questões de literalidade, e a data do texto legal usado.
 - Quantas matérias, assuntos e questões entraram e a versão publicada.
 - O que ficou de fora ou precisa de revisão humana, sendo honesto sobre trechos em que você não teve certeza.
 - Como baixar no app: toque no nome do concurso no topo da trilha e escolha "Baixar e estudar".
