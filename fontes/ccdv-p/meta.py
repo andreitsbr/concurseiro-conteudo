@@ -1,0 +1,23 @@
+ID = "ccdv-p"
+NOME = "CCDV-P — Claude Certified Developer Professional"
+BANCA = "Anthropic · Pearson"
+DESCRICAO = ("Preparação bilíngue (inglês e português) para a certificação Claude Certified Developer – Professional "
+             "(CCDV-P), guia do exame v1.0 de novembro de 2026: operar sistemas com Claude em produção, em escala.")
+VERSAO = 1
+FONTE = ("Domínios e pesos do CCDV-P Exam Guide v1.0 (nov/2026), conforme resumos públicos do guia; fatos da API "
+         "conferidos na documentação oficial (docs.claude.com / platform.claude.com) em 16/12/2026.")
+MODULOS = ["agentes_producao", "observabilidade_avaliacao", "custo_seguranca_frota"]
+IDIOMAS = ["en", "pt"]
+
+# Peso oficial de cada domínio na prova (%). O ciclo de estudos divide o tempo por esse peso.
+PESOS = {
+    "Advanced Agent Architecture and Orchestration": 17,
+    "Production Integration, Reliability, and Knowledge Grounding": 20,
+    "Observability and Production Monitoring": 12,
+    "Advanced Debugging and Incident Response": 10,
+    "Evaluation Engineering and Quality Assurance": 12,
+    "Cost and Latency Optimization at Scale": 8,
+    "Runtime Guardrails and Production Security": 11,
+    "Agent Fleet Operations for Software Delivery": 10,
+}
+PESOS_NOTA = "Pesos oficiais dos 8 domínios do guia do exame CCDV-P v1.0 (60 questões pontuadas, 120 minutos, nota mínima 720 de 1000)."

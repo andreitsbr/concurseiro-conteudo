@@ -45,7 +45,13 @@ def validar(caminho):
                     erros.append(f"{qid}: alternativas repetidas")
                 if not q.get("x"):
                     avisos.append(f"{qid}: sem explicação")
-                if len(o) == 5:
+                if "e_en" in q:
+                    oe = q.get("o_en", [])
+                    if not q["e_en"] or len(oe) != len(o) or not q.get("x_en"):
+                        erros.append(f"{qid}: versão em inglês incompleta")
+                    if len(set(oe)) != len(oe):
+                        erros.append(f"{qid}: alternativas repetidas em inglês")
+                if len(o) >= 4:
                     letras["ABCDE"[q["c"]]] += 1
     n_leis = 0
     for lei in pk.get("leis", []):

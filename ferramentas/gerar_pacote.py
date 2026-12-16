@@ -26,6 +26,11 @@ Opcional em meta.py:
       ]
       importância: "alta" (cai muito), "media" (cai às vezes) ou "baixa" (leitura de apoio)
 
+Bilíngue (prova em inglês), com IDIOMAS = ["en", "pt"] em meta.py:
+  texto do assunto: [("parágrafo em inglês", "parágrafo em português"), ...]
+  questão: (("enunciado EN", "enunciado PT"), [("A EN", "A PT"), ("B EN", "B PT"), ...], índice_correta, ("explicação EN", "explicação PT"))
+  O app mostra inglês, português ou os dois, conforme o aluno escolher.
+
 Os ids das questões são formados por prefixo + matéria + assunto + posição. Para não
 apagar o progresso dos alunos: nunca renomeie matérias ou assuntos já publicados e
 acrescente questões novas sempre no FIM da lista do assunto.
@@ -36,7 +41,22 @@ def slug(t, n):
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:n].strip("-")
 
+def _bi(v, onde):
+    """Separa um texto bilíngue (inglês, português) em (pt, en). Texto simples volta como (texto, None)."""
+    if isinstance(v, tuple):
+        if len(v) != 2 or not all(isinstance(x, str) and x.strip() for x in v):
+            raise ValueError(f"{onde}: texto bilíngue deve ser (\"inglês\", \"português\")")
+        return v[1], v[0]
+    return v, None
+
 def questao(qid, item):
+    if len(item) == 4 and isinstance(item[0], tuple):
+        # Bilíngue: (("EN", "PT"), [("A en", "A pt"), ...], correta, ("expl EN", "expl PT"))
+        e_pt, e_en = _bi(item[0], qid)
+        alts = [_bi(a, qid) for a in item[1]]
+        x_pt, x_en = _bi(item[3], qid)
+        return {"id": qid, "e": e_pt, "o": [a[0] for a in alts], "c": item[2], "x": x_pt,
+                "e_en": e_en, "o_en": [a[1] for a in alts], "x_en": x_en}
     if len(item) == 3:
         enunciado, certo, explicacao = item
         if not isinstance(certo, bool):
@@ -59,7 +79,11 @@ def gerar(pasta):
             for nome_a, texto, questoes in assuntos:
                 base = f"{prefixo}-{slug(nome_m, 14)}-{slug(nome_a, 24)}"
                 qs = [questao(f"{base}-{i:02d}", item) for i, item in enumerate(questoes, 1)]
-                lista.append({"nome": nome_a, "texto": texto, "questoes": qs})
+                pares = [_bi(t, nome_a) for t in texto]
+                ass = {"nome": nome_a, "texto": [p[0] for p in pares], "questoes": qs}
+                if any(p[1] for p in pares):
+                    ass["texto_en"] = [p[1] or p[0] for p in pares]
+                lista.append(ass)
             materias.append({"nome": nome_m, "assuntos": lista})
     leis = []
     if getattr(meta, "LEIS", None):
@@ -86,6 +110,8 @@ def gerar(pasta):
         pacote["pesos_nota"] = getattr(meta, "PESOS_NOTA", "")
     if leis:
         pacote["leis"] = leis
+    if getattr(meta, "IDIOMAS", None):
+        pacote["idiomas"] = meta.IDIOMAS
     raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     destino = os.path.join(raiz, "pacotes", meta.ID + ".json")
     with open(destino, "w", encoding="utf-8") as f:
