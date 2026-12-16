@@ -11,6 +11,14 @@ Pacotes de questões e textos de estudo baixados pelo app [Concurseiro IA](https
 
 Para atualizar um concurso (apostila nova, mais questões, correções), edite o pacote e **aumente o campo `versao`**.
 
+## Concursos publicados
+
+| Concurso | Base | Questões | Fonte do conteúdo |
+| --- | --- | --- | --- |
+| INSS — Técnico do Seguro Social | Edital nº 1/2022 (Cebraspe) | 255, Certo ou Errado | `fontes/inss/` |
+
+Os pacotes gerados a partir de um edital ou apostila ficam com a fonte editável em `fontes/<concurso>/`. Para atualizar, edite a fonte, aumente `VERSAO` no `gerar.py`, rode o gerador, o validador e o `gerar_indice.py`.
+
 ## Formato do pacote
 
 ```json

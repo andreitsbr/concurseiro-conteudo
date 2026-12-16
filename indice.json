@@ -1,4 +1,17 @@
 {
   "atualizado": "2026-12-16",
-  "pacotes": []
+  "pacotes": [
+    {
+      "id": "inss",
+      "nome": "INSS — Técnico do Seguro Social",
+      "banca": "Cebraspe",
+      "descricao": "Baseado no edital do último concurso (Edital nº 1/2022). Questões no formato Certo ou Errado, como na prova da Cebraspe.",
+      "versao": 1,
+      "atualizado": "2026-12-16",
+      "questoes": 255,
+      "assuntos": 58,
+      "arquivo": "pacotes/inss.json",
+      "tamanho_kb": 155
+    }
+  ]
 }

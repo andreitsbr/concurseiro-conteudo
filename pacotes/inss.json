@@ -1,0 +1,3259 @@
+{
+ "id": "inss",
+ "nome": "INSS — Técnico do Seguro Social",
+ "banca": "Cebraspe",
+ "descricao": "Baseado no edital do último concurso (Edital nº 1/2022). Questões no formato Certo ou Errado, como na prova da Cebraspe.",
+ "versao": 1,
+ "atualizado": "2026-12-16",
+ "fonte": "Conteúdo programático do Edital nº 1 – INSS, de 12/9/2022 (Técnico do Seguro Social)",
+ "materias": [
+  {
+   "nome": "Língua Portuguesa",
+   "assuntos": [
+    {
+     "nome": "Compreensão e tipologia textual",
+     "texto": [
+      "Compreender é identificar o que o texto diz de forma explícita. Interpretar é tirar conclusões a partir do que está escrito, sem extrapolar (acrescentar ideias que o texto não sustenta), reduzir (ignorar partes relevantes) ou contradizer o autor.",
+      "Tipos textuais: narrativo (conta fatos em sequência, com personagens, tempo e espaço), descritivo (caracteriza seres e lugares), dissertativo-argumentativo (defende um ponto de vista com argumentos), expositivo (explica um tema sem defender opinião) e injuntivo (orienta o leitor a agir, como manuais e receitas).",
+      "Na Cebraspe, desconfie de afirmações absolutas (sempre, nunca, somente) que o texto não autoriza e de paráfrases que mudam o sentido original."
+     ],
+     "questoes": [
+      {
+       "id": "inss-lingua-portugu-compreensao-e-tipologia-01",
+       "e": "Um manual de instruções que orienta o leitor a executar procedimentos é exemplo de texto injuntivo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O texto injuntivo (ou instrucional) orienta o leitor a agir."
+      },
+      {
+       "id": "inss-lingua-portugu-compreensao-e-tipologia-02",
+       "e": "Interpretar um texto corretamente permite acrescentar ideias que o autor não mencionou, desde que sejam verdadeiras.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Acrescentar ideias não autorizadas pelo texto é extrapolação, um erro de interpretação."
+      },
+      {
+       "id": "inss-lingua-portugu-compreensao-e-tipologia-03",
+       "e": "O texto dissertativo-argumentativo caracteriza-se pela defesa de um ponto de vista por meio de argumentos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Essa é a marca do texto argumentativo."
+      },
+      {
+       "id": "inss-lingua-portugu-compreensao-e-tipologia-04",
+       "e": "O texto expositivo tem como objetivo principal convencer o leitor de uma opinião.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O expositivo explica um tema; quem busca convencer é o texto argumentativo."
+      }
+     ]
+    },
+    {
+     "nome": "Ortografia e acentuação",
+     "texto": [
+      "Acentuação: oxítonas terminadas em a, e, o, em, ens são acentuadas (sofá, você, avô, também). Paroxítonas terminadas em l, n, r, x, ps, i, us, um, ão, ditongo são acentuadas (fácil, hífen, caráter, órgão). Todas as proparoxítonas são acentuadas.",
+      "Pelo Acordo Ortográfico, perderam o acento os ditongos abertos ei e oi nas paroxítonas (ideia, assembleia, heroico) e as palavras com oo e ee (voo, leem, creem). O trema foi abolido, exceto em nomes estrangeiros.",
+      "Porquês: por que (perguntas e = pelo qual), por quê (fim de frase), porque (explicação, = pois) e porquê (substantivo, = o motivo).",
+      "Mal × mau: mal é o contrário de bem; mau é o contrário de bom. A fim de indica finalidade; afim significa semelhante."
+     ],
+     "questoes": [
+      {
+       "id": "inss-lingua-portugu-ortografia-e-acentuacao-01",
+       "e": "Após o Acordo Ortográfico, as palavras \"ideia\" e \"assembleia\" deixaram de ser acentuadas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Caiu o acento dos ditongos abertos ei nas paroxítonas."
+      },
+      {
+       "id": "inss-lingua-portugu-ortografia-e-acentuacao-02",
+       "e": "A palavra \"herói\" perdeu o acento com o Acordo Ortográfico, assim como \"heroico\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. \"Herói\" é oxítona e mantém o acento. Só as paroxítonas (heroico) perderam."
+      },
+      {
+       "id": "inss-lingua-portugu-ortografia-e-acentuacao-03",
+       "e": "Na frase \"O segurado não compareceu porque estava internado\", o termo \"porque\" introduz uma explicação e está corretamente grafado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. \"Porque\" (junto e sem acento) equivale a \"pois\"."
+      },
+      {
+       "id": "inss-lingua-portugu-ortografia-e-acentuacao-04",
+       "e": "Em \"O servidor agiu de mau modo\", a palavra \"mau\" deveria ser substituída por \"mal\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. \"Mau\" é adjetivo e acompanha o substantivo \"modo\" (o contrário de \"bom modo\")."
+      }
+     ]
+    },
+    {
+     "nome": "Concordância verbal e nominal",
+     "texto": [
+      "O verbo concorda com o sujeito em número e pessoa. Sujeito composto anteposto leva o verbo ao plural. Com núcleos ligados por \"ou\" com ideia de exclusão, o verbo pode ficar no singular.",
+      "O verbo \"haver\" no sentido de existir ou ocorrer e o verbo \"fazer\" indicando tempo decorrido são impessoais e ficam no singular, inclusive em locuções verbais (deve haver, vai fazer).",
+      "Com a partícula apassivadora (verbo transitivo direto + se), o verbo concorda com o sujeito: \"Concederam-se os benefícios\". Com verbo que exige preposição, o \"se\" indetermina o sujeito e o verbo fica no singular: \"Precisa-se de servidores\".",
+      "Concordância nominal: o adjetivo concorda com o substantivo. \"Anexo\", \"incluso\", \"obrigado\" e \"mesmo\" variam (as cópias anexas). \"Menos\" e \"alerta\" não variam. \"É proibido entrada\", mas \"É proibida a entrada\" (com artigo, há concordância)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-lingua-portugu-concordancia-verbal-e-no-01",
+       "e": "Na frase \"Haviam muitos segurados aguardando atendimento\", a concordância verbal está correta.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. \"Haver\" no sentido de existir é impessoal: \"Havia muitos segurados\"."
+      },
+      {
+       "id": "inss-lingua-portugu-concordancia-verbal-e-no-02",
+       "e": "Em \"Analisaram-se os requerimentos\", o verbo está corretamente no plural, pois concorda com o sujeito \"os requerimentos\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Há voz passiva sintética: os requerimentos foram analisados."
+      },
+      {
+       "id": "inss-lingua-portugu-concordancia-verbal-e-no-03",
+       "e": "A frase \"Seguem anexo as cópias dos documentos\" está de acordo com a norma-padrão.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. \"Anexo\" é adjetivo e concorda com o substantivo: \"Seguem anexas as cópias\"."
+      },
+      {
+       "id": "inss-lingua-portugu-concordancia-verbal-e-no-04",
+       "e": "Em \"Faz cinco anos que o benefício foi concedido\", o verbo \"fazer\" está corretamente empregado no singular.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. \"Fazer\" indicando tempo decorrido é impessoal."
+      },
+      {
+       "id": "inss-lingua-portugu-concordancia-verbal-e-no-05",
+       "e": "Na frase \"Precisam-se de mais servidores no INSS\", a concordância está correta.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Com verbo que exige preposição, o \"se\" indetermina o sujeito e o verbo fica no singular: \"Precisa-se de mais servidores\"."
+      }
+     ]
+    },
+    {
+     "nome": "Regência e crase",
+     "texto": [
+      "Regência é a relação entre um termo e seu complemento. Exemplos cobrados: assistir (ver) pede \"a\"; assistir (ajudar) não pede preposição; aspirar (desejar) pede \"a\"; visar (ter como objetivo) pede \"a\"; obedecer pede \"a\"; preferir pede \"a\" (prefiro isto a aquilo); implicar (acarretar) não pede preposição; chegar e ir pedem \"a\" (cheguei ao INSS).",
+      "Crase é a fusão da preposição \"a\" com o artigo \"a\". Ocorre quando a palavra regente exige \"a\" e a palavra seguinte é feminina e aceita artigo. Teste: troque por uma palavra masculina; se aparecer \"ao\", há crase.",
+      "Não há crase antes de verbo, de palavra masculina, de pronomes pessoais e de tratamento (exceto senhora, senhorita, dona), em expressões com palavras repetidas (cara a cara) e antes de \"uma\" indeterminada.",
+      "A crase é obrigatória em locuções adverbiais femininas (às vezes, à noite, à medida que) e antes de horas determinadas (às 10 horas)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-lingua-portugu-regencia-e-crase-01",
+       "e": "Na frase \"O segurado assistiu à audiência de conciliação\", o emprego do acento grave está correto.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. \"Assistir\" no sentido de ver pede \"a\", e \"audiência\" aceita artigo."
+      },
+      {
+       "id": "inss-lingua-portugu-regencia-e-crase-02",
+       "e": "Em \"O atendimento começa à partir das 8 horas\", o acento grave está corretamente empregado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Não há crase antes de verbo (\"partir\"). O correto é \"a partir das 8 horas\"."
+      },
+      {
+       "id": "inss-lingua-portugu-regencia-e-crase-03",
+       "e": "A frase \"A decisão implica em novos gastos\" segue a regência prevista na norma-padrão.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. \"Implicar\" no sentido de acarretar é transitivo direto: \"implica novos gastos\"."
+      },
+      {
+       "id": "inss-lingua-portugu-regencia-e-crase-04",
+       "e": "Na frase \"O servidor dirigiu-se a Vossa Senhoria\", não deve ocorrer crase.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Não há crase antes de pronomes de tratamento como Vossa Senhoria."
+      },
+      {
+       "id": "inss-lingua-portugu-regencia-e-crase-05",
+       "e": "Em \"O programa visa à redução das filas\", o uso do acento grave é adequado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. \"Visar\" no sentido de ter como objetivo pede a preposição \"a\"."
+      }
+     ]
+    },
+    {
+     "nome": "Pontuação",
+     "texto": [
+      "Não se separa por vírgula o sujeito do verbo, nem o verbo de seus complementos, nem o nome de seu complemento.",
+      "Usa-se vírgula para: isolar o vocativo, o aposto explicativo e expressões explicativas (isto é, ou seja, por exemplo); separar o adjunto adverbial deslocado (obrigatória se longo, facultativa se curto); separar orações coordenadas assindéticas e as introduzidas por mas, porém, contudo; isolar orações adjetivas explicativas.",
+      "Oração adjetiva restritiva não leva vírgula: \"Os segurados que apresentaram documentos foram atendidos\" (só alguns). Com vírgulas, ela vira explicativa e muda o sentido: \"Os segurados, que apresentaram documentos, foram atendidos\" (todos apresentaram).",
+      "Dois-pontos introduzem enumeração, explicação ou citação. Ponto e vírgula separa itens de enumeração e orações longas que já contêm vírgulas."
+     ],
+     "questoes": [
+      {
+       "id": "inss-lingua-portugu-pontuacao-01",
+       "e": "Na frase \"Os servidores do INSS, analisaram os processos\", a vírgula está corretamente empregada.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Não se separa o sujeito (\"Os servidores do INSS\") do verbo (\"analisaram\")."
+      },
+      {
+       "id": "inss-lingua-portugu-pontuacao-02",
+       "e": "A inserção de vírgulas antes e depois da oração \"que trabalham no INSS\" em \"Os servidores que trabalham no INSS receberam treinamento\" alteraria o sentido do período.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Sem vírgulas, a oração é restritiva (só alguns servidores); com vírgulas, passa a ser explicativa (todos os servidores trabalham no INSS)."
+      },
+      {
+       "id": "inss-lingua-portugu-pontuacao-03",
+       "e": "O vocativo deve ser isolado por vírgula.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Exemplo: \"Senhor diretor, solicito providências\"."
+      },
+      {
+       "id": "inss-lingua-portugu-pontuacao-04",
+       "e": "Em \"Ontem o sistema ficou fora do ar\", a ausência de vírgula após \"Ontem\" constitui erro gramatical.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Com adjunto adverbial curto deslocado, a vírgula é facultativa."
+      }
+     ]
+    },
+    {
+     "nome": "Significação das palavras e reescrita",
+     "texto": [
+      "Sinônimos têm sentido semelhante; antônimos, sentido oposto. Parônimos são palavras parecidas na grafia e na pronúncia, mas com sentidos diferentes: ratificar (confirmar) × retificar (corrigir); eminente (ilustre) × iminente (prestes a acontecer); infringir (violar) × infligir (aplicar pena); deferir (conceder) × diferir (adiar ou divergir).",
+      "Homônimos têm a mesma pronúncia ou grafia e sentidos diferentes: cessão (ato de ceder), sessão (reunião) e seção (divisão).",
+      "Na reescrita de trechos, a Cebraspe pergunta se a nova versão mantém a correção gramatical e o sentido original. Avalie as duas coisas separadamente: uma reescrita pode estar correta e mudar o sentido.",
+      "Conectivos: mas, porém, contudo, todavia, no entanto (adversidade); pois, porque, visto que (causa ou explicação); portanto, logo, por conseguinte (conclusão); embora, ainda que, mesmo que (concessão)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-lingua-portugu-significacao-das-palavra-01",
+       "e": "O verbo \"deferir\" significa conceder, atender um pedido, enquanto \"diferir\" pode significar adiar.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. São parônimos: deferir um requerimento é atendê-lo."
+      },
+      {
+       "id": "inss-lingua-portugu-significacao-das-palavra-02",
+       "e": "\"O servidor retificou a informação\" significa que o servidor confirmou a informação.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Retificar é corrigir. Confirmar é ratificar."
+      },
+      {
+       "id": "inss-lingua-portugu-significacao-das-palavra-03",
+       "e": "A substituição de \"porém\" por \"contudo\" em \"O pedido foi feito; porém, faltavam documentos\" mantém o sentido original.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Ambas são conjunções adversativas."
+      },
+      {
+       "id": "inss-lingua-portugu-significacao-das-palavra-04",
+       "e": "A substituição de \"embora\" por \"porque\" em \"Embora tenha contribuído, não obteve o benefício\" mantém o sentido do período.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. \"Embora\" indica concessão; \"porque\" indica causa. O sentido muda."
+      },
+      {
+       "id": "inss-lingua-portugu-significacao-das-palavra-05",
+       "e": "A palavra \"sessão\" refere-se ao ato de ceder algo, como na cessão de direitos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O ato de ceder é \"cessão\". \"Sessão\" é reunião ou espetáculo."
+      }
+     ]
+    },
+    {
+     "nome": "Redação oficial",
+     "texto": [
+      "A redação oficial segue o Manual de Redação da Presidência da República (3ª edição, 2018). Atributos: clareza, precisão, objetividade, concisão, coesão, coerência, impessoalidade, formalidade, padronização e uso da norma-padrão.",
+      "A 3ª edição unificou as comunicações no padrão ofício: o aviso e o memorando deixaram de ser tipos distintos, e todos passaram a se chamar ofício.",
+      "Pronomes de tratamento: Vossa Excelência para altas autoridades (Presidente, ministros, parlamentares, juízes); Vossa Senhoria para as demais autoridades e particulares. O vocativo \"Excelentíssimo Senhor\" é reservado aos chefes de Poder. Foram abolidos \"Digníssimo\" e \"Ilustríssimo\". O verbo e os pronomes concordam na 3ª pessoa: \"Vossa Excelência sabe que seu pedido...\".",
+      "Fechos: \"Respeitosamente\" para autoridades de hierarquia superior (inclusive o Presidente da República); \"Atenciosamente\" para autoridades de mesma hierarquia ou de hierarquia inferior."
+     ],
+     "questoes": [
+      {
+       "id": "inss-lingua-portugu-redacao-oficial-01",
+       "e": "Pelo Manual de Redação da Presidência da República, o fecho \"Respeitosamente\" é empregado para autoridades de hierarquia superior.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Para mesma hierarquia ou inferior, usa-se \"Atenciosamente\"."
+      },
+      {
+       "id": "inss-lingua-portugu-redacao-oficial-02",
+       "e": "O vocativo \"Excelentíssimo Senhor\" deve ser empregado para qualquer autoridade tratada por Vossa Excelência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. \"Excelentíssimo Senhor\" é reservado aos chefes de Poder. As demais autoridades recebem \"Senhor\" seguido do cargo."
+      },
+      {
+       "id": "inss-lingua-portugu-redacao-oficial-03",
+       "e": "Em comunicações oficiais, a forma correta é \"Vossa Excelência sabe que vossa decisão é importante\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Os pronomes de tratamento levam verbos e possessivos na 3ª pessoa: \"Vossa Excelência sabe que sua decisão...\"."
+      },
+      {
+       "id": "inss-lingua-portugu-redacao-oficial-04",
+       "e": "Na 3ª edição do Manual de Redação, o aviso e o memorando foram unificados no padrão ofício.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Todas essas comunicações passaram a se chamar ofício."
+      },
+      {
+       "id": "inss-lingua-portugu-redacao-oficial-05",
+       "e": "A impessoalidade é um dos atributos da redação oficial.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O texto oficial deve evitar impressões pessoais de quem o escreve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Ética no Serviço Público",
+   "assuntos": [
+    {
+     "nome": "Código de Ética do Servidor (Decreto nº 1.171/1994)",
+     "texto": [
+      "O Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal foi aprovado pelo Decreto nº 1.171/1994. Ele é dividido em regras deontológicas, principais deveres, vedações e regras sobre as Comissões de Ética.",
+      "Regras deontológicas: a dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais são primados maiores que devem nortear o servidor. O servidor deve decidir não somente entre o legal e o ilegal, o justo e o injusto, mas principalmente entre o honesto e o desonesto. A moralidade da administração não se limita à distinção entre o bem e o mal.",
+      "Deveres, entre outros: desempenhar com rapidez e rendimento as atribuições; ser cortês e atencioso com os usuários; ser assíduo e frequente; abster-se de exercer a função com finalidade estranha ao interesse público; apresentar-se ao trabalho com vestimentas adequadas.",
+      "Vedações, entre outras: usar o cargo para obter favorecimento para si ou para outrem; prejudicar deliberadamente a reputação de colegas ou usuários; ser conivente com erro ou infração ao Código; receber presente, gratificação ou vantagem de qualquer espécie para o cumprimento da sua função; retirar documentos da repartição sem autorização; apresentar-se embriagado habitualmente.",
+      "Para fins do Código, servidor público é todo aquele que, por força de lei, contrato ou qualquer ato jurídico, preste serviços de natureza permanente, temporária ou excepcional, ainda que sem retribuição financeira, ligado direta ou indiretamente a qualquer órgão do poder estatal."
+     ],
+     "questoes": [
+      {
+       "id": "inss-etica-no-servi-codigo-de-etica-do-servi-01",
+       "e": "O conceito de servidor público do Código de Ética abrange quem presta serviço temporário ou excepcional, ainda que sem retribuição financeira.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É o conceito amplo do inciso XXIV do Código."
+      },
+      {
+       "id": "inss-etica-no-servi-codigo-de-etica-do-servi-02",
+       "e": "A pena aplicável pela Comissão de Ética ao servidor que viola o Código é a suspensão por até 30 dias.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A pena aplicável pela Comissão de Ética é a de censura."
+      },
+      {
+       "id": "inss-etica-no-servi-codigo-de-etica-do-servi-03",
+       "e": "Segundo o Código, o servidor deve decidir não apenas entre o legal e o ilegal, mas principalmente entre o honesto e o desonesto.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É uma das regras deontológicas do Código."
+      },
+      {
+       "id": "inss-etica-no-servi-codigo-de-etica-do-servi-04",
+       "e": "É permitido ao servidor receber presentes de usuários como forma de agradecimento pelo cumprimento de suas funções, desde que de pequeno valor.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O Código veda receber presente, gratificação ou vantagem de qualquer espécie para o cumprimento da função."
+      },
+      {
+       "id": "inss-etica-no-servi-codigo-de-etica-do-servi-05",
+       "e": "Ser cortês e atencioso com os usuários dos serviços públicos é um dos deveres do servidor.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Faz parte dos principais deveres do Código."
+      }
+     ]
+    },
+    {
+     "nome": "Sistema de Gestão da Ética (Decreto nº 6.029/2007)",
+     "texto": [
+      "O Decreto nº 6.029/2007 instituiu o Sistema de Gestão da Ética do Poder Executivo Federal, que integra a Comissão de Ética Pública (CEP), as Comissões de Ética dos órgãos e entidades e as demais comissões.",
+      "A Comissão de Ética Pública é composta por 7 brasileiros de idoneidade moral, reputação ilibada e notória experiência em administração pública, designados pelo Presidente da República para mandatos de 3 anos, não coincidentes, permitida uma única recondução.",
+      "As Comissões de Ética dos órgãos e entidades são compostas por 3 membros titulares e respectivos suplentes, escolhidos entre servidores e empregados do quadro permanente, com mandatos não coincidentes de 3 anos.",
+      "O procedimento de apuração de infração ética é mantido com a chancela de \"reservado\" até que esteja concluído. A atuação no âmbito da Comissão de Ética não enseja remuneração e é considerada prestação de relevante serviço público."
+     ],
+     "questoes": [
+      {
+       "id": "inss-etica-no-servi-sistema-de-gestao-da-eti-01",
+       "e": "A Comissão de Ética Pública é composta por 7 membros designados pelo Presidente da República, com mandato de 3 anos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 3º do Decreto nº 6.029/2007."
+      },
+      {
+       "id": "inss-etica-no-servi-sistema-de-gestao-da-eti-02",
+       "e": "Os membros das Comissões de Ética recebem remuneração adicional pelo trabalho na comissão.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O trabalho não é remunerado e é considerado prestação de relevante serviço público."
+      },
+      {
+       "id": "inss-etica-no-servi-sistema-de-gestao-da-eti-03",
+       "e": "As Comissões de Ética dos órgãos e entidades são compostas por 3 membros titulares e respectivos suplentes.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 5º do Decreto nº 6.029/2007."
+      },
+      {
+       "id": "inss-etica-no-servi-sistema-de-gestao-da-eti-04",
+       "e": "O procedimento de apuração de infração ética é público desde a sua instauração.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Ele tem a chancela de \"reservado\" até ser concluído."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Noções de Direito Constitucional",
+   "assuntos": [
+    {
+     "nome": "Direitos e deveres individuais e coletivos",
+     "texto": [
+      "O art. 5º da Constituição garante a brasileiros e estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade. Segundo o STF, os direitos também alcançam estrangeiros não residentes que estejam no território.",
+      "Princípio da legalidade: ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei. É livre a manifestação do pensamento, sendo vedado o anonimato.",
+      "A casa é asilo inviolável. Sem consentimento do morador, só se entra em caso de flagrante delito, desastre ou para prestar socorro (a qualquer hora), ou durante o dia, por determinação judicial.",
+      "São inafiançáveis e imprescritíveis a prática do racismo e a ação de grupos armados contra a ordem constitucional e o Estado Democrático. São inafiançáveis e insuscetíveis de graça ou anistia a tortura, o tráfico de drogas, o terrorismo e os crimes hediondos.",
+      "As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata. Os tratados de direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por 3/5 dos votos, equivalem a emendas constitucionais."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-direitos-e-deveres-indiv-01",
+       "e": "Por determinação judicial, a casa pode ser invadida a qualquer hora do dia ou da noite.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Por ordem judicial, a entrada só pode ocorrer durante o dia (art. 5º, XI)."
+      },
+      {
+       "id": "inss-nocoes-de-dire-direitos-e-deveres-indiv-02",
+       "e": "A prática do racismo constitui crime inafiançável e imprescritível.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 5º, XLII, da Constituição."
+      },
+      {
+       "id": "inss-nocoes-de-dire-direitos-e-deveres-indiv-03",
+       "e": "A manifestação do pensamento é livre, sendo vedado o anonimato.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 5º, IV."
+      },
+      {
+       "id": "inss-nocoes-de-dire-direitos-e-deveres-indiv-04",
+       "e": "Os tratados internacionais de direitos humanos aprovados por maioria simples no Congresso Nacional equivalem a emendas constitucionais.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Exige-se aprovação em cada Casa, em dois turnos, por 3/5 dos votos dos respectivos membros (art. 5º, § 3º)."
+      }
+     ]
+    },
+    {
+     "nome": "Remédios constitucionais",
+     "texto": [
+      "Habeas corpus: protege a liberdade de locomoção contra ilegalidade ou abuso de poder. É gratuito e pode ser impetrado por qualquer pessoa, sem advogado.",
+      "Habeas data: assegura o conhecimento e a retificação de informações relativas à pessoa do impetrante constantes de registros ou bancos de dados de entidades governamentais ou de caráter público. É gratuito.",
+      "Mandado de segurança: protege direito líquido e certo, não amparado por habeas corpus ou habeas data, contra ilegalidade ou abuso de poder de autoridade pública. O mandado de segurança coletivo pode ser impetrado por partido político com representação no Congresso, organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos 1 ano.",
+      "Mandado de injunção: cabe quando a falta de norma regulamentadora torna inviável o exercício de direitos e liberdades constitucionais. Ação popular: qualquer cidadão pode propô-la para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural; o autor fica isento de custas, salvo comprovada má-fé."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-remedios-constitucionais-01",
+       "e": "O habeas data é o instrumento adequado para o segurado obter informações sobre si constantes de bancos de dados do INSS.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O INSS é entidade governamental, e o habeas data protege o acesso a informações relativas ao impetrante."
+      },
+      {
+       "id": "inss-nocoes-de-dire-remedios-constitucionais-02",
+       "e": "A ação popular pode ser proposta por qualquer pessoa, inclusive estrangeiros e pessoas jurídicas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A ação popular só pode ser proposta por cidadão, isto é, quem está no gozo dos direitos políticos."
+      },
+      {
+       "id": "inss-nocoes-de-dire-remedios-constitucionais-03",
+       "e": "O mandado de segurança coletivo pode ser impetrado por associação legalmente constituída e em funcionamento há pelo menos 1 ano.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 5º, LXX, b, da Constituição."
+      },
+      {
+       "id": "inss-nocoes-de-dire-remedios-constitucionais-04",
+       "e": "O mandado de injunção protege a liberdade de locomoção.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Quem protege a liberdade de locomoção é o habeas corpus. O mandado de injunção supre a falta de norma regulamentadora."
+      }
+     ]
+    },
+    {
+     "nome": "Direitos sociais, nacionalidade e direitos políticos",
+     "texto": [
+      "Direitos sociais (art. 6º): educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados.",
+      "Nacionalidade: são brasileiros natos os nascidos no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país. São privativos de brasileiro nato os cargos de Presidente e Vice-Presidente da República, Presidente da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa.",
+      "Direitos políticos: o alistamento eleitoral e o voto são obrigatórios para os maiores de 18 anos e facultativos para os analfabetos, os maiores de 70 anos e os maiores de 16 e menores de 18 anos. Não podem se alistar os estrangeiros e, durante o serviço militar obrigatório, os conscritos.",
+      "Idades mínimas para cargos eletivos: 35 anos (Presidente, Vice e Senador), 30 anos (Governador e Vice), 21 anos (Deputados, Prefeito, Vice-Prefeito e juiz de paz) e 18 anos (Vereador)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-direitos-sociais-naciona-01",
+       "e": "A previdência social e a assistência aos desamparados estão entre os direitos sociais previstos no art. 6º da Constituição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-nocoes-de-dire-direitos-sociais-naciona-02",
+       "e": "O cargo de Ministro do Superior Tribunal de Justiça é privativo de brasileiro nato.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Entre os ministros de tribunais, só os do STF precisam ser natos."
+      },
+      {
+       "id": "inss-nocoes-de-dire-direitos-sociais-naciona-03",
+       "e": "O voto é facultativo para os maiores de 70 anos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 14, § 1º, II, b."
+      },
+      {
+       "id": "inss-nocoes-de-dire-direitos-sociais-naciona-04",
+       "e": "A idade mínima para concorrer ao cargo de Senador é de 30 anos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A idade mínima para Senador é de 35 anos."
+      }
+     ]
+    },
+    {
+     "nome": "Administração pública (arts. 37 a 41)",
+     "texto": [
+      "A administração pública direta e indireta obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).",
+      "Os cargos, empregos e funções públicas são acessíveis aos brasileiros e aos estrangeiros, na forma da lei. A investidura em cargo ou emprego efetivo depende de aprovação prévia em concurso público, ressalvadas as nomeações para cargo em comissão de livre nomeação e exoneração. As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.",
+      "O concurso tem validade de até 2 anos, prorrogável uma vez, por igual período. É vedada a acumulação remunerada de cargos públicos, exceto, havendo compatibilidade de horários: dois cargos de professor; um de professor com outro técnico ou científico; dois de profissionais de saúde com profissões regulamentadas.",
+      "São estáveis após 3 anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público, sendo obrigatória a avaliação especial de desempenho. O servidor estável só perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa, avaliação periódica de desempenho ou excesso de despesa com pessoal.",
+      "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa (art. 37, § 6º)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-administracao-publica-ar-01",
+       "e": "O prazo de validade do concurso público é de até 2 anos, prorrogável uma única vez por igual período.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 37, III, da Constituição."
+      },
+      {
+       "id": "inss-nocoes-de-dire-administracao-publica-ar-02",
+       "e": "As funções de confiança podem ser exercidas por pessoas sem vínculo com a administração.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. As funções de confiança são exclusivas de servidores ocupantes de cargo efetivo (art. 37, V)."
+      },
+      {
+       "id": "inss-nocoes-de-dire-administracao-publica-ar-03",
+       "e": "É permitida a acumulação remunerada de dois cargos de professor, havendo compatibilidade de horários.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 37, XVI, a."
+      },
+      {
+       "id": "inss-nocoes-de-dire-administracao-publica-ar-04",
+       "e": "O servidor nomeado em virtude de concurso público torna-se estável após 2 anos de efetivo exercício.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Desde a EC nº 19/1998, a estabilidade é adquirida após 3 anos de efetivo exercício."
+      },
+      {
+       "id": "inss-nocoes-de-dire-administracao-publica-ar-05",
+       "e": "A responsabilidade civil das pessoas jurídicas de direito público pelos danos causados por seus agentes a terceiros é objetiva.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O art. 37, § 6º, adota a teoria do risco administrativo, com direito de regresso contra o agente em caso de dolo ou culpa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Noções de Direito Administrativo",
+   "assuntos": [
+    {
+     "nome": "Estado, administração pública e princípios",
+     "texto": [
+      "Estado é a pessoa jurídica de direito público composta por povo, território e governo soberano. Governo é a atividade política de direção. Administração pública, em sentido subjetivo, é o conjunto de órgãos e entidades que exercem a função administrativa; em sentido objetivo, é a própria atividade administrativa.",
+      "Princípios expressos (art. 37 da Constituição): legalidade, impessoalidade, moralidade, publicidade e eficiência. Pela legalidade, o administrador só pode fazer o que a lei permite, enquanto o particular pode fazer tudo o que a lei não proíbe.",
+      "Princípios implícitos: supremacia do interesse público sobre o privado, indisponibilidade do interesse público, autotutela (a administração pode anular seus atos ilegais e revogar os inconvenientes), razoabilidade, proporcionalidade, motivação, segurança jurídica e continuidade do serviço público.",
+      "As fontes do direito administrativo são a lei (fonte primária), a jurisprudência, a doutrina e os costumes."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-estado-administracao-pub-01",
+       "e": "Pelo princípio da legalidade, a administração pública só pode fazer o que a lei autoriza.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É a legalidade estrita aplicável à administração."
+      },
+      {
+       "id": "inss-nocoes-de-dire-estado-administracao-pub-02",
+       "e": "O princípio da autotutela permite à administração anular seus próprios atos ilegais e revogar os inconvenientes ou inoportunos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Súmula 473 do STF."
+      },
+      {
+       "id": "inss-nocoes-de-dire-estado-administracao-pub-03",
+       "e": "A supremacia do interesse público é um princípio expresso no caput do art. 37 da Constituição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. É um princípio implícito. Os expressos no caput são legalidade, impessoalidade, moralidade, publicidade e eficiência."
+      },
+      {
+       "id": "inss-nocoes-de-dire-estado-administracao-pub-04",
+       "e": "O princípio da impessoalidade veda que a atuação administrativa seja utilizada para promoção pessoal de autoridades.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 37, § 1º, da Constituição."
+      }
+     ]
+    },
+    {
+     "nome": "Organização administrativa",
+     "texto": [
+      "Administração direta: conjunto de órgãos integrados à estrutura da União, dos Estados, do DF e dos Municípios (ministérios, secretarias). Órgãos não têm personalidade jurídica.",
+      "Administração indireta: entidades com personalidade jurídica própria. Autarquias: pessoas jurídicas de direito público, criadas por lei específica, para atividades típicas de Estado (o INSS é autarquia federal vinculada ao Ministério da Previdência Social). Fundações públicas. Empresas públicas e sociedades de economia mista: pessoas jurídicas de direito privado cuja criação é autorizada por lei.",
+      "Descentralização: distribuição da atividade a outra pessoa jurídica (por outorga, com transferência da titularidade por lei, ou por delegação, só da execução por contrato ou ato). Desconcentração: distribuição de competências entre órgãos dentro da mesma pessoa jurídica, com hierarquia.",
+      "Entre a administração direta e as entidades da indireta não há hierarquia, mas vinculação e controle finalístico (supervisão ministerial)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-organizacao-administrati-01",
+       "e": "O INSS é uma autarquia federal e, portanto, integra a administração indireta.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Autarquias são entidades da administração indireta, com personalidade jurídica de direito público."
+      },
+      {
+       "id": "inss-nocoes-de-dire-organizacao-administrati-02",
+       "e": "A empresa pública é criada diretamente por lei específica, assim como a autarquia.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A lei específica cria a autarquia, mas apenas autoriza a criação de empresa pública e sociedade de economia mista (art. 37, XIX)."
+      },
+      {
+       "id": "inss-nocoes-de-dire-organizacao-administrati-03",
+       "e": "A criação de uma superintendência regional dentro da estrutura do INSS é exemplo de desconcentração.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Há distribuição interna de competências dentro da mesma pessoa jurídica."
+      },
+      {
+       "id": "inss-nocoes-de-dire-organizacao-administrati-04",
+       "e": "Existe relação de hierarquia entre os ministérios e as autarquias a eles vinculadas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Há vinculação e controle finalístico (tutela), não hierarquia."
+      }
+     ]
+    },
+    {
+     "nome": "Agentes públicos e Lei nº 8.112/1990: provimento e vacância",
+     "texto": [
+      "Agentes públicos são todas as pessoas que exercem função pública, ainda que transitoriamente ou sem remuneração. Espécies: agentes políticos, servidores públicos (estatutários), empregados públicos (celetistas), temporários e particulares em colaboração.",
+      "A Lei nº 8.112/1990 é o Regime Jurídico Único dos servidores civis da União, das autarquias e das fundações públicas federais. Formas de provimento (art. 8º): nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução.",
+      "A posse ocorre em até 30 dias da publicação do ato de provimento, e o servidor tem 15 dias para entrar em exercício após a posse. Só há posse nos casos de provimento por nomeação.",
+      "Vacância (art. 33): exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento. A exoneração não é punição; a demissão é penalidade.",
+      "Reintegração: retorno do servidor estável ao cargo após invalidação da demissão. Reversão: retorno do aposentado. Aproveitamento: retorno do servidor em disponibilidade. Recondução: retorno do servidor estável ao cargo anterior por inabilitação em estágio probatório em outro cargo ou reintegração do anterior ocupante."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-agentes-publicos-e-lei-n-01",
+       "e": "A posse deve ocorrer no prazo de 30 dias contados da publicação do ato de provimento.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 13, § 1º, da Lei nº 8.112/1990."
+      },
+      {
+       "id": "inss-nocoes-de-dire-agentes-publicos-e-lei-n-02",
+       "e": "A demissão e a exoneração são penalidades disciplinares previstas na Lei nº 8.112/1990.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Só a demissão é penalidade. A exoneração não tem caráter punitivo."
+      },
+      {
+       "id": "inss-nocoes-de-dire-agentes-publicos-e-lei-n-03",
+       "e": "A reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 28 da Lei nº 8.112/1990."
+      },
+      {
+       "id": "inss-nocoes-de-dire-agentes-publicos-e-lei-n-04",
+       "e": "O servidor empossado tem 30 dias para entrar em exercício.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O prazo para entrar em exercício é de 15 dias contados da posse (art. 15, § 1º)."
+      },
+      {
+       "id": "inss-nocoes-de-dire-agentes-publicos-e-lei-n-05",
+       "e": "A reversão é o retorno à atividade de servidor aposentado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 25 da Lei nº 8.112/1990."
+      }
+     ]
+    },
+    {
+     "nome": "Lei nº 8.112/1990: direitos, deveres e regime disciplinar",
+     "texto": [
+      "Penalidades disciplinares (art. 127): advertência, suspensão (até 90 dias), demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada.",
+      "Prescrição da ação disciplinar: 5 anos para demissão, cassação e destituição; 2 anos para suspensão; 180 dias para advertência, contados da data em que o fato se tornou conhecido.",
+      "Sindicância: prazo de até 30 dias, prorrogável por igual período; pode resultar em arquivamento, advertência, suspensão de até 30 dias ou instauração de processo disciplinar. Processo administrativo disciplinar (PAD): conduzido por comissão de 3 servidores estáveis, com prazo de até 60 dias, prorrogável por igual período.",
+      "As responsabilidades civil, penal e administrativa podem se cumular e são independentes entre si. A responsabilidade administrativa é afastada no caso de absolvição criminal que negue a existência do fato ou a sua autoria."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-lei-no-8-112-1990-direit-01",
+       "e": "A suspensão disciplinar prevista na Lei nº 8.112/1990 não pode exceder 90 dias.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 130 da Lei nº 8.112/1990."
+      },
+      {
+       "id": "inss-nocoes-de-dire-lei-no-8-112-1990-direit-02",
+       "e": "A absolvição criminal por falta de provas afasta automaticamente a responsabilidade administrativa do servidor.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Só afasta a responsabilidade administrativa a absolvição que negue a existência do fato ou a autoria."
+      },
+      {
+       "id": "inss-nocoes-de-dire-lei-no-8-112-1990-direit-03",
+       "e": "O processo administrativo disciplinar é conduzido por comissão composta por 3 servidores estáveis.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 149 da Lei nº 8.112/1990."
+      },
+      {
+       "id": "inss-nocoes-de-dire-lei-no-8-112-1990-direit-04",
+       "e": "A ação disciplinar prescreve em 2 anos quanto às infrações puníveis com demissão.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Prescreve em 5 anos para demissão, cassação e destituição. O prazo de 2 anos é para suspensão."
+      },
+      {
+       "id": "inss-nocoes-de-dire-lei-no-8-112-1990-direit-05",
+       "e": "Da sindicância pode resultar a aplicação de suspensão de até 30 dias.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 145, II, da Lei nº 8.112/1990."
+      }
+     ]
+    },
+    {
+     "nome": "Poderes administrativos",
+     "texto": [
+      "Poder hierárquico: organiza a estrutura interna, permitindo dar ordens, fiscalizar, delegar e avocar competências e rever atos de subordinados.",
+      "Poder disciplinar: permite apurar infrações e aplicar penalidades a servidores e a particulares que mantêm vínculo especial com a administração (como contratados).",
+      "Poder regulamentar (normativo): permite ao chefe do Executivo editar decretos e regulamentos para a fiel execução das leis, sem inovar no ordenamento.",
+      "Poder de polícia: limita e condiciona o exercício de direitos individuais em benefício do interesse público. Atributos: discricionariedade, autoexecutoriedade e coercibilidade.",
+      "Abuso de poder: gênero que abrange o excesso de poder (o agente atua além de sua competência) e o desvio de poder ou de finalidade (o agente atua dentro da competência, mas com finalidade diversa do interesse público)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-poderes-administrativos-01",
+       "e": "A aplicação de multa a estabelecimento comercial por descumprimento de normas sanitárias decorre do poder de polícia.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O poder de polícia condiciona o exercício de direitos em favor do interesse público."
+      },
+      {
+       "id": "inss-nocoes-de-dire-poderes-administrativos-02",
+       "e": "O desvio de finalidade ocorre quando o agente atua fora dos limites da sua competência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Atuar fora da competência é excesso de poder. Desvio de finalidade é atuar dentro da competência, mas com fim diverso do interesse público."
+      },
+      {
+       "id": "inss-nocoes-de-dire-poderes-administrativos-03",
+       "e": "O poder disciplinar alcança os particulares que mantêm vínculo especial com a administração, como os contratados.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Não alcança, porém, os particulares em geral, sem vínculo."
+      },
+      {
+       "id": "inss-nocoes-de-dire-poderes-administrativos-04",
+       "e": "Pelo poder regulamentar, o Presidente da República pode editar decreto que crie obrigações não previstas em lei.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O decreto regulamentar serve à fiel execução da lei e não pode inovar no ordenamento."
+      }
+     ]
+    },
+    {
+     "nome": "Atos administrativos",
+     "texto": [
+      "Elementos (requisitos) do ato administrativo: competência, finalidade, forma, motivo e objeto. Competência, finalidade e forma são, em regra, vinculados; motivo e objeto compõem o mérito nos atos discricionários.",
+      "Atributos: presunção de legitimidade e veracidade, imperatividade, autoexecutoriedade e tipicidade.",
+      "Anulação: extinção do ato por ilegalidade, com efeitos retroativos (ex tunc); pode ser feita pela administração (de ofício) ou pelo Judiciário. Revogação: extinção de ato válido por conveniência e oportunidade, com efeitos para o futuro (ex nunc); só pode ser feita pela administração.",
+      "Convalidação: correção de vício sanável (competência não exclusiva, forma não essencial), desde que não haja lesão ao interesse público nem prejuízo a terceiros. Atos vinculados não admitem margem de escolha; atos discricionários admitem, nos limites da lei."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-atos-administrativos-01",
+       "e": "A revogação do ato administrativo produz efeitos retroativos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A revogação produz efeitos para o futuro (ex nunc). A anulação é que retroage."
+      },
+      {
+       "id": "inss-nocoes-de-dire-atos-administrativos-02",
+       "e": "O Poder Judiciário pode anular atos administrativos ilegais, mas não pode revogar atos da administração por razões de conveniência e oportunidade.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. A revogação é exclusiva da administração que praticou o ato."
+      },
+      {
+       "id": "inss-nocoes-de-dire-atos-administrativos-03",
+       "e": "A presunção de legitimidade é um atributo do ato administrativo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O ato presume-se conforme a lei até prova em contrário."
+      },
+      {
+       "id": "inss-nocoes-de-dire-atos-administrativos-04",
+       "e": "Vício de competência exclusiva pode ser convalidado pela autoridade superior.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Só são convalidáveis os vícios de competência não exclusiva e de forma não essencial."
+      }
+     ]
+    },
+    {
+     "nome": "Serviços públicos",
+     "texto": [
+      "Serviço público é toda atividade prestada pela administração, ou por seus delegados, para satisfazer necessidades da coletividade, sob regime de direito público.",
+      "Princípios (Lei nº 8.987/1995): serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade das tarifas.",
+      "Concessão: delegação da prestação do serviço, feita pelo poder concedente, mediante licitação (concorrência ou diálogo competitivo), a pessoa jurídica ou consórcio de empresas, por prazo determinado.",
+      "Permissão: delegação, a título precário, mediante licitação, a pessoa física ou jurídica, formalizada por contrato de adesão. Autorização: ato administrativo unilateral, discricionário e precário."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-servicos-publicos-01",
+       "e": "A concessão de serviço público pode ser feita a pessoa física.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A concessão é feita a pessoa jurídica ou consórcio de empresas. A permissão é que admite pessoa física."
+      },
+      {
+       "id": "inss-nocoes-de-dire-servicos-publicos-02",
+       "e": "A modicidade das tarifas é um dos requisitos do serviço público adequado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 6º, § 1º, da Lei nº 8.987/1995."
+      },
+      {
+       "id": "inss-nocoes-de-dire-servicos-publicos-03",
+       "e": "A permissão de serviço público é formalizada por contrato de adesão.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 40 da Lei nº 8.987/1995."
+      },
+      {
+       "id": "inss-nocoes-de-dire-servicos-publicos-04",
+       "e": "A concessão de serviço público dispensa licitação.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A concessão exige licitação (art. 175 da Constituição)."
+      }
+     ]
+    },
+    {
+     "nome": "Controle e responsabilidade civil do Estado",
+     "texto": [
+      "Controle administrativo: exercido pela própria administração sobre seus atos (autotutela), de ofício ou por provocação. Controle legislativo: exercido pelo Congresso Nacional, com o auxílio do Tribunal de Contas da União, nos aspectos contábil, financeiro, orçamentário, operacional e patrimonial. Controle judicial: exercido pelo Judiciário, apenas quanto à legalidade e à legitimidade, sem invadir o mérito administrativo.",
+      "Responsabilidade civil do Estado: é objetiva, pela teoria do risco administrativo (art. 37, § 6º, da Constituição). A vítima precisa provar o dano e o nexo causal com a conduta do agente, mas não a culpa.",
+      "Excludentes ou atenuantes: culpa exclusiva da vítima, caso fortuito, força maior e fato de terceiro. A culpa concorrente da vítima reduz a indenização.",
+      "O Estado tem direito de regresso contra o agente que causou o dano, desde que comprove dolo ou culpa. Segundo o STF, a vítima deve processar o Estado, e não diretamente o agente (tese da dupla garantia)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-controle-e-responsabilid-01",
+       "e": "A responsabilidade civil do Estado por danos causados por seus agentes, no exercício da função, é objetiva.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Basta comprovar o dano e o nexo causal."
+      },
+      {
+       "id": "inss-nocoes-de-dire-controle-e-responsabilid-02",
+       "e": "O Poder Judiciário pode rever o mérito dos atos administrativos discricionários, substituindo a escolha do administrador.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O controle judicial se limita à legalidade e à legitimidade, sem substituir o juízo de conveniência e oportunidade."
+      },
+      {
+       "id": "inss-nocoes-de-dire-controle-e-responsabilid-03",
+       "e": "A culpa exclusiva da vítima é causa excludente da responsabilidade civil do Estado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Ela rompe o nexo causal."
+      },
+      {
+       "id": "inss-nocoes-de-dire-controle-e-responsabilid-04",
+       "e": "O direito de regresso do Estado contra o agente causador do dano independe de dolo ou culpa do agente.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A responsabilidade do agente perante o Estado é subjetiva: exige dolo ou culpa."
+      }
+     ]
+    },
+    {
+     "nome": "Improbidade administrativa (Lei nº 8.429/1992)",
+     "texto": [
+      "A Lei nº 8.429/1992, alterada pela Lei nº 14.230/2021, trata dos atos de improbidade administrativa. Após a reforma, todos os atos de improbidade exigem dolo: não há mais improbidade culposa.",
+      "Espécies: atos que importam enriquecimento ilícito (art. 9º), atos que causam lesão ao erário (art. 10) e atos que atentam contra os princípios da administração pública (art. 11).",
+      "Sanções possíveis, conforme a espécie: perda dos bens acrescidos ilicitamente, ressarcimento do dano, perda da função pública, suspensão dos direitos políticos, multa civil e proibição de contratar com o poder público.",
+      "As sanções de improbidade têm natureza civil e são aplicadas pelo Poder Judiciário, sem prejuízo das sanções penais e administrativas."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-improbidade-administrati-01",
+       "e": "Após a Lei nº 14.230/2021, os atos de improbidade administrativa exigem dolo, não sendo mais punível a modalidade culposa.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. A reforma exigiu dolo para todas as espécies."
+      },
+      {
+       "id": "inss-nocoes-de-dire-improbidade-administrati-02",
+       "e": "As sanções por improbidade administrativa são aplicadas pela própria administração, em processo administrativo disciplinar.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. As sanções da Lei nº 8.429/1992 são aplicadas pelo Poder Judiciário, em ação de improbidade."
+      },
+      {
+       "id": "inss-nocoes-de-dire-improbidade-administrati-03",
+       "e": "Receber vantagem econômica para facilitar a concessão irregular de benefício é ato de improbidade que importa enriquecimento ilícito.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É hipótese do art. 9º da Lei nº 8.429/1992."
+      },
+      {
+       "id": "inss-nocoes-de-dire-improbidade-administrati-04",
+       "e": "A condenação por improbidade impede a aplicação de sanções penais pelo mesmo fato.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. As instâncias são independentes: as sanções de improbidade não excluem as penais e administrativas."
+      }
+     ]
+    },
+    {
+     "nome": "Processo administrativo (Lei nº 9.784/1999)",
+     "texto": [
+      "A Lei nº 9.784/1999 regula o processo administrativo no âmbito da administração pública federal. Ela se aplica de forma subsidiária aos processos com lei própria.",
+      "Prazos gerais: o interessado tem 10 dias para interpor recurso, contados da ciência ou divulgação da decisão. A administração tem até 30 dias para decidir, após concluída a instrução, prorrogáveis por igual período mediante motivação. O recurso é dirigido à autoridade que proferiu a decisão, que, se não a reconsiderar em 5 dias, o encaminha à autoridade superior. O recurso tramita por no máximo 3 instâncias administrativas.",
+      "O direito da administração de anular atos de que decorram efeitos favoráveis aos destinatários decai em 5 anos, salvo comprovada má-fé. Atenção: para os benefícios previdenciários, a Lei nº 8.213/1991 fixa prazo especial de 10 anos.",
+      "Em regra, o recurso administrativo não tem efeito suspensivo. Não podem ser objeto de delegação a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-dire-processo-administrativo-01",
+       "e": "Pela Lei nº 9.784/1999, o prazo para interposição de recurso administrativo é de 10 dias, salvo disposição legal específica.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 59 da Lei nº 9.784/1999."
+      },
+      {
+       "id": "inss-nocoes-de-dire-processo-administrativo-02",
+       "e": "A decisão de recursos administrativos pode ser objeto de delegação.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A decisão de recursos administrativos é indelegável (art. 13, II)."
+      },
+      {
+       "id": "inss-nocoes-de-dire-processo-administrativo-03",
+       "e": "Em regra, o recurso administrativo tramita por no máximo 3 instâncias administrativas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 57 da Lei nº 9.784/1999."
+      },
+      {
+       "id": "inss-nocoes-de-dire-processo-administrativo-04",
+       "e": "O prazo decadencial de 5 anos da Lei nº 9.784/1999 prevalece sobre o prazo de 10 anos da Lei nº 8.213/1991 para o INSS anular a concessão de benefícios.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A Lei nº 8.213/1991 é especial e fixa 10 anos para o INSS (art. 103-A). A Lei nº 9.784/1999 se aplica apenas subsidiariamente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Noções de Informática",
+   "assuntos": [
+    {
+     "nome": "Internet e intranet",
+     "texto": [
+      "Internet é a rede mundial de computadores, baseada no conjunto de protocolos TCP/IP. Intranet é uma rede privada de uma organização que usa as mesmas tecnologias da internet (TCP/IP, HTTP, navegadores), com acesso restrito aos seus usuários. Extranet é a parte da intranet aberta, de forma controlada, a usuários externos autorizados, como fornecedores e parceiros.",
+      "Protocolos: HTTP e HTTPS (páginas web; o HTTPS usa criptografia TLS), FTP (transferência de arquivos), SMTP (envio de e-mail), POP3 e IMAP (recebimento de e-mail), DNS (tradução de nomes de domínio em endereços IP).",
+      "URL é o endereço de um recurso na internet: protocolo://domínio/caminho. Na computação em nuvem, recursos são acessados pela internet sob demanda (SaaS, PaaS, IaaS)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-info-internet-e-intranet-01",
+       "e": "A intranet utiliza as mesmas tecnologias da internet, como o protocolo TCP/IP e os navegadores, mas tem acesso restrito aos usuários da organização.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. A diferença está no acesso, não na tecnologia."
+      },
+      {
+       "id": "inss-nocoes-de-info-internet-e-intranet-02",
+       "e": "A extranet é uma rede totalmente isolada que não permite acesso de usuários externos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A extranet permite o acesso controlado de usuários externos autorizados, como parceiros e fornecedores."
+      },
+      {
+       "id": "inss-nocoes-de-info-internet-e-intranet-03",
+       "e": "O DNS é responsável por traduzir nomes de domínio em endereços IP.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-nocoes-de-info-internet-e-intranet-04",
+       "e": "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente de correio.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O SMTP envia mensagens. Para receber, usam-se POP3 ou IMAP."
+      }
+     ]
+    },
+    {
+     "nome": "LibreOffice Writer e Impress",
+     "texto": [
+      "O LibreOffice é uma suíte de escritório livre e gratuita. O Writer edita textos (formato padrão .odt), o Calc trabalha com planilhas (.ods) e o Impress, com apresentações (.odp). Todos podem abrir e salvar arquivos do Microsoft Office e exportar diretamente para PDF.",
+      "No Writer: estilos de parágrafo padronizam a formatação e permitem gerar sumário automático; o recurso Localizar e substituir procura e troca textos; o controle de alterações registra as edições feitas por diferentes revisores.",
+      "No Impress: a apresentação é exibida em tela cheia a partir do primeiro slide com a tecla F5; o slide mestre define o layout e a formatação comuns a todos os slides; transições são efeitos entre slides e animações são efeitos em objetos dentro do slide."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-info-libreoffice-writer-e-imp-01",
+       "e": "O formato de arquivo padrão do LibreOffice Writer é o .odt.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. ODT é o formato aberto de texto (OpenDocument Text)."
+      },
+      {
+       "id": "inss-nocoes-de-info-libreoffice-writer-e-imp-02",
+       "e": "O LibreOffice Writer não consegue abrir nem salvar arquivos no formato .docx do Microsoft Word.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O Writer abre e salva arquivos .docx."
+      },
+      {
+       "id": "inss-nocoes-de-info-libreoffice-writer-e-imp-03",
+       "e": "No Impress, o slide mestre permite definir a formatação comum a todos os slides da apresentação.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-nocoes-de-info-libreoffice-writer-e-imp-04",
+       "e": "Para exportar um documento para PDF, o LibreOffice exige a instalação de um programa adicional.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A exportação para PDF é nativa no LibreOffice."
+      }
+     ]
+    },
+    {
+     "nome": "LibreOffice Calc",
+     "texto": [
+      "Toda fórmula começa com o sinal de igual (=). Intervalos usam dois-pontos (A1:A10), e argumentos de funções são separados por ponto e vírgula na versão em português.",
+      "Funções comuns: SOMA, MÉDIA, MÁXIMO, MÍNIMO, CONT.NÚM (conta células com números), CONT.VALORES (conta células não vazias), CONT.SE (conta células que atendem a um critério), SE (teste condicional) e PROCV (busca em tabela).",
+      "Referências: relativa (A1) se ajusta ao copiar a fórmula; absoluta ($A$1) permanece fixa; mista ($A1 ou A$1) fixa só a coluna ou só a linha.",
+      "O operador & concatena textos. Referência a outra planilha do mesmo arquivo: =Planilha2.A1 no Calc (o Excel usa ponto de exclamação: Planilha2!A1)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-info-libreoffice-calc-01",
+       "e": "No Calc, a fórmula =SOMA(A1:A3) soma os valores das células A1, A2 e A3.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Os dois-pontos indicam o intervalo de A1 a A3."
+      },
+      {
+       "id": "inss-nocoes-de-info-libreoffice-calc-02",
+       "e": "Ao copiar a fórmula =$B$2*C2 de D2 para D3, o resultado em D3 será =$B$3*C3.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. $B$2 é referência absoluta e não muda. O resultado será =$B$2*C3."
+      },
+      {
+       "id": "inss-nocoes-de-info-libreoffice-calc-03",
+       "e": "A função CONT.SE conta as células de um intervalo que atendem a um critério informado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-nocoes-de-info-libreoffice-calc-04",
+       "e": "No Calc, o operador & é utilizado para multiplicar valores.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O & concatena (junta) textos. A multiplicação usa o asterisco (*)."
+      },
+      {
+       "id": "inss-nocoes-de-info-libreoffice-calc-05",
+       "e": "Se A1 contém 8, a fórmula =SE(A1>=7;\"Aprovado\";\"Reprovado\") retorna \"Aprovado\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Como 8 é maior ou igual a 7, a condição é verdadeira."
+      }
+     ]
+    },
+    {
+     "nome": "Windows 10",
+     "texto": [
+      "Atalhos do Windows 10: Windows+E abre o Explorador de Arquivos; Windows+D mostra a área de trabalho; Windows+L bloqueia o computador; Windows+I abre as Configurações; Alt+Tab alterna entre janelas; Ctrl+Shift+Esc abre o Gerenciador de Tarefas; Windows+V abre o histórico da área de transferência (se ativado).",
+      "Delete envia o arquivo para a Lixeira; Shift+Delete exclui permanentemente, sem passar pela Lixeira. Arquivos excluídos de pendrives e unidades de rede não vão para a Lixeira.",
+      "O Windows Defender (Segurança do Windows) é o antivírus nativo do sistema. O OneDrive sincroniza arquivos com a nuvem da Microsoft.",
+      "No Explorador de Arquivos, arrastar um arquivo para outra pasta da mesma unidade move o arquivo; para outra unidade, copia."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-info-windows-10-01",
+       "e": "No Windows 10, o atalho Windows+L bloqueia o computador.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-nocoes-de-info-windows-10-02",
+       "e": "Arquivos excluídos de um pendrive são enviados para a Lixeira do Windows e podem ser restaurados por ela.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Arquivos excluídos de unidades removíveis não passam pela Lixeira."
+      },
+      {
+       "id": "inss-nocoes-de-info-windows-10-03",
+       "e": "O atalho Ctrl+Shift+Esc abre diretamente o Gerenciador de Tarefas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-nocoes-de-info-windows-10-04",
+       "e": "Arrastar um arquivo com o mouse para uma pasta de outra unidade de disco move o arquivo, apagando-o da origem.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Entre unidades diferentes, o padrão é copiar. Na mesma unidade, o padrão é mover."
+      }
+     ]
+    },
+    {
+     "nome": "Navegadores e correio eletrônico",
+     "texto": [
+      "Navegadores (Chrome, Firefox, Edge) exibem páginas web. Atalhos comuns: Ctrl+T nova aba; Ctrl+W fecha a aba; Ctrl+Shift+T reabre a aba fechada; Ctrl+H histórico; Ctrl+J downloads; Ctrl+D adiciona aos favoritos; Ctrl+Shift+N janela anônima (Chrome).",
+      "A navegação anônima (privada) não salva histórico, cookies e dados de formulários no computador após a janela ser fechada, mas não esconde a navegação do provedor, da empresa ou dos sites visitados.",
+      "Cookies são pequenos arquivos que os sites gravam no computador para guardar preferências e sessões.",
+      "E-mail: Para (destinatário principal), Cc (cópia visível) e Cco (cópia oculta: os demais destinatários não veem esse endereço). Responder envia só ao remetente; Responder a todos inclui os demais destinatários; Encaminhar envia a mensagem, com anexos, a outra pessoa."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-info-navegadores-e-correio-el-01",
+       "e": "A navegação anônima impede que o provedor de internet saiba quais sites foram acessados.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Ela apenas não guarda histórico e cookies no computador."
+      },
+      {
+       "id": "inss-nocoes-de-info-navegadores-e-correio-el-02",
+       "e": "No envio de e-mail, os destinatários inseridos no campo Cco não são visíveis para os demais destinatários.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Cco significa \"com cópia oculta\"."
+      },
+      {
+       "id": "inss-nocoes-de-info-navegadores-e-correio-el-03",
+       "e": "Ao encaminhar uma mensagem, os anexos originais podem ser enviados ao novo destinatário.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Encaminhar envia a mensagem com seus anexos."
+      },
+      {
+       "id": "inss-nocoes-de-info-navegadores-e-correio-el-04",
+       "e": "Cookies são programas maliciosos instalados pelos sites para danificar o computador.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Cookies são pequenos arquivos de texto usados para guardar preferências e sessões; não são vírus."
+      }
+     ]
+    },
+    {
+     "nome": "Segurança da informação",
+     "texto": [
+      "Pilares: confidencialidade (só quem tem autorização acessa), integridade (a informação não é alterada indevidamente) e disponibilidade (a informação está acessível quando necessário). Também se fala em autenticidade e não repúdio.",
+      "Ameaças: vírus (precisa de um hospedeiro e de execução para se propagar); worm (se propaga sozinho pela rede, explorando vulnerabilidades); cavalo de Troia (parece legítimo, mas executa ações maliciosas); ransomware (criptografa os dados e exige resgate); spyware e keylogger (espionam e capturam dados); bot (permite controle remoto, formando botnets); phishing (golpe que imita instituições para roubar dados).",
+      "Proteções: antivírus, firewall (filtra o tráfego de rede), atualizações do sistema, senhas fortes, autenticação em dois fatores e backup.",
+      "Tipos de backup: completo (copia tudo); incremental (copia o que mudou desde o último backup de qualquer tipo); diferencial (copia o que mudou desde o último backup completo)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-nocoes-de-info-seguranca-da-informacao-01",
+       "e": "O worm se diferencia do vírus por se propagar automaticamente pela rede, sem precisar se anexar a um arquivo hospedeiro.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-nocoes-de-info-seguranca-da-informacao-02",
+       "e": "O firewall é capaz de remover vírus já instalados no computador.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O firewall filtra o tráfego de rede. Quem detecta e remove vírus é o antivírus."
+      },
+      {
+       "id": "inss-nocoes-de-info-seguranca-da-informacao-03",
+       "e": "O ransomware sequestra os dados da vítima, geralmente criptografando-os, e exige pagamento para liberá-los.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O backup atualizado é a principal defesa."
+      },
+      {
+       "id": "inss-nocoes-de-info-seguranca-da-informacao-04",
+       "e": "A integridade é o princípio de segurança que garante que a informação esteja disponível sempre que necessário.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Isso é disponibilidade. A integridade garante que a informação não seja alterada indevidamente."
+      },
+      {
+       "id": "inss-nocoes-de-info-seguranca-da-informacao-05",
+       "e": "O backup diferencial copia os arquivos alterados desde o último backup completo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O incremental é que considera o último backup de qualquer tipo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Raciocínio Lógico-Matemático",
+   "assuntos": [
+    {
+     "nome": "Proposições e conectivos",
+     "texto": [
+      "Proposição é uma sentença declarativa que pode ser classificada como verdadeira ou falsa, mas não as duas coisas. Não são proposições: perguntas, ordens, exclamações e sentenças abertas (com variável, como \"x + 2 = 5\").",
+      "Proposição simples tem uma única ideia; composta une proposições por conectivos: negação (não, ~), conjunção (e, ∧), disjunção inclusiva (ou, ∨), disjunção exclusiva (ou... ou, ⊻), condicional (se... então, →) e bicondicional (se e somente se, ↔).",
+      "Valores: a conjunção só é verdadeira se as duas forem verdadeiras; a disjunção só é falsa se as duas forem falsas; a condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso; a bicondicional é verdadeira quando as duas têm o mesmo valor; a disjunção exclusiva é verdadeira quando têm valores diferentes."
+     ],
+     "questoes": [
+      {
+       "id": "inss-raciocinio-log-proposicoes-e-conectivos-01",
+       "e": "A frase \"Qual é o horário de atendimento da agência?\" é uma proposição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Perguntas não podem ser classificadas como verdadeiras ou falsas."
+      },
+      {
+       "id": "inss-raciocinio-log-proposicoes-e-conectivos-02",
+       "e": "A sentença \"x + 3 = 10\" não é uma proposição, pois o valor de x não está determinado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É uma sentença aberta."
+      },
+      {
+       "id": "inss-raciocinio-log-proposicoes-e-conectivos-03",
+       "e": "A proposição \"Se o segurado contribuiu, então terá direito ao benefício\" é falsa quando o segurado contribuiu e não teve direito ao benefício.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. A condicional só é falsa com antecedente verdadeiro e consequente falso."
+      },
+      {
+       "id": "inss-raciocinio-log-proposicoes-e-conectivos-04",
+       "e": "A proposição \"O servidor é técnico ou é analista\" é falsa quando apenas uma das partes é verdadeira.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A disjunção inclusiva é verdadeira quando pelo menos uma parte é verdadeira."
+      },
+      {
+       "id": "inss-raciocinio-log-proposicoes-e-conectivos-05",
+       "e": "Se P é falsa, a proposição P → Q é verdadeira, qualquer que seja o valor de Q.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Com antecedente falso, a condicional é sempre verdadeira."
+      }
+     ]
+    },
+    {
+     "nome": "Tabela-verdade e tautologia",
+     "texto": [
+      "O número de linhas de uma tabela-verdade é 2 elevado ao número de proposições simples distintas: 2 proposições geram 4 linhas; 3 geram 8; 4 geram 16.",
+      "Tautologia: proposição composta sempre verdadeira, quaisquer que sejam os valores das proposições simples. Exemplo: P ∨ ~P.",
+      "Contradição: proposição composta sempre falsa. Exemplo: P ∧ ~P.",
+      "Contingência: proposição que pode ser verdadeira ou falsa, dependendo dos valores das proposições simples."
+     ],
+     "questoes": [
+      {
+       "id": "inss-raciocinio-log-tabela-verdade-e-tautolo-01",
+       "e": "A tabela-verdade de uma proposição composta por 3 proposições simples distintas tem 8 linhas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. 2³ = 8."
+      },
+      {
+       "id": "inss-raciocinio-log-tabela-verdade-e-tautolo-02",
+       "e": "A proposição P ∨ ~P é uma tautologia.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Uma das duas partes é sempre verdadeira."
+      },
+      {
+       "id": "inss-raciocinio-log-tabela-verdade-e-tautolo-03",
+       "e": "A proposição P ∧ ~P é uma contingência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. P ∧ ~P é sempre falsa: é uma contradição."
+      },
+      {
+       "id": "inss-raciocinio-log-tabela-verdade-e-tautolo-04",
+       "e": "A tabela-verdade de uma proposição composta por 4 proposições simples distintas tem 8 linhas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. 2⁴ = 16 linhas."
+      }
+     ]
+    },
+    {
+     "nome": "Equivalências e negações",
+     "texto": [
+      "Equivalências da condicional: P → Q equivale a ~Q → ~P (contrapositiva) e a ~P ∨ Q. A recíproca (Q → P) não é equivalente.",
+      "Leis de De Morgan: ~(P ∧ Q) equivale a ~P ∨ ~Q; ~(P ∨ Q) equivale a ~P ∧ ~Q.",
+      "Negação da condicional: ~(P → Q) equivale a P ∧ ~Q.",
+      "Negação de quantificadores: a negação de \"Todo A é B\" é \"Algum A não é B\"; a negação de \"Nenhum A é B\" é \"Algum A é B\"; a negação de \"Algum A é B\" é \"Nenhum A é B\"."
+     ],
+     "questoes": [
+      {
+       "id": "inss-raciocinio-log-equivalencias-e-negacoes-01",
+       "e": "A proposição \"Se o segurado tem 65 anos, então pode requerer o BPC\" é equivalente a \"Se o segurado não pode requerer o BPC, então não tem 65 anos\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É a contrapositiva: P → Q ≡ ~Q → ~P."
+      },
+      {
+       "id": "inss-raciocinio-log-equivalencias-e-negacoes-02",
+       "e": "A negação de \"O sistema está lento e a fila está grande\" é \"O sistema não está lento e a fila não está grande\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Por De Morgan, a negação é \"O sistema não está lento ou a fila não está grande\"."
+      },
+      {
+       "id": "inss-raciocinio-log-equivalencias-e-negacoes-03",
+       "e": "A negação de \"Todos os requerimentos foram analisados\" é \"Algum requerimento não foi analisado\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-raciocinio-log-equivalencias-e-negacoes-04",
+       "e": "A negação de \"Se chove, então a rua alaga\" é \"Se não chove, então a rua não alaga\".",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A negação da condicional é \"Chove e a rua não alaga\"."
+      },
+      {
+       "id": "inss-raciocinio-log-equivalencias-e-negacoes-05",
+       "e": "A proposição P → Q é equivalente a ~P ∨ Q.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      }
+     ]
+    },
+    {
+     "nome": "Operações com conjuntos",
+     "texto": [
+      "União (A ∪ B): elementos que pertencem a A ou a B. Interseção (A ∩ B): elementos que pertencem a A e a B ao mesmo tempo. Diferença (A − B): elementos de A que não estão em B. Complementar: elementos do universo que não pertencem ao conjunto.",
+      "Número de elementos da união: n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Para três conjuntos: n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + n(A ∩ B ∩ C).",
+      "Em problemas com diagramas de Venn, comece pela interseção e vá preenchendo de dentro para fora."
+     ],
+     "questoes": [
+      {
+       "id": "inss-raciocinio-log-operacoes-com-conjuntos-01",
+       "e": "Se uma agência atendeu 120 pessoas, das quais 70 pediram aposentadoria, 60 pediram pensão e 20 pediram ambos, então 10 pessoas não pediram nenhum dos dois.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Pediram pelo menos um: 70 + 60 − 20 = 110. Nenhum: 120 − 110 = 10."
+      },
+      {
+       "id": "inss-raciocinio-log-operacoes-com-conjuntos-02",
+       "e": "Se A = {1, 2, 3, 4} e B = {3, 4, 5}, então A − B = {5}.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A − B são os elementos de A que não estão em B: {1, 2}."
+      },
+      {
+       "id": "inss-raciocinio-log-operacoes-com-conjuntos-03",
+       "e": "A interseção de dois conjuntos é formada pelos elementos que pertencem a ambos ao mesmo tempo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-raciocinio-log-operacoes-com-conjuntos-04",
+       "e": "Se n(A) = 30, n(B) = 20 e n(A ∩ B) = 5, então n(A ∪ B) = 50.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. n(A ∪ B) = 30 + 20 − 5 = 45."
+      }
+     ]
+    },
+    {
+     "nome": "Porcentagem",
+     "texto": [
+      "x% significa x/100. Para calcular 15% de 200: 0,15 × 200 = 30.",
+      "Aumento de x%: multiplique por (1 + x/100). Desconto de x%: multiplique por (1 − x/100).",
+      "Aumentos e descontos sucessivos se multiplicam: um aumento de 10% seguido de um desconto de 10% resulta em 1,10 × 0,90 = 0,99, isto é, uma redução de 1%.",
+      "Variação percentual = (valor final − valor inicial) ÷ valor inicial × 100."
+     ],
+     "questoes": [
+      {
+       "id": "inss-raciocinio-log-porcentagem-01",
+       "e": "Um benefício de R$ 2.000,00 reajustado em 5% passa a valer R$ 2.100,00.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. 2.000 × 1,05 = 2.100."
+      },
+      {
+       "id": "inss-raciocinio-log-porcentagem-02",
+       "e": "Um aumento de 20% seguido de um desconto de 20% faz o valor voltar ao original.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. 1,20 × 0,80 = 0,96: o valor final é 4% menor que o original."
+      },
+      {
+       "id": "inss-raciocinio-log-porcentagem-03",
+       "e": "Se o número de requerimentos passou de 400 para 500, houve aumento de 25%.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. (500 − 400) ÷ 400 = 0,25."
+      },
+      {
+       "id": "inss-raciocinio-log-porcentagem-04",
+       "e": "Dois descontos sucessivos de 10% equivalem a um desconto único de 20%.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. 0,90 × 0,90 = 0,81: o desconto total é de 19%."
+      },
+      {
+       "id": "inss-raciocinio-log-porcentagem-05",
+       "e": "30% de 30% de um valor correspondem a 9% desse valor.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. 0,30 × 0,30 = 0,09."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Seguridade Social",
+   "assuntos": [
+    {
+     "nome": "Origem e evolução da Previdência no Brasil",
+     "texto": [
+      "O marco inicial da previdência social no Brasil é a Lei Eloy Chaves (Decreto Legislativo nº 4.682/1923), que criou as Caixas de Aposentadorias e Pensões (CAPs) para os empregados das empresas ferroviárias. Cada CAP era organizada por empresa.",
+      "Na década de 1930 surgiram os Institutos de Aposentadorias e Pensões (IAPs), organizados por categoria profissional (marítimos, comerciários, bancários, industriários). A Lei Orgânica da Previdência Social (LOPS, Lei nº 3.807/1960) unificou a legislação, e em 1966 os IAPs foram unificados no Instituto Nacional de Previdência Social (INPS).",
+      "Em 1977 foi criado o SINPAS (Sistema Nacional de Previdência e Assistência Social). A Constituição de 1988 trouxe o conceito de seguridade social, reunindo saúde, previdência e assistência social.",
+      "O INSS foi criado em 1990, como autarquia federal, a partir da fusão do INPS com o IAPAS (Lei nº 8.029/1990 e Decreto nº 99.350/1990)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-seguridade-soc-origem-e-evolucao-da-pre-01",
+       "e": "A Lei Eloy Chaves, de 1923, é considerada o marco inicial da previdência social no Brasil e criou caixas de aposentadorias e pensões para os ferroviários.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O Decreto Legislativo nº 4.682/1923 criou as CAPs nas empresas ferroviárias."
+      },
+      {
+       "id": "inss-seguridade-soc-origem-e-evolucao-da-pre-02",
+       "e": "Os Institutos de Aposentadorias e Pensões (IAPs) eram organizados por empresa, enquanto as Caixas de Aposentadorias e Pensões (CAPs) eram organizadas por categoria profissional.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. É o contrário: as CAPs eram organizadas por empresa e os IAPs, por categoria profissional."
+      },
+      {
+       "id": "inss-seguridade-soc-origem-e-evolucao-da-pre-03",
+       "e": "O INSS resultou da fusão do INPS com o IAPAS, em 1990.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O INSS foi criado em 1990 pela fusão do INPS (benefícios) com o IAPAS (arrecadação)."
+      },
+      {
+       "id": "inss-seguridade-soc-origem-e-evolucao-da-pre-04",
+       "e": "O conceito de seguridade social, abrangendo saúde, previdência e assistência social, surgiu com a Lei Orgânica da Previdência Social de 1960.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O conceito de seguridade social foi adotado pela Constituição Federal de 1988. A LOPS de 1960 unificou a legislação previdenciária."
+      }
+     ]
+    },
+    {
+     "nome": "Conceito, organização e princípios da Seguridade Social",
+     "texto": [
+      "Segundo o art. 194 da Constituição, a seguridade social é o conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.",
+      "A saúde é direito de todos, independentemente de contribuição. A assistência social é prestada a quem dela necessitar, também sem contribuição. Já a previdência social tem caráter contributivo e filiação obrigatória.",
+      "Princípios (objetivos) do art. 194, parágrafo único: universalidade da cobertura e do atendimento; uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais; seletividade e distributividade; irredutibilidade do valor dos benefícios; equidade na forma de participação no custeio; diversidade da base de financiamento; e caráter democrático e descentralizado da administração, com gestão quadripartite (trabalhadores, empregadores, aposentados e Governo).",
+      "Regra da contrapartida (art. 195, § 5º): nenhum benefício ou serviço da seguridade social pode ser criado, majorado ou estendido sem a correspondente fonte de custeio total. As contribuições sociais só podem ser exigidas 90 dias após a publicação da lei que as instituiu ou modificou (anterioridade nonagesimal)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-seguridade-soc-conceito-organizacao-e-p-01",
+       "e": "A seguridade social compreende ações destinadas a assegurar os direitos relativos à saúde, à previdência social e à assistência social.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É o conceito do art. 194 da Constituição."
+      },
+      {
+       "id": "inss-seguridade-soc-conceito-organizacao-e-p-02",
+       "e": "Assim como a previdência social, a assistência social exige contribuição prévia do beneficiário.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A assistência social é prestada a quem dela necessitar, independentemente de contribuição. Só a previdência é contributiva."
+      },
+      {
+       "id": "inss-seguridade-soc-conceito-organizacao-e-p-03",
+       "e": "A gestão da seguridade social é quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 194, parágrafo único, VII, da Constituição."
+      },
+      {
+       "id": "inss-seguridade-soc-conceito-organizacao-e-p-04",
+       "e": "Por força da regra da contrapartida, um benefício da seguridade social pode ser criado por lei mesmo sem fonte de custeio, desde que a fonte seja definida no exercício financeiro seguinte.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O art. 195, § 5º, exige a correspondente fonte de custeio total no momento da criação, majoração ou extensão."
+      },
+      {
+       "id": "inss-seguridade-soc-conceito-organizacao-e-p-05",
+       "e": "As contribuições sociais destinadas à seguridade social só podem ser exigidas após decorridos 90 dias da publicação da lei que as instituiu ou modificou.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É a anterioridade nonagesimal do art. 195, § 6º. Não se aplica a elas a anterioridade do exercício financeiro."
+      }
+     ]
+    },
+    {
+     "nome": "Legislação previdenciária: fontes e aplicação",
+     "texto": [
+      "A principal fonte do direito previdenciário é a Constituição (arts. 194 a 204). Abaixo dela estão as leis: Lei nº 8.212/1991 (custeio e organização da seguridade), Lei nº 8.213/1991 (planos de benefícios), Lei nº 8.742/1993 (LOAS), além de leis complementares como a LC nº 142/2013.",
+      "O Decreto nº 3.048/1999 (Regulamento da Previdência Social) detalha as leis e não pode inovar nem contrariá-las. As instruções normativas do INSS, como a IN PRES/INSS nº 128/2022, orientam a aplicação das normas pelos servidores.",
+      "Na interpretação, valem os métodos clássicos (literal, sistemático, histórico, teleológico). Na integração de lacunas, usam-se a analogia, os costumes e os princípios gerais. O direito previdenciário tem autonomia científica e didática, mas mantém relação com o direito constitucional, tributário, trabalhista e administrativo.",
+      "Para a concessão de benefícios, aplica-se em regra a lei vigente na data em que o segurado reuniu os requisitos (princípio tempus regit actum)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-seguridade-soc-legislacao-previdenciari-01",
+       "e": "O Decreto nº 3.048/1999 pode criar requisitos para a concessão de benefícios não previstos na Lei nº 8.213/1991.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O decreto regulamentar serve para a fiel execução da lei e não pode inovar no ordenamento nem contrariá-la."
+      },
+      {
+       "id": "inss-seguridade-soc-legislacao-previdenciari-02",
+       "e": "A Lei nº 8.212/1991 trata da organização da seguridade social e do seu plano de custeio, enquanto a Lei nº 8.213/1991 trata dos planos de benefícios da previdência social.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É a divisão clássica entre custeio (8.212) e benefícios (8.213)."
+      },
+      {
+       "id": "inss-seguridade-soc-legislacao-previdenciari-03",
+       "e": "Em regra, aplica-se ao benefício previdenciário a lei vigente na data em que o segurado preencheu os requisitos para obtê-lo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É o princípio tempus regit actum, que protege o direito adquirido."
+      },
+      {
+       "id": "inss-seguridade-soc-legislacao-previdenciari-04",
+       "e": "Por ser ramo autônomo, o direito previdenciário não se relaciona com o direito tributário.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. As contribuições previdenciárias têm natureza tributária, por isso há relação direta com o direito tributário."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Segurados e Contribuintes do RGPS",
+   "assuntos": [
+    {
+     "nome": "Segurados obrigatórios",
+     "texto": [
+      "São segurados obrigatórios do RGPS, conforme o art. 11 da Lei nº 8.213/1991: o empregado, o empregado doméstico, o contribuinte individual, o trabalhador avulso e o segurado especial.",
+      "Empregado é quem presta serviço de natureza urbana ou rural à empresa, em caráter não eventual, sob subordinação e mediante remuneração. Também é segurado empregado o servidor ocupante exclusivamente de cargo em comissão, sem vínculo efetivo, e o brasileiro contratado no Brasil para trabalhar em sucursal ou agência de empresa nacional no exterior.",
+      "Empregado doméstico presta serviço de forma contínua, subordinada, onerosa e pessoal, de finalidade não lucrativa, à pessoa ou à família, no âmbito residencial, por mais de 2 dias por semana. A diarista que trabalha até 2 dias por semana na mesma residência é contribuinte individual.",
+      "Contribuinte individual: empresário, autônomo, sócio que recebe pró-labore, síndico remunerado, ministro de confissão religiosa, microempreendedor individual. Trabalhador avulso presta serviço a diversas empresas, sem vínculo empregatício, com intermediação obrigatória do órgão gestor de mão de obra (OGMO) ou do sindicato.",
+      "Segurado especial: produtor rural pessoa física, pescador artesanal e assemelhados que trabalham individualmente ou em regime de economia familiar, em área de até 4 módulos fiscais, além do cônjuge e dos filhos maiores de 16 anos que trabalhem com o grupo familiar."
+     ],
+     "questoes": [
+      {
+       "id": "inss-segurados-e-co-segurados-obrigatorios-01",
+       "e": "O servidor público ocupante exclusivamente de cargo em comissão, sem vínculo efetivo com a administração, é segurado obrigatório do RGPS na condição de empregado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 11, I, g, da Lei nº 8.213/1991 e art. 40, § 13, da Constituição."
+      },
+      {
+       "id": "inss-segurados-e-co-segurados-obrigatorios-02",
+       "e": "A diarista que presta serviços em uma mesma residência por até 2 dias na semana é segurada empregada doméstica.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A LC nº 150/2015 exige mais de 2 dias por semana para caracterizar o vínculo doméstico. Até 2 dias, ela é contribuinte individual."
+      },
+      {
+       "id": "inss-segurados-e-co-segurados-obrigatorios-03",
+       "e": "O trabalhador avulso presta serviços a diversas empresas, sem vínculo empregatício, com a intermediação obrigatória do órgão gestor de mão de obra ou do sindicato da categoria.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É a definição do art. 11, VI, da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-segurados-e-co-segurados-obrigatorios-04",
+       "e": "O ministro de confissão religiosa é segurado obrigatório na condição de empregado da entidade religiosa.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O ministro de confissão religiosa é segurado contribuinte individual."
+      },
+      {
+       "id": "inss-segurados-e-co-segurados-obrigatorios-05",
+       "e": "O segurado especial exerce sua atividade individualmente ou em regime de economia familiar, em área de até 4 módulos fiscais.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 11, VII, da Lei nº 8.213/1991."
+      }
+     ]
+    },
+    {
+     "nome": "Segurado facultativo, filiação e inscrição",
+     "texto": [
+      "Segurado facultativo é a pessoa maior de 16 anos que se filia ao RGPS mediante contribuição, desde que não esteja exercendo atividade que a enquadre como segurado obrigatório. Exemplos: dona de casa, estudante, síndico não remunerado, desempregado.",
+      "É vedada a filiação ao RGPS, como segurado facultativo, de pessoa participante de regime próprio de previdência (art. 201, § 5º, da Constituição).",
+      "Filiação é o vínculo jurídico entre o segurado e a previdência. Para os segurados obrigatórios, ela decorre automaticamente do exercício de atividade remunerada. Para o facultativo, decorre da inscrição formalizada com o pagamento da primeira contribuição.",
+      "Inscrição é o ato de cadastro do segurado no RGPS, com a comprovação dos dados pessoais. A idade mínima para filiação é 16 anos, salvo na condição de menor aprendiz, a partir dos 14 anos."
+     ],
+     "questoes": [
+      {
+       "id": "inss-segurados-e-co-segurado-facultativo-fil-01",
+       "e": "Para o segurado obrigatório, a filiação ao RGPS decorre automaticamente do exercício de atividade remunerada.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 20 do Decreto nº 3.048/1999."
+      },
+      {
+       "id": "inss-segurados-e-co-segurado-facultativo-fil-02",
+       "e": "O servidor público vinculado a regime próprio de previdência pode filiar-se ao RGPS como segurado facultativo para complementar sua aposentadoria.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A Constituição (art. 201, § 5º) veda a filiação como facultativo de participante de regime próprio."
+      },
+      {
+       "id": "inss-segurados-e-co-segurado-facultativo-fil-03",
+       "e": "A filiação do segurado facultativo ocorre com a inscrição formalizada e o pagamento da primeira contribuição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Para o facultativo, filiação depende de inscrição e do primeiro recolhimento."
+      },
+      {
+       "id": "inss-segurados-e-co-segurado-facultativo-fil-04",
+       "e": "A idade mínima para a filiação ao RGPS é de 14 anos em qualquer situação.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A regra é 16 anos. Aos 14 anos, só na condição de menor aprendiz."
+      }
+     ]
+    },
+    {
+     "nome": "Empresa e empregador doméstico",
+     "texto": [
+      "Para a previdência social, empresa é a firma individual ou a sociedade que assume o risco de atividade econômica urbana ou rural, com fins lucrativos ou não, bem como os órgãos e entidades da administração pública direta, indireta e fundacional (art. 15 da Lei nº 8.212/1991).",
+      "Equiparam-se a empresa, por exemplo: o contribuinte individual em relação ao segurado que lhe presta serviço, a cooperativa, a associação ou entidade de qualquer natureza, a missão diplomática e a repartição consular de carreira estrangeiras.",
+      "Empregador doméstico é a pessoa ou a família que admite a seu serviço, sem finalidade lucrativa, empregado doméstico.",
+      "As contribuições do empregador doméstico e do empregado doméstico são recolhidas de forma unificada pelo eSocial (DAE), até o dia 7 do mês seguinte ao da competência."
+     ],
+     "questoes": [
+      {
+       "id": "inss-segurados-e-co-empresa-e-empregador-dom-01",
+       "e": "Os órgãos e entidades da administração pública são considerados empresa para fins de custeio da seguridade social.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O art. 15, I, da Lei nº 8.212/1991 inclui os órgãos e entidades da administração pública no conceito de empresa."
+      },
+      {
+       "id": "inss-segurados-e-co-empresa-e-empregador-dom-02",
+       "e": "Empregador doméstico é a pessoa ou família que admite empregado doméstico em atividade com finalidade lucrativa.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O conceito exige ausência de finalidade lucrativa."
+      },
+      {
+       "id": "inss-segurados-e-co-empresa-e-empregador-dom-03",
+       "e": "O contribuinte individual equipara-se a empresa em relação ao segurado que lhe presta serviço.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 15, parágrafo único, da Lei nº 8.212/1991."
+      },
+      {
+       "id": "inss-segurados-e-co-empresa-e-empregador-dom-04",
+       "e": "As contribuições relativas ao empregado doméstico são recolhidas pelo eSocial até o dia 7 do mês seguinte ao da competência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Prazo fixado pela LC nº 150/2015."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Custeio da Seguridade Social",
+   "assuntos": [
+    {
+     "nome": "Financiamento e contribuições sociais",
+     "texto": [
+      "A seguridade social é financiada por toda a sociedade, de forma direta e indireta, com recursos dos orçamentos da União, dos Estados, do DF e dos Municípios e com contribuições sociais (art. 195 da Constituição).",
+      "Contribuições da empresa: 20% sobre o total das remunerações pagas aos segurados empregados e avulsos; 20% sobre o que pagar aos contribuintes individuais que lhe prestam serviço; e a contribuição para o financiamento dos benefícios por incapacidade decorrente dos riscos ambientais do trabalho (RAT/GILRAT) de 1%, 2% ou 3%, conforme o risco seja leve, médio ou grave, ajustada pelo Fator Acidentário de Prevenção (FAP). Bancos e instituições financeiras pagam adicional.",
+      "Segurados empregado, doméstico e avulso: alíquotas progressivas de 7,5%, 9%, 12% e 14%, aplicadas por faixa do salário de contribuição (EC nº 103/2019).",
+      "Contribuinte individual e facultativo: 20% sobre o salário de contribuição. No plano simplificado, 11% sobre o salário mínimo; para o microempreendedor individual (MEI) e para o facultativo sem renda própria de família de baixa renda inscrita no CadÚnico, 5% sobre o salário mínimo. O segurado especial contribui sobre a receita bruta da comercialização da sua produção.",
+      "Também financiam a seguridade a contribuição sobre a receita ou faturamento (Cofins), sobre o lucro (CSLL), a do importador e a receita de concursos de prognósticos."
+     ],
+     "questoes": [
+      {
+       "id": "inss-custeio-da-seg-financiamento-e-contribu-01",
+       "e": "A contribuição da empresa sobre a folha de salários dos segurados empregados e avulsos é de 20%, além da contribuição para o RAT.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 22, I e II, da Lei nº 8.212/1991."
+      },
+      {
+       "id": "inss-custeio-da-seg-financiamento-e-contribu-02",
+       "e": "Após a EC nº 103/2019, a contribuição do segurado empregado passou a ser calculada por alíquotas progressivas de 7,5%, 9%, 12% e 14%, incidentes por faixas do salário de contribuição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. As alíquotas incidem de forma progressiva, faixa a faixa, como no imposto de renda."
+      },
+      {
+       "id": "inss-custeio-da-seg-financiamento-e-contribu-03",
+       "e": "A alíquota do RAT/GILRAT é fixa em 3% para todas as empresas, independentemente do grau de risco da atividade.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. É de 1%, 2% ou 3%, conforme o risco seja leve, médio ou grave, podendo ser ajustada pelo FAP."
+      },
+      {
+       "id": "inss-custeio-da-seg-financiamento-e-contribu-04",
+       "e": "O microempreendedor individual contribui com 5% sobre o salário mínimo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É uma das hipóteses de alíquota reduzida do art. 21, § 2º, da Lei nº 8.212/1991."
+      },
+      {
+       "id": "inss-custeio-da-seg-financiamento-e-contribu-05",
+       "e": "A receita de concursos de prognósticos não integra o financiamento da seguridade social.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O art. 195, III, da Constituição prevê a contribuição sobre a receita de concursos de prognósticos."
+      }
+     ]
+    },
+    {
+     "nome": "Salário de contribuição",
+     "texto": [
+      "Salário de contribuição é a base de cálculo da contribuição do segurado. Para o empregado e o avulso, é a remuneração recebida no mês, destinada a retribuir o trabalho. Para o contribuinte individual, a remuneração auferida no mês. Para o facultativo, o valor por ele declarado.",
+      "Limite mínimo: o salário mínimo (ou o piso legal da categoria). Limite máximo: o teto do RGPS, reajustado na mesma data e com os mesmos índices dos benefícios.",
+      "Não integram o salário de contribuição, entre outras parcelas: férias indenizadas e o respectivo adicional de 1/3; vale-transporte; ajuda de custo; diárias para viagens; participação nos lucros paga conforme lei específica; abono do PIS/Pasep; auxílio-alimentação, vedado o pagamento em dinheiro.",
+      "O salário-maternidade é o único benefício que integra o salário de contribuição. A gratificação natalina (13º) também integra, mas não entra no cálculo do salário de benefício.",
+      "Após a EC nº 103/2019, só é considerada para fins previdenciários a competência cujo recolhimento seja igual ou superior à contribuição mínima mensal. O segurado pode complementar o valor, utilizar o excedente de outra competência ou agrupar contribuições."
+     ],
+     "questoes": [
+      {
+       "id": "inss-custeio-da-seg-salario-de-contribuicao-01",
+       "e": "O salário-maternidade é considerado salário de contribuição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É o único benefício previdenciário que integra o salário de contribuição."
+      },
+      {
+       "id": "inss-custeio-da-seg-salario-de-contribuicao-02",
+       "e": "As férias indenizadas e o respectivo adicional de 1/3 integram o salário de contribuição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. As férias indenizadas e o terço correspondente não integram o salário de contribuição (art. 28, § 9º, d, da Lei nº 8.212/1991)."
+      },
+      {
+       "id": "inss-custeio-da-seg-salario-de-contribuicao-03",
+       "e": "O limite máximo do salário de contribuição é reajustado na mesma data e pelos mesmos índices aplicados aos benefícios do RGPS.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 28, § 5º, da Lei nº 8.212/1991."
+      },
+      {
+       "id": "inss-custeio-da-seg-salario-de-contribuicao-04",
+       "e": "A gratificação natalina integra o salário de contribuição e também é computada no cálculo do salário de benefício.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O 13º integra o salário de contribuição, mas não é considerado no cálculo do salário de benefício."
+      },
+      {
+       "id": "inss-custeio-da-seg-salario-de-contribuicao-05",
+       "e": "Após a EC nº 103/2019, a competência com contribuição abaixo do mínimo mensal pode ser aproveitada se o segurado complementar o recolhimento.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. A Constituição permite complementar, utilizar excedente ou agrupar contribuições (art. 195, § 14)."
+      }
+     ]
+    },
+    {
+     "nome": "Arrecadação, recolhimento e penalidades",
+     "texto": [
+      "A arrecadação, a fiscalização e a cobrança das contribuições sociais previdenciárias são de competência da Secretaria Especial da Receita Federal do Brasil (Lei nº 11.457/2007). Ao INSS cabe a concessão e a manutenção dos benefícios.",
+      "A empresa é obrigada a arrecadar a contribuição dos segurados empregados e avulsos a seu serviço, descontando-a da remuneração, e a recolhê-la junto com a contribuição patronal até o dia 20 do mês seguinte ao da competência (antecipando-se para o dia útil anterior se não houver expediente bancário).",
+      "O contribuinte individual e o facultativo recolhem a própria contribuição até o dia 15 do mês seguinte ao da competência (prorrogando-se para o dia útil seguinte).",
+      "O recolhimento em atraso sujeita o devedor a juros de mora (taxa Selic) e multa de mora."
+     ],
+     "questoes": [
+      {
+       "id": "inss-custeio-da-seg-arrecadacao-recolhimento-01",
+       "e": "A fiscalização e a cobrança das contribuições previdenciárias são de competência do INSS.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Desde a Lei nº 11.457/2007, essas atribuições são da Receita Federal do Brasil."
+      },
+      {
+       "id": "inss-custeio-da-seg-arrecadacao-recolhimento-02",
+       "e": "A empresa deve recolher as contribuições descontadas dos empregados até o dia 20 do mês seguinte ao da competência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 30, I, b, da Lei nº 8.212/1991."
+      },
+      {
+       "id": "inss-custeio-da-seg-arrecadacao-recolhimento-03",
+       "e": "O contribuinte individual deve recolher sua contribuição até o dia 15 do mês seguinte ao da competência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 30, II, da Lei nº 8.212/1991."
+      },
+      {
+       "id": "inss-custeio-da-seg-arrecadacao-recolhimento-04",
+       "e": "O desconto da contribuição do empregado é responsabilidade do próprio empregado, cabendo à empresa apenas informá-lo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A empresa é obrigada a arrecadar a contribuição, descontando-a da remuneração, e a recolhê-la."
+      }
+     ]
+    },
+    {
+     "nome": "Decadência e prescrição",
+     "texto": [
+      "Custeio: as contribuições previdenciárias têm natureza tributária. O prazo para a Receita Federal constituir o crédito (decadência) e para cobrá-lo (prescrição) é de 5 anos, conforme o Código Tributário Nacional. O STF, na Súmula Vinculante nº 8, declarou inconstitucionais os arts. 45 e 46 da Lei nº 8.212/1991, que fixavam prazos de 10 anos.",
+      "Benefícios: é de 10 anos o prazo de decadência do direito do segurado de pedir a revisão do ato de concessão, indeferimento, cancelamento ou cessação do benefício (art. 103 da Lei nº 8.213/1991).",
+      "Prescreve em 5 anos o direito de haver prestações vencidas, restituições ou diferenças devidas pela previdência, contados da data em que deveriam ter sido pagas.",
+      "O direito do INSS de anular os atos administrativos de que decorram efeitos favoráveis aos beneficiários decai em 10 anos, salvo comprovada má-fé (art. 103-A da Lei nº 8.213/1991)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-custeio-da-seg-decadencia-e-prescricao-01",
+       "e": "O prazo decadencial para o segurado pedir a revisão do ato de concessão de benefício é de 10 anos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 103 da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-custeio-da-seg-decadencia-e-prescricao-02",
+       "e": "As parcelas de benefício vencidas há mais de 5 anos estão prescritas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. A prescrição das prestações é quinquenal (art. 103, parágrafo único)."
+      },
+      {
+       "id": "inss-custeio-da-seg-decadencia-e-prescricao-03",
+       "e": "O prazo decadencial para a constituição de créditos de contribuições previdenciárias é de 10 anos, conforme a Lei nº 8.212/1991.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A Súmula Vinculante nº 8 do STF declarou esse prazo inconstitucional. Aplica-se o prazo de 5 anos do CTN."
+      },
+      {
+       "id": "inss-custeio-da-seg-decadencia-e-prescricao-04",
+       "e": "O INSS pode anular, a qualquer tempo, atos que concederam benefícios indevidamente, mesmo sem má-fé do beneficiário.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Sem má-fé, o direito de anular decai em 10 anos (art. 103-A da Lei nº 8.213/1991)."
+      }
+     ]
+    },
+    {
+     "nome": "Crimes contra a Previdência Social",
+     "texto": [
+      "Apropriação indébita previdenciária (art. 168-A do Código Penal): deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal. Pena: reclusão de 2 a 5 anos e multa. Extingue-se a punibilidade se o agente, espontaneamente, declara, confessa e paga as contribuições antes do início da ação fiscal.",
+      "Sonegação de contribuição previdenciária (art. 337-A do Código Penal): suprimir ou reduzir contribuição social previdenciária mediante condutas como omitir segurados da folha de pagamento ou deixar de lançar remunerações na contabilidade.",
+      "Inserção de dados falsos em sistema de informações (art. 313-A do Código Penal): crime praticado por funcionário autorizado que insere dados falsos ou altera indevidamente dados nos sistemas da administração para obter vantagem indevida.",
+      "Estelionato praticado contra entidade de direito público, como o INSS, tem a pena aumentada de 1/3 (art. 171, § 3º, do Código Penal)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-custeio-da-seg-crimes-contra-a-previden-01",
+       "e": "Deixar de repassar à previdência as contribuições descontadas dos empregados configura o crime de apropriação indébita previdenciária.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É a conduta do art. 168-A do Código Penal."
+      },
+      {
+       "id": "inss-custeio-da-seg-crimes-contra-a-previden-02",
+       "e": "No crime de apropriação indébita previdenciária, a punibilidade é extinta se o agente confessar e pagar as contribuições espontaneamente antes do início da ação fiscal.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 168-A, § 2º, do Código Penal."
+      },
+      {
+       "id": "inss-custeio-da-seg-crimes-contra-a-previden-03",
+       "e": "O estelionato contra o INSS recebe a mesma pena do estelionato comum, sem qualquer aumento.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Quando praticado contra entidade de direito público, a pena é aumentada de 1/3 (art. 171, § 3º)."
+      },
+      {
+       "id": "inss-custeio-da-seg-crimes-contra-a-previden-04",
+       "e": "O crime de inserção de dados falsos em sistema de informações pode ser praticado por qualquer pessoa, ainda que não seja funcionário público.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O art. 313-A exige que o agente seja funcionário autorizado a operar o sistema."
+      }
+     ]
+    },
+    {
+     "nome": "Recursos das decisões administrativas",
+     "texto": [
+      "Das decisões do INSS em processos de interesse dos beneficiários cabe recurso ao Conselho de Recursos da Previdência Social (CRPS), órgão colegiado de controle jurisdicional administrativo.",
+      "O CRPS é composto pelas Juntas de Recursos, que julgam em primeira instância recursal, pelas Câmaras de Julgamento, que julgam em segunda instância, e pelo Conselho Pleno, que uniformiza a jurisprudência administrativa.",
+      "O prazo para interpor recurso e para oferecer contrarrazões é de 30 dias, contados da ciência da decisão.",
+      "A propositura de ação judicial com o mesmo objeto do processo administrativo importa renúncia ao direito de recorrer na esfera administrativa e desistência do recurso interposto."
+     ],
+     "questoes": [
+      {
+       "id": "inss-custeio-da-seg-recursos-das-decisoes-ad-01",
+       "e": "O prazo para o beneficiário recorrer de decisão do INSS é de 30 dias, contados da ciência da decisão.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O Regulamento da Previdência Social (Decreto nº 3.048/1999) fixa 30 dias para recorrer e para contrarrazoar."
+      },
+      {
+       "id": "inss-custeio-da-seg-recursos-das-decisoes-ad-02",
+       "e": "As Câmaras de Julgamento do CRPS julgam os recursos em primeira instância.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Em primeira instância julgam as Juntas de Recursos. As Câmaras de Julgamento atuam na segunda instância."
+      },
+      {
+       "id": "inss-custeio-da-seg-recursos-das-decisoes-ad-03",
+       "e": "Ajuizar ação judicial com o mesmo objeto do processo administrativo importa desistência do recurso administrativo interposto.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. A via judicial sobre o mesmo pedido implica renúncia ao recurso administrativo."
+      },
+      {
+       "id": "inss-custeio-da-seg-recursos-das-decisoes-ad-04",
+       "e": "O prazo para oferecer contrarrazões ao recurso é de 15 dias.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O prazo para contrarrazões também é de 30 dias."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Benefícios do RGPS",
+   "assuntos": [
+    {
+     "nome": "Beneficiários e dependentes",
+     "texto": [
+      "Os beneficiários do RGPS são os segurados e os seus dependentes. Os dependentes estão divididos em três classes (art. 16 da Lei nº 8.213/1991).",
+      "Classe I: cônjuge, companheiro(a) e filho não emancipado, de qualquer condição, menor de 21 anos ou inválido ou que tenha deficiência intelectual, mental ou grave. Classe II: os pais. Classe III: o irmão não emancipado, menor de 21 anos ou inválido ou com deficiência intelectual, mental ou grave.",
+      "A dependência econômica da classe I é presumida. A das demais classes deve ser comprovada. A existência de dependente de uma classe exclui do direito os das classes seguintes.",
+      "O enteado e o menor tutelado equiparam-se a filho, mediante declaração do segurado e comprovação da dependência econômica."
+     ],
+     "questoes": [
+      {
+       "id": "inss-beneficios-do-beneficiarios-e-dependen-01",
+       "e": "A existência de dependente da classe I exclui do direito às prestações os dependentes das classes II e III.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 16, § 1º, da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-beneficiarios-e-dependen-02",
+       "e": "A dependência econômica dos pais do segurado é presumida.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Só é presumida a dependência da classe I. Pais (classe II) precisam comprovar."
+      },
+      {
+       "id": "inss-beneficios-do-beneficiarios-e-dependen-03",
+       "e": "O enteado equipara-se a filho para fins previdenciários, mediante declaração do segurado e comprovação de dependência econômica.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 16, § 2º, da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-beneficiarios-e-dependen-04",
+       "e": "O filho não emancipado é dependente até completar 24 anos, se estiver cursando ensino superior.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A Lei nº 8.213/1991 fixa o limite em 21 anos, sem prorrogação por estudo universitário."
+      }
+     ]
+    },
+    {
+     "nome": "Carência",
+     "texto": [
+      "Período de carência é o número mínimo de contribuições mensais indispensáveis para que o beneficiário tenha direito ao benefício (art. 24 da Lei nº 8.213/1991).",
+      "Exigem 12 contribuições: auxílio por incapacidade temporária e aposentadoria por incapacidade permanente. Exigem 180 contribuições: aposentadoria programada (por idade) e aposentadoria especial. Exige 10 contribuições: salário-maternidade da contribuinte individual, da segurada especial e da facultativa. Exige 24 contribuições: auxílio-reclusão.",
+      "Independem de carência: pensão por morte, salário-família, auxílio-acidente, salário-maternidade da empregada, da doméstica e da avulsa, serviço social, reabilitação profissional e os benefícios por incapacidade decorrentes de acidente de qualquer natureza, de doença profissional ou do trabalho ou das doenças graves listadas em norma.",
+      "Se o segurado perder a qualidade de segurado, ao se filiar novamente precisa cumprir metade da carência para ter direito aos benefícios por incapacidade, ao salário-maternidade e ao auxílio-reclusão (art. 27-A)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-beneficios-do-carencia-01",
+       "e": "A pensão por morte independe de carência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 26, I, da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-carencia-02",
+       "e": "A carência do auxílio por incapacidade temporária é de 12 contribuições mensais, salvo nos casos de acidente de qualquer natureza ou doenças graves listadas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 25, I, e art. 26, II, da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-carencia-03",
+       "e": "O salário-maternidade da segurada empregada exige carência de 10 contribuições.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Para empregada, doméstica e avulsa não há carência. As 10 contribuições são exigidas da contribuinte individual, da especial e da facultativa."
+      },
+      {
+       "id": "inss-beneficios-do-carencia-04",
+       "e": "O auxílio-reclusão independe de carência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Desde a Lei nº 13.846/2019, o auxílio-reclusão exige carência de 24 contribuições mensais."
+      },
+      {
+       "id": "inss-beneficios-do-carencia-05",
+       "e": "A aposentadoria especial exige carência de 180 contribuições mensais.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 25, II, da Lei nº 8.213/1991."
+      }
+     ]
+    },
+    {
+     "nome": "Aposentadorias",
+     "texto": [
+      "Aposentadoria programada (após a EC nº 103/2019, para quem se filiou depois da reforma): 65 anos de idade para homens e 62 para mulheres, com 20 anos de contribuição para homens e 15 para mulheres. Para trabalhadores rurais e segurados especiais, a idade é reduzida em 5 anos: 60 anos para homens e 55 para mulheres.",
+      "Valor das aposentadorias, em regra: 60% da média de todos os salários de contribuição desde julho de 1994, mais 2% para cada ano de contribuição que exceder 20 anos (homens) ou 15 anos (mulheres).",
+      "Aposentadoria por incapacidade permanente: devida ao segurado considerado incapaz e insuscetível de reabilitação para atividade que lhe garanta a subsistência. Segue a regra dos 60% + 2%, mas é de 100% da média quando decorrer de acidente do trabalho, doença profissional ou do trabalho. O valor é acrescido de 25% se o aposentado precisar da assistência permanente de outra pessoa.",
+      "Aposentadoria especial: devida a quem trabalha exposto a agentes nocivos à saúde. Após a EC nº 103/2019, exige idade mínima de 55, 58 ou 60 anos, conforme a atividade exija 15, 20 ou 25 anos de exposição.",
+      "Professor que comprove tempo de efetivo exercício nas funções de magistério na educação infantil e no ensino fundamental e médio: 60 anos (homem) e 57 anos (mulher), com 25 anos de contribuição."
+     ],
+     "questoes": [
+      {
+       "id": "inss-beneficios-do-aposentadorias-01",
+       "e": "Pelas regras permanentes da EC nº 103/2019, a mulher que se filiou ao RGPS após a reforma pode se aposentar aos 62 anos, com pelo menos 15 anos de contribuição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 19 da EC nº 103/2019."
+      },
+      {
+       "id": "inss-beneficios-do-aposentadorias-02",
+       "e": "O acréscimo de 25% no valor da aposentadoria é devido a qualquer aposentado com mais de 80 anos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O acréscimo de 25% é devido ao aposentado por incapacidade permanente que necessite da assistência permanente de outra pessoa."
+      },
+      {
+       "id": "inss-beneficios-do-aposentadorias-03",
+       "e": "A aposentadoria por incapacidade permanente decorrente de acidente do trabalho corresponde a 100% do salário de benefício.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. A EC nº 103/2019 manteve 100% nos casos de acidente do trabalho, doença profissional ou do trabalho."
+      },
+      {
+       "id": "inss-beneficios-do-aposentadorias-04",
+       "e": "Para os trabalhadores rurais, a idade mínima da aposentadoria é reduzida em 5 anos: 60 anos para homens e 55 para mulheres.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 201, § 7º, II, da Constituição."
+      },
+      {
+       "id": "inss-beneficios-do-aposentadorias-05",
+       "e": "O valor da aposentadoria programada é de 70% da média dos salários de contribuição, mais 1% por ano de contribuição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A regra da EC nº 103/2019 é 60% da média, mais 2% por ano que exceder 20 anos (homens) ou 15 anos (mulheres)."
+      }
+     ]
+    },
+    {
+     "nome": "Auxílios por incapacidade, acidente e reclusão",
+     "texto": [
+      "Auxílio por incapacidade temporária (antigo auxílio-doença): devido ao segurado que ficar incapacitado para o seu trabalho por mais de 15 dias consecutivos. Corresponde a 91% do salário de benefício, sem superar a média dos últimos 12 salários de contribuição. Para o empregado, a empresa paga os primeiros 15 dias, e o INSS paga a partir do 16º dia.",
+      "Auxílio-acidente: indenização paga ao segurado quando, após a consolidação das lesões decorrentes de acidente de qualquer natureza, resultarem sequelas que reduzam a capacidade para o trabalho habitual. Corresponde a 50% do salário de benefício, independe de carência e pode ser inferior ao salário mínimo. É devido ao empregado, ao doméstico, ao avulso e ao segurado especial, mas não ao contribuinte individual nem ao facultativo. Cessa com a aposentadoria.",
+      "Auxílio-reclusão: devido aos dependentes do segurado de baixa renda recolhido à prisão em regime fechado. Exige carência de 24 contribuições e, até lei posterior, não pode exceder o valor de um salário mínimo.",
+      "Salário-família: devido ao segurado empregado, doméstico e avulso de baixa renda, por filho de até 14 anos ou inválido. É pago pela empresa ou pelo empregador doméstico, que compensa o valor nas contribuições."
+     ],
+     "questoes": [
+      {
+       "id": "inss-beneficios-do-auxilios-por-incapacidad-01",
+       "e": "Para o segurado empregado, o INSS paga o auxílio por incapacidade temporária a partir do 16º dia de afastamento.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Os primeiros 15 dias são pagos pela empresa (art. 60, § 3º, da Lei nº 8.213/1991)."
+      },
+      {
+       "id": "inss-beneficios-do-auxilios-por-incapacidad-02",
+       "e": "O auxílio-acidente é devido ao contribuinte individual.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O auxílio-acidente é devido ao empregado, ao doméstico, ao avulso e ao segurado especial, não ao contribuinte individual nem ao facultativo."
+      },
+      {
+       "id": "inss-beneficios-do-auxilios-por-incapacidad-03",
+       "e": "Por ter natureza indenizatória, o auxílio-acidente pode ter valor inferior ao salário mínimo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Ele não substitui a renda do segurado, por isso pode ser menor que o salário mínimo."
+      },
+      {
+       "id": "inss-beneficios-do-auxilios-por-incapacidad-04",
+       "e": "O auxílio-reclusão é devido aos dependentes do segurado preso em regime semiaberto.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Desde a Lei nº 13.846/2019, o benefício é devido apenas quando o segurado está recolhido em regime fechado."
+      },
+      {
+       "id": "inss-beneficios-do-auxilios-por-incapacidad-05",
+       "e": "O auxílio por incapacidade temporária corresponde a 91% do salário de benefício.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 61 da Lei nº 8.213/1991."
+      }
+     ]
+    },
+    {
+     "nome": "Pensão por morte e salário-maternidade",
+     "texto": [
+      "Pensão por morte: devida ao conjunto de dependentes do segurado que falecer, aposentado ou não. Após a EC nº 103/2019, corresponde a uma cota familiar de 50% do valor da aposentadoria do falecido (ou da aposentadoria por incapacidade permanente a que teria direito), mais 10% por dependente, até 100%. As cotas cessam e não se revertem aos demais dependentes.",
+      "A pensão do cônjuge ou companheiro tem duração variável conforme a idade dele na data do óbito, e só é vitalícia a partir de determinada idade. Se o óbito ocorrer sem que o segurado tenha 18 contribuições, ou se o casamento ou união tiver menos de 2 anos, a pensão dura apenas 4 meses, salvo se a morte decorrer de acidente ou doença profissional.",
+      "Salário-maternidade: devido à segurada durante 120 dias, com início até 28 dias antes do parto. Também é devido em caso de adoção ou guarda judicial para fins de adoção, inclusive ao segurado homem adotante.",
+      "A pensão por morte independe de carência, mas exige que o falecido tivesse qualidade de segurado na data do óbito (ou já tivesse direito a alguma aposentadoria)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-beneficios-do-pensao-por-morte-e-salar-01",
+       "e": "Após a EC nº 103/2019, a pensão por morte corresponde a uma cota familiar de 50% mais 10% por dependente, até o limite de 100%.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 23 da EC nº 103/2019."
+      },
+      {
+       "id": "inss-beneficios-do-pensao-por-morte-e-salar-02",
+       "e": "Quando um dos dependentes perde o direito à pensão, sua cota é revertida aos demais.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Após a EC nº 103/2019, as cotas por dependente cessam e não são reversíveis."
+      },
+      {
+       "id": "inss-beneficios-do-pensao-por-morte-e-salar-03",
+       "e": "O salário-maternidade é devido durante 120 dias, inclusive nos casos de adoção.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Arts. 71 e 71-A da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-pensao-por-morte-e-salar-04",
+       "e": "Se o casamento tiver menos de 2 anos na data do óbito, e a morte não decorrer de acidente, a pensão ao cônjuge dura 4 meses.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 77, § 2º, V, b, da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-pensao-por-morte-e-salar-05",
+       "e": "O homem não pode receber salário-maternidade em nenhuma hipótese.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O segurado que adotar ou obtiver guarda judicial para fins de adoção tem direito ao salário-maternidade (art. 71-A)."
+      }
+     ]
+    },
+    {
+     "nome": "Salário de benefício, renda mensal e reajuste",
+     "texto": [
+      "Salário de benefício é a base de cálculo da renda mensal da maioria dos benefícios. Após a EC nº 103/2019, corresponde à média aritmética simples de 100% dos salários de contribuição desde julho de 1994 (ou desde o início da contribuição, se posterior).",
+      "A renda mensal inicial (RMI) resulta da aplicação de um percentual sobre o salário de benefício (por exemplo, 91% no auxílio por incapacidade temporária e 50% no auxílio-acidente).",
+      "Os benefícios que substituem o salário de contribuição ou o rendimento do trabalho não podem ter valor inferior ao salário mínimo, nem superior ao teto do RGPS.",
+      "Os benefícios são reajustados anualmente, na mesma data do reajuste do salário mínimo, com base no INPC, para preservar o seu valor real (art. 41-A da Lei nº 8.213/1991)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-beneficios-do-salario-de-beneficio-ren-01",
+       "e": "Após a EC nº 103/2019, o salário de benefício considera 100% dos salários de contribuição desde julho de 1994.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Antes, consideravam-se apenas os 80% maiores salários."
+      },
+      {
+       "id": "inss-beneficios-do-salario-de-beneficio-ren-02",
+       "e": "O benefício que substitui o rendimento do trabalho do segurado pode ter valor inferior ao salário mínimo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Benefícios substitutivos não podem ser inferiores ao salário mínimo (art. 201, § 2º, da Constituição)."
+      },
+      {
+       "id": "inss-beneficios-do-salario-de-beneficio-ren-03",
+       "e": "Os benefícios do RGPS são reajustados anualmente pelo INPC.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 41-A da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-salario-de-beneficio-ren-04",
+       "e": "O reajuste dos benefícios do RGPS acompanha sempre o mesmo percentual de aumento do salário mínimo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O reajuste ocorre na mesma data do salário mínimo, mas pelo INPC. Só os benefícios de um salário mínimo acompanham o aumento do mínimo."
+      }
+     ]
+    },
+    {
+     "nome": "Manutenção e perda da qualidade de segurado",
+     "texto": [
+      "O período de graça é o tempo em que a pessoa mantém a qualidade de segurado mesmo sem contribuir (art. 15 da Lei nº 8.213/1991).",
+      "Sem limite de prazo: quem está em gozo de benefício (exceto auxílio-acidente). Até 12 meses após a cessação das contribuições: o segurado que deixar de exercer atividade remunerada ou estiver suspenso ou licenciado sem remuneração, ou após a cessação de benefício por incapacidade.",
+      "O prazo de 12 meses é prorrogado para 24 meses se o segurado já tiver pago mais de 120 contribuições mensais sem interrupção que acarrete a perda da qualidade de segurado. Acrescenta-se mais 12 meses ao segurado desempregado, desde que comprovada essa situação.",
+      "Outros prazos: 12 meses após cessar a segregação, para o segurado acometido de doença de segregação compulsória; 12 meses após o livramento, para o segurado preso; 3 meses após o licenciamento, para o incorporado às Forças Armadas; 6 meses após a cessação das contribuições, para o facultativo.",
+      "Durante o período de graça, o segurado conserva todos os seus direitos perante a previdência social."
+     ],
+     "questoes": [
+      {
+       "id": "inss-beneficios-do-manutencao-e-perda-da-qu-01",
+       "e": "O segurado facultativo mantém a qualidade de segurado por até 6 meses após a cessação das contribuições.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 15, VI, da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-manutencao-e-perda-da-qu-02",
+       "e": "Quem está recebendo auxílio-acidente mantém a qualidade de segurado sem limite de prazo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. A manutenção sem limite de prazo vale para quem está em gozo de benefício, exceto auxílio-acidente."
+      },
+      {
+       "id": "inss-beneficios-do-manutencao-e-perda-da-qu-03",
+       "e": "O período de graça de 12 meses pode ser prorrogado para 24 meses se o segurado tiver mais de 120 contribuições sem interrupção que acarrete a perda da qualidade de segurado.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 15, § 1º, da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-manutencao-e-perda-da-qu-04",
+       "e": "Durante o período de graça, o segurado não tem direito a nenhum benefício, pois não está contribuindo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Durante o período de graça, o segurado conserva todos os seus direitos (art. 15, § 3º)."
+      },
+      {
+       "id": "inss-beneficios-do-manutencao-e-perda-da-qu-05",
+       "e": "O segurado incorporado às Forças Armadas para prestar serviço militar mantém a qualidade de segurado até 3 meses após o licenciamento.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 15, V, da Lei nº 8.213/1991."
+      }
+     ]
+    },
+    {
+     "nome": "Serviço social e reabilitação profissional",
+     "texto": [
+      "Serviço social: compete ao serviço social esclarecer aos beneficiários seus direitos sociais e os meios de exercê-los e estabelecer, junto com eles, o processo de solução dos problemas que emergirem da sua relação com a previdência social (art. 88 da Lei nº 8.213/1991).",
+      "Reabilitação profissional: deve proporcionar aos beneficiários incapacitados parcial ou totalmente para o trabalho, e às pessoas com deficiência, os meios para a (re)educação e a (re)adaptação profissional e social. É devida em caráter obrigatório aos segurados, inclusive aposentados, e, na medida das possibilidades, aos dependentes.",
+      "Os serviços (serviço social e reabilitação profissional) independem de carência.",
+      "A empresa com 100 ou mais empregados deve preencher de 2% a 5% dos seus cargos com beneficiários reabilitados ou pessoas com deficiência habilitadas (art. 93 da Lei nº 8.213/1991)."
+     ],
+     "questoes": [
+      {
+       "id": "inss-beneficios-do-servico-social-e-reabili-01",
+       "e": "A reabilitação profissional é devida em caráter obrigatório aos segurados, inclusive aos aposentados.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 90 da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-servico-social-e-reabili-02",
+       "e": "O serviço social e a reabilitação profissional exigem carência de 12 contribuições.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Os serviços independem de carência."
+      },
+      {
+       "id": "inss-beneficios-do-servico-social-e-reabili-03",
+       "e": "A empresa com 100 ou mais empregados está obrigada a preencher de 2% a 5% dos cargos com reabilitados ou pessoas com deficiência habilitadas.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É a reserva de vagas do art. 93 da Lei nº 8.213/1991."
+      },
+      {
+       "id": "inss-beneficios-do-servico-social-e-reabili-04",
+       "e": "A reabilitação profissional é devida aos dependentes do segurado nas mesmas condições obrigatórias aplicáveis aos segurados.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Para os dependentes, a reabilitação é devida na medida das possibilidades do órgão, não obrigatoriamente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Assistência Social e Regimes Especiais",
+   "assuntos": [
+    {
+     "nome": "BPC/LOAS e auxílio-inclusão",
+     "texto": [
+      "O Benefício de Prestação Continuada (BPC), previsto na Lei nº 8.742/1993 (LOAS) e regulamentado pelo Decreto nº 6.214/2007, garante um salário mínimo mensal à pessoa com deficiência e ao idoso com 65 anos ou mais que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida por sua família.",
+      "O critério de renda é a renda familiar mensal per capita igual ou inferior a 1/4 do salário mínimo, admitindo-se a ampliação para até 1/2 salário mínimo nos termos do regulamento (Lei nº 14.176/2021). O requerente e a família devem estar inscritos no CadÚnico.",
+      "Pessoa com deficiência é aquela que tem impedimento de longo prazo (mínimo de 2 anos) de natureza física, mental, intelectual ou sensorial. O BPC independe de contribuição, não paga 13º, não gera pensão por morte e deve ser revisto a cada 2 anos.",
+      "O BPC é operacionalizado pelo INSS, mas é benefício assistencial, custeado com recursos da assistência social. Ele não pode ser acumulado com outro benefício da seguridade ou de outro regime, salvo assistência médica e pensão especial de natureza indenizatória.",
+      "Auxílio-inclusão (Lei nº 14.176/2021): devido à pessoa com deficiência que recebe ou recebeu o BPC nos últimos 5 anos e passa a exercer atividade remunerada com renda de até 2 salários mínimos. O valor é de 50% do BPC, e o BPC fica suspenso."
+     ],
+     "questoes": [
+      {
+       "id": "inss-assistencia-so-bpc-loas-e-auxilio-inclu-01",
+       "e": "O BPC garante um salário mínimo mensal ao idoso com 65 anos ou mais que comprove não possuir meios de prover a própria manutenção nem de tê-la provida por sua família.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 20 da Lei nº 8.742/1993."
+      },
+      {
+       "id": "inss-assistencia-so-bpc-loas-e-auxilio-inclu-02",
+       "e": "O BPC exige carência de 12 contribuições, por ser pago pelo INSS.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O BPC é assistencial e independe de contribuição. O INSS apenas o operacionaliza."
+      },
+      {
+       "id": "inss-assistencia-so-bpc-loas-e-auxilio-inclu-03",
+       "e": "O beneficiário do BPC recebe abono anual (13º).",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O BPC não paga abono anual."
+      },
+      {
+       "id": "inss-assistencia-so-bpc-loas-e-auxilio-inclu-04",
+       "e": "O auxílio-inclusão corresponde a 50% do valor do BPC e é devido à pessoa com deficiência que passa a exercer atividade remunerada de até 2 salários mínimos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Lei nº 14.176/2021, que incluiu o auxílio-inclusão na LOAS."
+      },
+      {
+       "id": "inss-assistencia-so-bpc-loas-e-auxilio-inclu-05",
+       "e": "Com a morte do beneficiário do BPC, seus dependentes passam a receber pensão por morte.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. O BPC é personalíssimo e não gera pensão por morte."
+      }
+     ]
+    },
+    {
+     "nome": "Benefícios de legislação especial e seguro-defeso",
+     "texto": [
+      "O INSS também operacionaliza pensões especiais criadas por leis próprias, em geral vitalícias e de caráter indenizatório:",
+      "Síndrome da talidomida (Lei nº 7.070/1982); seringueiros recrutados para a produção de borracha na Segunda Guerra, os soldados da borracha (Lei nº 7.986/1989), com valor de 2 salários mínimos; ex-combatentes da Segunda Guerra (Lei nº 8.059/1990); vítimas da hemodiálise em Caruaru (Lei nº 9.422/1996); vítimas do acidente com o césio-137 em Goiânia (Lei nº 9.425/1996); anistiados políticos (Lei nº 10.559/2002); pessoas atingidas pela hanseníase submetidas a isolamento e internação compulsórios (Lei nº 11.520/2007); e crianças com síndrome congênita do zika vírus (Lei nº 13.985/2020).",
+      "Seguro-desemprego do pescador artesanal, o seguro-defeso (Lei nº 10.779/2003 e Decreto nº 8.424/2015): devido ao pescador profissional artesanal durante o período de defeso, quando a pesca é proibida para preservar as espécies. O valor é de um salário mínimo por mês de defeso, e o INSS é responsável por receber e processar os requerimentos."
+     ],
+     "questoes": [
+      {
+       "id": "inss-assistencia-so-beneficios-de-legislacao-01",
+       "e": "A pensão especial dos seringueiros recrutados durante a Segunda Guerra Mundial, os soldados da borracha, tem valor de 2 salários mínimos.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Lei nº 7.986/1989 e art. 54 do ADCT."
+      },
+      {
+       "id": "inss-assistencia-so-beneficios-de-legislacao-02",
+       "e": "O seguro-defeso é devido ao pescador industrial durante os períodos de proibição da pesca.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. É devido ao pescador profissional artesanal (Lei nº 10.779/2003)."
+      },
+      {
+       "id": "inss-assistencia-so-beneficios-de-legislacao-03",
+       "e": "A Lei nº 11.520/2007 instituiu pensão especial para pessoas atingidas pela hanseníase que foram submetidas a isolamento e internação compulsórios.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto."
+      },
+      {
+       "id": "inss-assistencia-so-beneficios-de-legislacao-04",
+       "e": "O valor mensal do seguro-defeso é de um salário mínimo.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 1º da Lei nº 10.779/2003."
+      }
+     ]
+    },
+    {
+     "nome": "Regimes próprios, contagem recíproca e CTC",
+     "texto": [
+      "Os Regimes Próprios de Previdência Social (RPPS) amparam os servidores titulares de cargo efetivo da União, dos Estados, do DF e dos Municípios. Servidores sem vínculo efetivo (cargo em comissão, temporários) e empregados públicos vinculam-se ao RGPS.",
+      "A contagem recíproca permite somar, para fins de aposentadoria, o tempo de contribuição na administração pública e na atividade privada, rural e urbana. Os regimes se compensam financeiramente (art. 201, § 9º, da Constituição; Lei nº 9.796/1999; Decreto nº 10.188/2019).",
+      "Na contagem recíproca, é vedado contar tempo de serviço público com o de atividade privada quando concomitantes, contar o mesmo tempo em mais de um regime e contar tempo fictício (art. 96 da Lei nº 8.213/1991).",
+      "A Certidão de Tempo de Contribuição (CTC) é emitida pelo regime de origem (no RGPS, pelo INSS) para que o tempo seja averbado no regime instituidor da aposentadoria."
+     ],
+     "questoes": [
+      {
+       "id": "inss-assistencia-so-regimes-proprios-contage-01",
+       "e": "É possível somar o tempo de contribuição na atividade privada ao tempo no serviço público para fins de aposentadoria, com compensação financeira entre os regimes.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. É a contagem recíproca, art. 201, § 9º, da Constituição."
+      },
+      {
+       "id": "inss-assistencia-so-regimes-proprios-contage-02",
+       "e": "Na contagem recíproca, o mesmo período de contribuição pode ser utilizado em dois regimes diferentes.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. É vedada a contagem do mesmo tempo em mais de um regime (art. 96, III, da Lei nº 8.213/1991)."
+      },
+      {
+       "id": "inss-assistencia-so-regimes-proprios-contage-03",
+       "e": "A Certidão de Tempo de Contribuição referente ao RGPS é emitida pelo INSS.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. O regime de origem emite a CTC para averbação no regime instituidor."
+      },
+      {
+       "id": "inss-assistencia-so-regimes-proprios-contage-04",
+       "e": "O empregado público de empresa estatal é vinculado a regime próprio de previdência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Empregados públicos (regidos pela CLT) são vinculados ao RGPS."
+      }
+     ]
+    },
+    {
+     "nome": "EC nº 103/2019 e LC nº 142/2013",
+     "texto": [
+      "A EC nº 103/2019 (Reforma da Previdência) instituiu idade mínima para a aposentadoria no RGPS (62 anos para mulheres e 65 para homens), extinguiu a aposentadoria por tempo de contribuição sem idade mínima para novos filiados, criou alíquotas progressivas, alterou o cálculo do salário de benefício (100% dos salários desde julho de 1994) e mudou a pensão por morte (cotas de 50% + 10%). Para quem já era filiado, previu regras de transição.",
+      "A LC nº 142/2013 regulamenta a aposentadoria da pessoa com deficiência no RGPS. Por tempo de contribuição: deficiência grave, 25 anos (homem) e 20 anos (mulher); moderada, 29 e 24 anos; leve, 33 e 28 anos. A renda mensal é de 100% do salário de benefício.",
+      "Por idade: 60 anos (homem) e 55 anos (mulher), com no mínimo 15 anos de contribuição e comprovada a deficiência durante igual período. A renda mensal é de 70% do salário de benefício, mais 1% por grupo de 12 contribuições, até 100%.",
+      "O grau de deficiência é avaliado por perícia médica e avaliação social, e a deficiência deve existir na data da entrada do requerimento ou na data em que o segurado completou os requisitos."
+     ],
+     "questoes": [
+      {
+       "id": "inss-assistencia-so-ec-no-103-2019-e-lc-no-1-01",
+       "e": "Pela LC nº 142/2013, o homem com deficiência grave pode se aposentar por tempo de contribuição com 25 anos de contribuição.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 3º, I, da LC nº 142/2013."
+      },
+      {
+       "id": "inss-assistencia-so-ec-no-103-2019-e-lc-no-1-02",
+       "e": "Na aposentadoria por idade da pessoa com deficiência, a mulher pode se aposentar aos 55 anos, com 15 anos de contribuição na condição de pessoa com deficiência.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 3º, IV, da LC nº 142/2013."
+      },
+      {
+       "id": "inss-assistencia-so-ec-no-103-2019-e-lc-no-1-03",
+       "e": "A EC nº 103/2019 manteve a aposentadoria por tempo de contribuição sem idade mínima para os segurados que se filiaram ao RGPS após a reforma.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 1,
+       "x": "Errado. Para os novos filiados, a reforma exigiu idade mínima. Quem já era filiado tem regras de transição."
+      },
+      {
+       "id": "inss-assistencia-so-ec-no-103-2019-e-lc-no-1-04",
+       "e": "A aposentadoria por tempo de contribuição da pessoa com deficiência leve exige 33 anos de contribuição para o homem e 28 para a mulher.",
+       "o": [
+        "Certo",
+        "Errado"
+       ],
+       "c": 0,
+       "x": "Correto. Art. 3º, III, da LC nº 142/2013."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
