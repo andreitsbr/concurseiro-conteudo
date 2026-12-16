@@ -6,7 +6,7 @@ Pacotes de questões e textos de estudo baixados pelo app [Concurseiro IA](https
 
 1. Envie a apostila (PDF) do concurso para o Claude e peça o pacote.
 2. O Claude lê a apostila, separa matérias e assuntos, escreve o texto de estudo de cada assunto e cria as questões comentadas no formato abaixo.
-3. O pacote passa por `ferramentas/validar.py` e o índice é refeito com `ferramentas/gerar_indice.py`.
+3. O pacote é gerado com `ferramentas/gerar_pacote.py`, passa por `ferramentas/validar.py`, e o índice é refeito com `ferramentas/gerar_indice.py`.
 4. Ao publicar aqui, o app oferece o concurso novo. Quem já estuda aquele concurso recebe a atualização sozinho ao abrir o app, sem perder o progresso (as questões mantêm o mesmo `id`).
 
 Para atualizar um concurso (apostila nova, mais questões, correções), edite o pacote e **aumente o campo `versao`**.
@@ -17,7 +17,7 @@ Para atualizar um concurso (apostila nova, mais questões, correções), edite o
 | --- | --- | --- | --- |
 | INSS — Técnico do Seguro Social | Edital nº 1/2022 (Cebraspe) | 255, Certo ou Errado | `fontes/inss/` |
 
-Os pacotes gerados a partir de um edital ou apostila ficam com a fonte editável em `fontes/<concurso>/`. Para atualizar, edite a fonte, aumente `VERSAO` no `gerar.py`, rode o gerador, o validador e o `gerar_indice.py`.
+Os pacotes gerados a partir de um edital ou apostila ficam com a fonte editável em `fontes/<concurso>/`. O passo a passo completo para criar ou atualizar um concurso está em [`CLAUDE.md`](CLAUDE.md): é o roteiro que o Claude segue no app de computador ou no Claude Code.
 
 ## Formato do pacote
 
