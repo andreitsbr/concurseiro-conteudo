@@ -1,0 +1,54 @@
+# Concurseiro IA — conteúdo dos concursos
+
+Pacotes de questões e textos de estudo baixados pelo app [Concurseiro IA](https://github.com/andreitsbr/concurseiro-ia). Cada concurso é um arquivo em `pacotes/`. O app lê `indice.json` para saber quais concursos existem e qual é a versão mais nova de cada um.
+
+## Como um concurso entra no app
+
+1. Envie a apostila (PDF) do concurso para o Claude e peça o pacote.
+2. O Claude lê a apostila, separa matérias e assuntos, escreve o texto de estudo de cada assunto e cria as questões comentadas no formato abaixo.
+3. O pacote passa por `ferramentas/validar.py` e o índice é refeito com `ferramentas/gerar_indice.py`.
+4. Ao publicar aqui, o app oferece o concurso novo. Quem já estuda aquele concurso recebe a atualização sozinho ao abrir o app, sem perder o progresso (as questões mantêm o mesmo `id`).
+
+Para atualizar um concurso (apostila nova, mais questões, correções), edite o pacote e **aumente o campo `versao`**.
+
+## Formato do pacote
+
+```json
+{
+  "id": "inss",
+  "nome": "INSS — Técnico do Seguro Social",
+  "banca": "Cebraspe",
+  "descricao": "Conhecimentos gerais e específicos do edital.",
+  "versao": 1,
+  "atualizado": "2026-12-16",
+  "fonte": "Apostila enviada pelo usuário",
+  "materias": [
+    {
+      "nome": "Língua Portuguesa",
+      "assuntos": [
+        {
+          "nome": "Crase",
+          "texto": ["Parágrafo 1 do texto de estudo.", "Parágrafo 2."],
+          "questoes": [
+            {
+              "id": "inss-pt-crase-01",
+              "e": "Enunciado da questão.",
+              "o": ["Alternativa A", "Alternativa B", "Alternativa C", "Alternativa D", "Alternativa E"],
+              "c": 0,
+              "x": "Explicação da resposta correta."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Regras:
+
+- `id` do pacote: letras minúsculas, sem espaço (`inss`, `bombeiros-sp`).
+- `id` de cada questão: único e **nunca muda** entre versões, porque o progresso do aluno fica ligado a ele.
+- `o`: de 2 a 5 alternativas. Para provas de Certo ou Errado (Cebraspe), use `["Certo", "Errado"]`.
+- `c`: posição da alternativa correta, começando em 0.
+- `texto`: o texto de estudo do assunto, em parágrafos curtos.
