@@ -3,7 +3,7 @@ ID = "inss"
 NOME = "INSS — Técnico do Seguro Social"
 BANCA = "Cebraspe"
 DESCRICAO = "Baseado no edital do último concurso (Edital nº 1/2022). Questões no formato Certo ou Errado, como na prova da Cebraspe."
-VERSAO = 3
+VERSAO = 4
 FONTE = "Conteúdo programático do Edital nº 1 – INSS, de 12/9/2022 (Técnico do Seguro Social)"
 DICAS = "dicas"   # dicas para decorar (fontes/<id>/dicas.py)
 MODULOS = ["basicos", "especificos"]
@@ -18,3 +18,20 @@ PESOS = {
     "Benefícios do RGPS": 14, "Assistência Social e Regimes Especiais": 14,
 }
 PESOS_NOTA = "O edital de 2022 prevê 50 itens de conhecimentos básicos e 70 de específicos, sem dividir por matéria. O peso de cada matéria é uma estimativa: cada bloco foi repartido por igual."
+
+# Estrutura da prova objetiva e nota de corte (usadas no Termômetro da Aprovação e na Prova real).
+PROVA = {
+    "itens": 120, "minutos": 210, "liquida": True,
+    "blocos": [
+        {"nome": "Conhecimentos básicos", "itens": 50, "minimo": 10,
+         "materias": ["Língua Portuguesa", "Ética no Serviço Público", "Noções de Direito Constitucional",
+                      "Noções de Direito Administrativo", "Noções de Informática", "Raciocínio Lógico-Matemático"]},
+        {"nome": "Conhecimentos específicos", "itens": 70, "minimo": 21,
+         "materias": ["Seguridade Social", "Segurados e Contribuintes do RGPS", "Custeio da Seguridade Social",
+                      "Benefícios do RGPS", "Assistência Social e Regimes Especiais"]},
+    ],
+    "minimo_total": 36,
+    "corte": 98,
+    "corte_nota": ("Referência: o 996º colocado nacional do INSS 2022 fez 98 pontos líquidos de 120 (levantamento do Gran Cursos); "
+                   "o corte real variou por gerência executiva. Mínimos do edital: 10 em básicos, 21 em específicos e 36 no total."),
+}

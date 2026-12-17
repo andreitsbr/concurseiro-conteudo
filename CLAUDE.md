@@ -73,6 +73,10 @@ Em `meta.py`, ponha `LEIS = "leis"` e crie `fontes/<id>/leis.py` com a lista `LE
 
 Em `meta.py`, ponha `DICAS = "dicas"` e crie `fontes/<id>/dicas.py` com `DICAS = {("Matéria", "Assunto"): "dica"}` (em curso bilíngue, a dica é um par `("inglês", "português")`). Escreva dicas curtas e exatas para os pontos que mais caem: siglas (LIMPE), sequências de números (12-180-10-24) e regras práticas. Use `fontes/inss/dicas.py` como modelo. O app mostra a dica no assunto e na tela de mnemônicos.
 
+## 4-B3. Estrutura da prova e nota de corte (Termômetro e Prova real)
+
+Em `meta.py`, preencha `PROVA` com o número de itens, o tempo em minutos, se a correção é líquida (Cebraspe: um erro anula um acerto), os blocos com seus mínimos e matérias, o mínimo total e a nota de corte de referência, com a fonte em `corte_nota`. Formato em `ferramentas/gerar_pacote.py`; modelo em `fontes/inss/meta.py`. Pesquise a nota de corte do último concurso numa fonte confiável e diga no `corte_nota` como ela foi obtida, porque o app mostra esse texto ao aluno.
+
 ## 4-C. Curso com prova em inglês (bilíngue)
 
 Para certificações com prova em inglês, ponha `IDIOMAS = ["en", "pt"]` em `meta.py` e escreva cada texto como par `("inglês", "português")`: os parágrafos do texto de estudo, o enunciado, cada alternativa e a explicação. O formato está em `ferramentas/gerar_pacote.py`, e `fontes/ccdv-p/` é o modelo. O aluno escolhe no app entre inglês com tradução, só inglês ou só português, e a leitura em voz alta usa a voz em inglês.

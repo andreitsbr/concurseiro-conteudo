@@ -6,7 +6,7 @@
       "nome": "CCDV-P — Claude Certified Developer Professional",
       "banca": "Anthropic · Pearson",
       "descricao": "Preparação bilíngue (inglês e português) para a certificação Claude Certified Developer – Professional (CCDV-P), guia do exame v1.0 de novembro de 2026: operar sistemas com Claude em produção, em escala.",
-      "versao": 2,
+      "versao": 3,
       "atualizado": "2026-12-17",
       "questoes": 123,
       "assuntos": 25,
@@ -19,13 +19,13 @@
       "nome": "INSS — Técnico do Seguro Social",
       "banca": "Cebraspe",
       "descricao": "Baseado no edital do último concurso (Edital nº 1/2022). Questões no formato Certo ou Errado, como na prova da Cebraspe.",
-      "versao": 3,
+      "versao": 4,
       "atualizado": "2026-12-17",
       "questoes": 255,
       "assuntos": 58,
       "questoes_lei_seca": 97,
       "arquivo": "pacotes/inss.json",
-      "tamanho_kb": 222
+      "tamanho_kb": 223
     }
   ]
 }

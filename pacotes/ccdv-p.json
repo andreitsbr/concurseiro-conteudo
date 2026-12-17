@@ -3,7 +3,7 @@
  "nome": "CCDV-P — Claude Certified Developer Professional",
  "banca": "Anthropic · Pearson",
  "descricao": "Preparação bilíngue (inglês e português) para a certificação Claude Certified Developer – Professional (CCDV-P), guia do exame v1.0 de novembro de 2026: operar sistemas com Claude em produção, em escala.",
- "versao": 2,
+ "versao": 3,
  "atualizado": "2026-12-17",
  "fonte": "Domínios e pesos do CCDV-P Exam Guide v1.0 (nov/2026), conforme resumos públicos do guia; fatos da API conferidos na documentação oficial (docs.claude.com / platform.claude.com) em 16/12/2026.",
  "materias": [
@@ -2916,6 +2916,13 @@
   "Agent Fleet Operations for Software Delivery": 10
  },
  "pesos_nota": "Pesos oficiais dos 8 domínios do guia do exame CCDV-P v1.0 (60 questões pontuadas, 120 minutos, nota mínima 720 de 1000).",
+ "prova": {
+  "itens": 60,
+  "minutos": 120,
+  "liquida": false,
+  "corte": 43,
+  "corte_nota": "Mínimo oficial: 720 numa escala de 100 a 1.000. A escala não é linear; aqui usamos 72% de acerto (43 de 60 questões pontuadas) como aproximação. A prova real tem 70 itens, 10 deles sem pontuação."
+ },
  "idiomas": [
   "en",
   "pt"

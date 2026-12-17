@@ -26,6 +26,11 @@ Opcional em meta.py:
       ]
       importância: "alta" (cai muito), "media" (cai às vezes) ou "baixa" (leitura de apoio)
 
+Termômetro e Prova real, opcional em meta.py:
+  PROVA = {"itens": 120, "minutos": 210, "liquida": True (Cebraspe: erro anula acerto),
+           "blocos": [{"nome": ..., "itens": 50, "minimo": 10, "materias": [...]}], "minimo_total": 36,
+           "corte": 98, "corte_nota": "de onde veio a nota de corte"}
+
 Bilíngue (prova em inglês), com IDIOMAS = ["en", "pt"] em meta.py:
   texto do assunto: [("parágrafo em inglês", "parágrafo em português"), ...]
   questão: (("enunciado EN", "enunciado PT"), [("A EN", "A PT"), ("B EN", "B PT"), ...], índice_correta, ("explicação EN", "explicação PT"))
@@ -122,6 +127,14 @@ def gerar(pasta):
         pacote["pesos_nota"] = getattr(meta, "PESOS_NOTA", "")
     if leis:
         pacote["leis"] = leis
+    if getattr(meta, "PROVA", None):
+        pv = meta.PROVA
+        nomes = [m["nome"] for m in materias]
+        for b in pv.get("blocos", []):
+            for m in b["materias"]:
+                if m not in nomes:
+                    raise ValueError(f"PROVA: matéria '{m}' não existe no pacote")
+        pacote["prova"] = pv
     if getattr(meta, "IDIOMAS", None):
         pacote["idiomas"] = meta.IDIOMAS
     raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
