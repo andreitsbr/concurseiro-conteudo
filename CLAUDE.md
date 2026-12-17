@@ -69,6 +69,10 @@ Em `meta.py`, ponha `LEIS = "leis"` e crie `fontes/<id>/leis.py` com a lista `LE
 - **Questões de literalidade:** de 2 a 7 por artigo, no estilo da banca: a certa repete a lei; a errada troca um prazo, uma palavra ou uma exceção. Equilibre Certo e Errado e cite o artigo na explicação.
 - Confira se as questões das matérias continuam de acordo com a redação atual da lei. Se a lei mudou, corrija a questão no mesmo lugar.
 
+## 4-B2. Dicas para decorar (mnemônicos)
+
+Em `meta.py`, ponha `DICAS = "dicas"` e crie `fontes/<id>/dicas.py` com `DICAS = {("Matéria", "Assunto"): "dica"}` (em curso bilíngue, a dica é um par `("inglês", "português")`). Escreva dicas curtas e exatas para os pontos que mais caem: siglas (LIMPE), sequências de números (12-180-10-24) e regras práticas. Use `fontes/inss/dicas.py` como modelo. O app mostra a dica no assunto e na tela de mnemônicos.
+
 ## 4-C. Curso com prova em inglês (bilíngue)
 
 Para certificações com prova em inglês, ponha `IDIOMAS = ["en", "pt"]` em `meta.py` e escreva cada texto como par `("inglês", "português")`: os parágrafos do texto de estudo, o enunciado, cada alternativa e a explicação. O formato está em `ferramentas/gerar_pacote.py`, e `fontes/ccdv-p/` é o modelo. O aluno escolhe no app entre inglês com tradução, só inglês ou só português, e a leitura em voz alta usa a voz em inglês.

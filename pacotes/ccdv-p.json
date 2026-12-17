@@ -3,8 +3,8 @@
  "nome": "CCDV-P — Claude Certified Developer Professional",
  "banca": "Anthropic · Pearson",
  "descricao": "Preparação bilíngue (inglês e português) para a certificação Claude Certified Developer – Professional (CCDV-P), guia do exame v1.0 de novembro de 2026: operar sistemas com Claude em produção, em escala.",
- "versao": 1,
- "atualizado": "2026-12-16",
+ "versao": 2,
+ "atualizado": "2026-12-17",
  "fonte": "Domínios e pesos do CCDV-P Exam Guide v1.0 (nov/2026), conforme resumos públicos do guia; fatos da API conferidos na documentação oficial (docs.claude.com / platform.claude.com) em 16/12/2026.",
  "materias": [
   {
@@ -123,7 +123,9 @@
       "In the orchestrator-worker pattern, a lead agent breaks a task into subtasks, delegates each one to a subagent with its own clean context window, and then synthesizes the results. Subagents can run in parallel, which helps with broad, parallelizable work such as research across many sources.",
       "Multi-agent systems cost much more: Anthropic reported that agents use about 4x the tokens of a chat, and multi-agent systems about 15x. Use them only when the value of the task justifies the cost and the work really splits into independent parts. Tightly coupled tasks, where every step depends on the previous one, usually work better with a single agent.",
       "Delegation quality decides the result. Each subagent needs a clear objective, the expected output format, the tools it may use and the boundaries of its task; vague delegation causes duplicated work and gaps. The orchestrator should scale effort to the task (few subagents for simple questions) and pass results back in a compact form, not whole transcripts."
-     ]
+     ],
+     "dica": "4 e 15: agentes gastam cerca de 4 vezes os tokens de um chat, e sistemas multiagente cerca de 15 vezes. Só trabalho paralelo e valioso compensa.",
+     "dica_en": "4x and 15x: agents use about 4 times the tokens of a chat, multi-agent systems about 15 times. Only parallel, valuable work pays for it."
     },
     {
      "nome": "Durable execution and state management · Execução durável e estado",
@@ -238,7 +240,9 @@
       "Long-running agents fail in the middle: deploys, timeouts, rate limits, crashes. Durable execution means persisting state (conversation history, plan, completed steps, tool results) to external storage at checkpoints, so the agent can resume from the last checkpoint instead of starting over.",
       "Replaying a step must not repeat side effects. Make tool calls idempotent with idempotency keys, record which side effects already happened, and design compensating actions (the saga pattern) for steps that cannot be undone automatically. Workflow engines such as Temporal provide retries, timers and durable state out of the box.",
       "Keep the model call stateless: the Messages API does not store your conversation, so your application owns the history. Store it with a session or run id, version the schema of saved state, and keep human approval steps as explicit, resumable states (waiting for approval) rather than blocking a process."
-     ]
+     ],
+     "dica": "Checkpoint + chave de idempotência = retomada segura. A Messages API não guarda estado: o histórico é seu.",
+     "dica_en": "Checkpoint + idempotency key = safe resume. The Messages API keeps no state: you own the history."
     },
     {
      "nome": "Architecture selection at scale · Escolha da arquitetura",
@@ -608,7 +612,9 @@
       "Classify failures before retrying. HTTP 429 (rate_limit_error) means you hit a rate limit; 529 (overloaded_error) means the API is temporarily overloaded across all users; 500 (api_error) is an internal error. These are transient: retry with exponential backoff and jitter, and honor the retry-after header when present. A 400 (invalid_request_error) or 401 will fail again until you fix the request or the credentials.",
       "A successful response can still need handling through stop_reason. max_tokens means the output was cut: raise max_tokens or continue the response. refusal means Claude declined: read stop_details and retry on a fallback model if appropriate, not the same request again. model_context_window_exceeded means the response filled the context window and should be treated as truncated. pause_turn means a server-tool loop hit its iteration limit: send the assistant content back to continue.",
       "The official SDKs already retry connection errors, 429 and 5xx twice by default with backoff, honoring retry-after. Around that, add timeouts, a circuit breaker that stops hammering a failing dependency, fallbacks (another model or a degraded answer) and always log the request id so support can trace a failure."
-     ]
+     ],
+     "dica": "Repita 429, 529 e 500 com espera e jitter; nunca repita 400 ou 401. 429 é o seu limite, 529 é sobrecarga geral. Recusa: modelo de fallback, não a mesma requisição.",
+     "dica_en": "Retry 429, 529 and 500 with backoff and jitter; never retry 400 or 401. 429 is your limit, 529 is everyone's overload. Refusal: fallback model, not the same request."
     },
     {
      "nome": "Scale and throughput management · Escala e vazão",
@@ -743,7 +749,9 @@
       "Rate limits are set per organization and model class, measured in requests per minute and input and output tokens per minute, with a spend limit per usage tier. A sudden spike in traffic can also trigger acceleration limits, so ramp traffic up gradually. Plan capacity from these limits, not from average traffic.",
       "Use backpressure: put requests in a queue, limit concurrency per worker, shed or delay low-priority work when limits are near, and give interactive traffic priority over background jobs. Smoothing bursts is better than letting every client retry at the same moment.",
       "For work that does not need an immediate answer, the Message Batches API charges 50% of standard prices. A batch holds up to 100,000 requests or 256 MB, most finish within an hour, and a batch expires if it is not done in 24 hours. Results stay available for 29 days and are matched by your custom_id, so do not rely on their order."
-     ]
+     ],
+     "dica": "Lotes: 50% de desconto, 100.000 requisições ou 256 MB, 24 horas para terminar, 29 dias para baixar, associação pelo custom_id.",
+     "dica_en": "Batches: 50% off, 100,000 requests or 256 MB, 24 hours to finish, 29 days to download, match by custom_id."
     },
     {
      "nome": "Production MCP and change management · MCP em produção e mudanças",
@@ -1013,7 +1021,9 @@
       "Retrieval-augmented generation (RAG) grounds answers in your documents. Most failures come from retrieval, not generation: the right chunk was never retrieved. Measure retrieval separately (for example recall@k on a labeled set of questions) before tuning prompts.",
       "Improve retrieval with hybrid search (embeddings plus BM25 keyword search, good for exact terms such as error codes), sensible chunking, and a reranking step. Anthropic's contextual retrieval prepends a short, chunk-specific context to each chunk before indexing; it reported 49% fewer failed retrievals, and 67% fewer when combined with reranking.",
       "Ground the generation: tell the model to answer only from the provided sources, to cite them (the API supports citations on documents), and to say it does not know when the sources do not cover the question. At scale, keep indexes fresh, track document versions and access permissions, and monitor answer faithfulness, not just user ratings."
-     ]
+     ],
+     "dica": "Resposta errada no RAG? Confira a recuperação primeiro (recall@k). Recuperação contextual: 49% menos falhas, 67% com reranking.",
+     "dica_en": "Wrong RAG answer? Check retrieval first (recall@k). Contextual retrieval: 49% fewer failures, 67% with reranking."
     }
    ]
   },
@@ -1248,7 +1258,9 @@
       "Define service level indicators (SLIs) that reflect user experience: success rate, time to first token, end-to-end latency, task completion rate, and quality signals. Set service level objectives (SLOs) on them, such as 99.5% of requests succeeding, and manage the error budget the SLO allows.",
       "Alert on symptoms that hurt users, not on every individual error. Burn-rate alerts fire when the error budget is being consumed too fast. Also watch token spend per hour, cost per task, refusal rate, stop_reason mix (for example a jump in max_tokens) and tool error rates.",
       "Model and prompt updates can shift behavior even when nothing errors. Detect drift by comparing distributions before and after a change (output length, tool usage, refusal rate, eval scores on sampled traffic) and by pinning model snapshots so changes are deliberate."
-     ]
+     ],
+     "dica": "Alerte pela taxa de consumo do orçamento de erro, não a cada erro. Observe os stop_reason: mais max_tokens significa respostas cortadas.",
+     "dica_en": "Alert on burn rate, not on every error. Watch the stop_reason mix: more max_tokens means truncated answers."
     },
     {
      "nome": "Trace analysis at scale · Análise de traces em escala",
@@ -1853,7 +1865,9 @@
       "An LLM judge scores outputs against a rubric. Write specific, observable criteria (for example 'cites at least one provided source' instead of 'is helpful'), ask for a short reasoning before the score, and prefer simple scales or pass/fail over fine-grained 1-10 scores.",
       "Calibrate the judge against human labels on a representative sample. Raw percent agreement can look good by chance, so use a chance-corrected measure such as Cohen's kappa. If agreement is barely above chance, fix the rubric or the judge before trusting it.",
       "Watch for known biases: position bias in pairwise comparisons (mitigate by evaluating both orders), verbosity bias (preferring longer answers) and self-preference (a model favoring outputs like its own). Re-check calibration whenever the judge model or the rubric changes."
-     ]
+     ],
+     "dica": "Kappa, não porcentagem: concordância corrigida pelo acaso. Troque as posições para anular o viés de posição.",
+     "dica_en": "Kappa, not percent: chance-corrected agreement. Swap positions to cancel position bias."
     },
     {
      "nome": "Online quality measurement · Qualidade medida em produção",
@@ -2068,7 +2082,9 @@
       "Model routing is usually the biggest lever: send simple, high-volume tasks (classification, extraction, routing) to a small, fast model and reserve larger models for hard reasoning. Measure quality per route with evals so savings do not hide regressions.",
       "Prompt caching reuses a stable prefix. The cache covers tools, system and messages, in that order, up to the cache_control breakpoint; any change earlier in the prefix invalidates what follows, so put stable content first and variable content last. The default TTL is 5 minutes, refreshed on each hit, with a 1-hour option. Writes cost 1.25x the base input price (5 minutes) or 2x (1 hour); reads cost a small fraction, 0.1x on most models.",
       "The Message Batches API halves the price of non-urgent work, and its discount stacks with caching. Output tokens cost more than input tokens, so cap max_tokens sensibly and ask for concise formats. Track cost per task or per successful outcome, not only total spend."
-     ]
+     ],
+     "dica": "Ordem do cache F-S-M: ferramentas, sistema, mensagens. Estável primeiro, variável por último. Gravar 1,25x (5 min) ou 2x (1 hora); ler cerca de 0,1x.",
+     "dica_en": "Cache order T-S-M: tools, system, messages. Stable first, variable last. Write 1.25x (5 min) or 2x (1 hour); read about 0.1x."
     },
     {
      "nome": "Latency engineering · Engenharia de latência",
@@ -2183,7 +2199,9 @@
       "Separate time to first token (TTFT) from total latency. Streaming the response (server-sent events: message_start, content_block_delta, message_stop and others) lowers perceived latency because users see text early, but it does not make the whole response finish sooner.",
       "To cut TTFT, shorten or cache the prompt prefix (cached prefixes are processed faster) and use a faster model for latency-sensitive steps. To cut total latency, reduce output length (output generation dominates long responses), run independent tool calls and subagents in parallel, and remove unnecessary sequential hops.",
       "Extended thinking improves hard reasoning but adds tokens and time; give it a budget that matches the task. Measure latency as percentiles (p50, p95, p99), not averages, because tail latency is what users complain about."
-     ]
+     ],
+     "dica": "Streaming resolve o tempo até o primeiro token, não o tempo total. Menos tokens de saída resolvem o tempo total.",
+     "dica_en": "Streaming fixes time to first token, not total time. Fewer output tokens fix total time."
     }
    ]
   },
@@ -2283,7 +2301,9 @@
       "Use layered guardrails, because no single control is enough: input screening (for example a fast, cheap model classifying requests), clear policies in the system prompt, deterministic validation of tool arguments and outputs, output screening before showing or executing results, and human approval for high-impact actions.",
       "Prompt instructions guide behavior but are not a security boundary. Anything that must never happen (sending money above a limit, deleting production data, reading another customer's records) must be enforced in code, permissions or infrastructure, outside the model.",
       "Design guardrails to fail safely and to be measured: track how often each layer blocks, its false-positive rate and the latency it adds. Too-aggressive filters hurt users, so tune them with evals like any other component."
-     ]
+     ],
+     "dica": "Se nunca pode acontecer, garanta no código, não no prompt.",
+     "dica_en": "If it must never happen, enforce it in code, not in the prompt."
     },
     {
      "nome": "Threat defense and adversarial testing · Defesa e testes adversariais",
@@ -2878,7 +2898,9 @@
       "Claude Code reads settings from several levels. Enterprise managed settings, deployed by administrators, have the highest precedence and cannot be overridden by users; below them come command-line arguments, local project settings, shared project settings (committed to the repository) and user settings.",
       "Use managed settings for policies that must hold everywhere, such as denied commands, allowed tools, approved MCP servers and model choices. Put team conventions in the repository: a shared CLAUDE.md with build and test commands and coding standards, shared settings, and reusable subagents, commands and skills.",
       "CLAUDE.md instructions are guidance the model usually follows, while hooks are deterministic: a PreToolUse hook runs before a tool call and can block it, and a PostToolUse hook can run formatters or checks after edits. When a rule must always be enforced, use a hook or a permission rule, not only an instruction."
-     ]
+     ],
+     "dica": "Configuração gerenciada vence tudo. Hooks garantem; o CLAUDE.md sugere.",
+     "dica_en": "Managed settings beat everything. Hooks enforce; CLAUDE.md suggests."
     }
    ]
   }

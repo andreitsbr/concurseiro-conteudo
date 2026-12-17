@@ -85,6 +85,18 @@ def gerar(pasta):
                     ass["texto_en"] = [p[1] or p[0] for p in pares]
                 lista.append(ass)
             materias.append({"nome": nome_m, "assuntos": lista})
+    # Dicas para decorar (mnemônicos), opcionais: DICAS = "dicas" em meta.py e
+    # fontes/<id>/dicas.py com DICAS = {("Matéria", "Assunto"): "dica" ou ("dica EN", "dica PT")}
+    if getattr(meta, "DICAS", None):
+        dicas = importlib.import_module(meta.DICAS).DICAS
+        por_nome = {(m["nome"], a["nome"]): a for m in materias for a in m["assuntos"]}
+        for chave, dica in dicas.items():
+            if chave not in por_nome:
+                raise ValueError(f"DICAS: assunto inexistente {chave}")
+            pt, en = _bi(dica, str(chave))
+            por_nome[chave]["dica"] = pt
+            if en:
+                por_nome[chave]["dica_en"] = en
     leis = []
     if getattr(meta, "LEIS", None):
         for nome_l, url, artigos in importlib.import_module(meta.LEIS).LEIS:

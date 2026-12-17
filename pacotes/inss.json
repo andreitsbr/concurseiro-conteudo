@@ -3,8 +3,8 @@
  "nome": "INSS — Técnico do Seguro Social",
  "banca": "Cebraspe",
  "descricao": "Baseado no edital do último concurso (Edital nº 1/2022). Questões no formato Certo ou Errado, como na prova da Cebraspe.",
- "versao": 2,
- "atualizado": "2026-12-16",
+ "versao": 3,
+ "atualizado": "2026-12-17",
  "fonte": "Conteúdo programático do Edital nº 1 – INSS, de 12/9/2022 (Técnico do Seguro Social)",
  "materias": [
   {
@@ -231,7 +231,8 @@
        "c": 0,
        "x": "Correto. \"Visar\" no sentido de ter como objetivo pede a preposição \"a\"."
       }
-     ]
+     ],
+     "dica": "Troque a palavra feminina por uma masculina: se aparecer 'ao', há crase. Vou à praia / vou ao clube."
     },
     {
      "nome": "Pontuação",
@@ -630,7 +631,8 @@
        "c": 1,
        "x": "Errado. Quem protege a liberdade de locomoção é o habeas corpus. O mandado de injunção supre a falta de norma regulamentadora."
       }
-     ]
+     ],
+     "dica": "HC protege a locomoção; HD, informações sobre a própria pessoa; MS, direito líquido e certo não amparado por HC ou HD; MI, falta de norma regulamentadora. HC e HD são gratuitos."
     },
     {
      "nome": "Direitos sociais, nacionalidade e direitos políticos",
@@ -743,7 +745,8 @@
        "c": 0,
        "x": "Correto. O art. 37, § 6º, adota a teoria do risco administrativo, com direito de regresso contra o agente em caso de dolo ou culpa."
       }
-     ]
+     ],
+     "dica": "LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência são os princípios expressos no caput do art. 37 da CF."
     }
    ]
   },
@@ -799,7 +802,8 @@
        "c": 0,
        "x": "Correto. Art. 37, § 1º, da Constituição."
       }
-     ]
+     ],
+     "dica": "LIMPE para os princípios expressos (art. 37 da CF). Os dois pilares implícitos: supremacia e indisponibilidade do interesse público."
     },
     {
      "nome": "Organização administrativa",
@@ -912,7 +916,8 @@
        "c": 0,
        "x": "Correto. Art. 25 da Lei nº 8.112/1990."
       }
-     ]
+     ],
+     "dica": "Provimento: Nomeação + PRA (Promoção, Readaptação, Aproveitamento) + 3 R (Reversão, Reintegração, Recondução). Prazos: 30 dias para tomar posse, 15 dias para entrar em exercício."
     },
     {
      "nome": "Lei nº 8.112/1990: direitos, deveres e regime disciplinar",
@@ -973,7 +978,8 @@
        "c": 0,
        "x": "Correto. Art. 145, II, da Lei nº 8.112/1990."
       }
-     ]
+     ],
+     "dica": "Prescrição disciplinar 5-2-180: 5 anos para demissão, cassação e destituição; 2 anos para suspensão; 180 dias para advertência. Suspensão: no máximo 90 dias."
     },
     {
      "nome": "Poderes administrativos",
@@ -1025,7 +1031,8 @@
        "c": 1,
        "x": "Errado. O decreto regulamentar serve à fiel execução da lei e não pode inovar no ordenamento."
       }
-     ]
+     ],
+     "dica": "Quatro poderes que mais caem: Hierárquico, Disciplinar, Regulamentar e de Polícia. Hierárquico organiza e ordena; disciplinar pune quem tem vínculo especial; polícia limita a liberdade de todos em favor do interesse público."
     },
     {
      "nome": "Atos administrativos",
@@ -1076,7 +1083,8 @@
        "c": 1,
        "x": "Errado. Só são convalidáveis os vícios de competência não exclusiva e de forma não essencial."
       }
-     ]
+     ],
+     "dica": "Elementos: COMpetência, FInalidade, FOrma, MOtivo e OBjeto (COM-FI-FO-MO-OB). Competência, finalidade e forma são sempre vinculados; motivo e objeto formam o mérito nos atos discricionários."
     },
     {
      "nome": "Serviços públicos",
@@ -1280,7 +1288,8 @@
        "c": 1,
        "x": "Errado. A Lei nº 8.213/1991 é especial e fixa 10 anos para o INSS (art. 103-A). A Lei nº 9.784/1999 se aplica apenas subsidiariamente."
       }
-     ]
+     ],
+     "dica": "10-5-30-3-5: 10 dias para recorrer, 5 dias para a autoridade reconsiderar, 30 dias para decidir o recurso, no máximo 3 instâncias e 5 anos para anular atos favoráveis."
     }
    ]
   },
@@ -1725,7 +1734,8 @@
        "c": 1,
        "x": "Errado. 2⁴ = 16 linhas."
       }
-     ]
+     ],
+     "dica": "E: só é verdadeiro se tudo for verdadeiro. OU: só é falso se tudo for falso. SE...ENTÃO: só é falso com V seguido de F (a 'Vera Fischer'). SE E SOMENTE SE: verdadeiro quando os dois valores são iguais."
     },
     {
      "nome": "Equivalências e negações",
@@ -1786,7 +1796,8 @@
        "c": 0,
        "x": "Correto."
       }
-     ]
+     ],
+     "dica": "Negar 'p e q' dá 'não p ou não q' (e vice-versa). Negar 'se p então q' é MANÉ: MAntém a primeira, troca por E e NEga a segunda: 'p e não q'."
     },
     {
      "nome": "Operações com conjuntos",
@@ -1897,7 +1908,8 @@
        "c": 0,
        "x": "Correto. 0,30 × 0,30 = 0,09."
       }
-     ]
+     ],
+     "dica": "Aumento de x%: multiplique por (1 + x/100). Desconto de x%: multiplique por (1 - x/100). Aumentos e descontos sucessivos se multiplicam, não se somam."
     }
    ]
   },
@@ -2132,7 +2144,8 @@
        "c": 0,
        "x": "Correto. Art. 11, VII, da Lei nº 8.213/1991."
       }
-     ]
+     ],
+     "dica": "Cinco categorias do art. 11 da Lei 8.213/1991: Empregado, Empregado Doméstico, Contribuinte Individual, Trabalhador Avulso e Segurado Especial."
     },
     {
      "nome": "Segurado facultativo, filiação e inscrição",
@@ -2623,7 +2636,8 @@
        "c": 1,
        "x": "Errado. A Lei nº 8.213/1991 fixa o limite em 21 anos, sem prorrogação por estudo universitário."
       }
-     ]
+     ],
+     "dica": "Classe 1 (cônjuge, companheiro e filho) exclui as outras e tem dependência presumida. Classe 2: pais. Classe 3: irmão. Das classes 2 e 3, a dependência precisa ser comprovada."
     },
     {
      "nome": "Carência",
@@ -2684,7 +2698,8 @@
        "c": 0,
        "x": "Correto. Art. 25, II, da Lei nº 8.213/1991."
       }
-     ]
+     ],
+     "dica": "12-180-10-24: 12 contribuições para auxílio-doença e aposentadoria por invalidez; 180 para as aposentadorias por idade, tempo e especial; 10 para o salário-maternidade da contribuinte individual, especial e facultativa; 24 para o auxílio-reclusão."
     },
     {
      "nome": "Aposentadorias",
@@ -2807,7 +2822,8 @@
        "c": 0,
        "x": "Correto. Art. 61 da Lei nº 8.213/1991."
       }
-     ]
+     ],
+     "dica": "Auxílio-doença: 91% do salário de benefício, e a empresa paga os 15 primeiros dias do empregado. Auxílio-acidente: 50%, é indenização, não tem carência e vai até a véspera da aposentadoria."
     },
     {
      "nome": "Pensão por morte e salário-maternidade",
@@ -2981,7 +2997,8 @@
        "c": 0,
        "x": "Correto. Art. 15, V, da Lei nº 8.213/1991."
       }
-     ]
+     ],
+     "dica": "Período de graça: sem limite em benefício (menos auxílio-acidente); 12 meses na regra; 3 meses para o militar licenciado; 6 meses para o facultativo. +12 meses com mais de 120 contribuições sem perder a qualidade; +12 meses para o desempregado."
     },
     {
      "nome": "Serviço social e reabilitação profissional",
@@ -3099,7 +3116,8 @@
        "c": 1,
        "x": "Errado. O BPC é personalíssimo e não gera pensão por morte."
       }
-     ]
+     ],
+     "dica": "BPC: 1 salário mínimo, idoso com 65 anos ou mais ou pessoa com deficiência, renda por pessoa de até 1/4 do salário mínimo, impedimento de longo prazo de 2 anos e revisão a cada 2 anos."
     },
     {
      "nome": "Benefícios de legislação especial e seguro-defeso",

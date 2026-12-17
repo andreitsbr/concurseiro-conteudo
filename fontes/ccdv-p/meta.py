@@ -3,9 +3,10 @@ NOME = "CCDV-P — Claude Certified Developer Professional"
 BANCA = "Anthropic · Pearson"
 DESCRICAO = ("Preparação bilíngue (inglês e português) para a certificação Claude Certified Developer – Professional "
              "(CCDV-P), guia do exame v1.0 de novembro de 2026: operar sistemas com Claude em produção, em escala.")
-VERSAO = 1
+VERSAO = 2
 FONTE = ("Domínios e pesos do CCDV-P Exam Guide v1.0 (nov/2026), conforme resumos públicos do guia; fatos da API "
          "conferidos na documentação oficial (docs.claude.com / platform.claude.com) em 16/12/2026.")
+DICAS = "dicas"   # dicas para decorar (fontes/<id>/dicas.py)
 MODULOS = ["agentes_producao", "observabilidade_avaliacao", "custo_seguranca_frota"]
 IDIOMAS = ["en", "pt"]
 
