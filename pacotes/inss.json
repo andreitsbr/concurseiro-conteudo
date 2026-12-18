@@ -1,10 +1,10 @@
 {
  "id": "inss",
- "nome": "INSS — Técnico do Seguro Social",
+ "nome": "INSS 2022 — Técnico do Seguro Social",
  "banca": "Cebraspe",
  "descricao": "Baseado no edital do último concurso (Edital nº 1/2022). Questões no formato Certo ou Errado, como na prova da Cebraspe.",
- "versao": 4,
- "atualizado": "2026-12-17",
+ "versao": 5,
+ "atualizado": "2026-12-18",
  "fonte": "Conteúdo programático do Edital nº 1 – INSS, de 12/9/2022 (Técnico do Seguro Social)",
  "materias": [
   {

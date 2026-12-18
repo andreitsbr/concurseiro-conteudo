@@ -19,7 +19,7 @@ Descubra, perguntando só o que não der para descobrir sozinho:
 ## 2. Monte a estrutura
 
 1. Crie `fontes/<id>/`. O `id` usa letras minúsculas e hífen, sem acento: `bombeiros-sp`, `banco-do-brasil`, `pm-mg`.
-2. Copie `fontes/inss/meta.py` e preencha `ID`, `NOME`, `BANCA`, `DESCRICAO` (1 ou 2 frases, citando o edital), `VERSAO = 1`, `FONTE` e `MODULOS`.
+2. Copie `fontes/inss/meta.py` e preencha `ID`, `NOME` (sempre com o ano do edital ou da prova, logo depois da sigla: "INSS 2022 — Técnico do Seguro Social", "CCDV-P 2026 — Claude Certified Developer Professional"; o validador recusa nome sem ano), `BANCA`, `DESCRICAO` (1 ou 2 frases, citando o edital), `VERSAO = 1`, `FONTE` e `MODULOS`.
 3. Divida o conteúdo em módulos. Por exemplo, `basicos.py` e `especificos.py`, ou um arquivo por matéria quando o edital for grande. Cada módulo tem uma lista `MATERIAS` no formato descrito em `ferramentas/gerar_pacote.py`. Use `fontes/inss/` como modelo.
 4. **Matéria** = disciplina do edital, com o mesmo nome do edital ("Noções de Direito Administrativo").
 5. **Assunto** = um tópico ou um grupo pequeno de tópicos do edital. O ideal é de 4 a 12 assuntos por matéria. O app agrupa os assuntos em lições de até 5 questões e cria uma trilha por matéria.

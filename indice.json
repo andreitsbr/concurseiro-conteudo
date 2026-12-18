@@ -1,13 +1,13 @@
 {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "pacotes": [
     {
       "id": "ccdv-p",
-      "nome": "CCDV-P — Claude Certified Developer Professional",
+      "nome": "CCDV-P 2026 — Claude Certified Developer Professional",
       "banca": "Anthropic · Pearson",
       "descricao": "Preparação bilíngue (inglês e português) para a certificação Claude Certified Developer – Professional (CCDV-P), guia do exame v1.0 de novembro de 2026: operar sistemas com Claude em produção, em escala.",
-      "versao": 3,
-      "atualizado": "2026-12-17",
+      "versao": 4,
+      "atualizado": "2026-12-18",
       "questoes": 123,
       "assuntos": 25,
       "questoes_lei_seca": 0,
@@ -16,11 +16,11 @@
     },
     {
       "id": "inss",
-      "nome": "INSS — Técnico do Seguro Social",
+      "nome": "INSS 2022 — Técnico do Seguro Social",
       "banca": "Cebraspe",
       "descricao": "Baseado no edital do último concurso (Edital nº 1/2022). Questões no formato Certo ou Errado, como na prova da Cebraspe.",
-      "versao": 4,
-      "atualizado": "2026-12-17",
+      "versao": 5,
+      "atualizado": "2026-12-18",
       "questoes": 255,
       "assuntos": 58,
       "questoes_lei_seca": 97,

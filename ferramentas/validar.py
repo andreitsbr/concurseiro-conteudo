@@ -3,6 +3,7 @@
 
 Uso: python3 ferramentas/validar.py pacotes/inss.json
 """
+import re
 import json, sys, collections
 
 def validar(caminho):
@@ -53,6 +54,8 @@ def validar(caminho):
                         erros.append(f"{qid}: alternativas repetidas em inglês")
                 if len(o) >= 4:
                     letras["ABCDE"[q["c"]]] += 1
+    if not re.search(r"\b(19|20)\d\d\b", pk.get("nome", "")):
+        erros.append("o nome do concurso precisa ter o ano do edital ou da prova, ex.: \"INSS 2022 — Técnico do Seguro Social\"")
     n_leis = 0
     for lei in pk.get("leis", []):
         if not lei.get("nome") or not isinstance(lei.get("artigos"), list):
