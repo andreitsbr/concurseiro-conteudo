@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-20",
   "pacotes": [
     {
       "id": "ccdv-p",
@@ -26,6 +26,32 @@
       "questoes_lei_seca": 97,
       "arquivo": "pacotes/inss.json",
       "tamanho_kb": 223
+    },
+    {
+      "id": "rfb-analista",
+      "nome": "RFB 2026 — Analista-Tributário da Receita Federal",
+      "banca": "FGV",
+      "descricao": "Baseado no Edital nº 1/2026 – RFB, de 18/12/2026 (FGV, prova em 21/3/2027). Questões de múltipla escolha com 5 alternativas, como na FGV, e lei seca do CTN já com as alterações de 2026.",
+      "versao": 1,
+      "atualizado": "2026-12-20",
+      "questoes": 273,
+      "assuntos": 68,
+      "questoes_lei_seca": 31,
+      "arquivo": "pacotes/rfb-analista.json",
+      "tamanho_kb": 276
+    },
+    {
+      "id": "rfb-auditor",
+      "nome": "RFB 2026 — Auditor-Fiscal da Receita Federal",
+      "banca": "FGV",
+      "descricao": "Baseado no Edital nº 1/2026 – RFB, de 18/12/2026 (FGV, prova em 21/3/2027). Questões de múltipla escolha com 5 alternativas, como na FGV, e lei seca do CTN já com as alterações de 2026.",
+      "versao": 1,
+      "atualizado": "2026-12-20",
+      "questoes": 337,
+      "assuntos": 84,
+      "questoes_lei_seca": 31,
+      "arquivo": "pacotes/rfb-auditor.json",
+      "tamanho_kb": 329
     }
   ]
 }

@@ -23,6 +23,7 @@ Descubra, perguntando só o que não der para descobrir sozinho:
 3. Divida o conteúdo em módulos. Por exemplo, `basicos.py` e `especificos.py`, ou um arquivo por matéria quando o edital for grande. Cada módulo tem uma lista `MATERIAS` no formato descrito em `ferramentas/gerar_pacote.py`. Use `fontes/inss/` como modelo.
 4. **Matéria** = disciplina do edital, com o mesmo nome do edital ("Noções de Direito Administrativo").
 5. **Assunto** = um tópico ou um grupo pequeno de tópicos do edital. O ideal é de 4 a 12 assuntos por matéria. O app agrupa os assuntos em lições de até 5 questões e cria uma trilha por matéria.
+6. **Vários cargos no mesmo edital:** escreva o conteúdo uma vez numa pasta comum (ex.: `fontes/_comum_rfb/`, com um módulo por disciplina) e, em cada pacote, monte `MATERIAS` dando a cada matéria o nome que o edital usa para aquele cargo. Use `fontes/rfb-analista/` e `fontes/rfb-auditor/` como modelo. Nomes de módulos da pasta comum não podem repetir os do pacote (`meta`, `basicos`, `leis`, `dicas`).
 
 ## 3. Escreva o texto de estudo de cada assunto
 

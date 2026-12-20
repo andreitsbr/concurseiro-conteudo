@@ -1,0 +1,46 @@
+from util import Q
+
+ASSUNTOS = [
+("Funções econômicas do Estado e falhas de mercado", [
+    "Musgrave classifica as funções do Estado em três: alocativa (fornecer bens públicos e corrigir falhas de mercado), distributiva (ajustar a distribuição de renda e riqueza, por exemplo com tributos progressivos e transferências) e estabilizadora (manter emprego, preços estáveis e crescimento, com políticas fiscal e monetária).",
+    "Bens públicos puros são não rivais (o consumo de um não reduz o de outro) e não excludentes (não se pode impedir quem não paga de usar). Ex.: defesa nacional, iluminação pública. Por isso o mercado não os oferta adequadamente (problema do carona, free rider).",
+    "Outras falhas de mercado: externalidades (efeitos sobre terceiros, positivos ou negativos), assimetria de informação (seleção adversa e risco moral), monopólios naturais e mercados incompletos. Tributos sobre externalidades negativas são chamados pigouvianos.",
+    "Bens meritórios (saúde, educação) podem ser excluídos, mas o Estado os oferta porque gera benefícios sociais acima do valor percebido pelo indivíduo.",
+], [
+    Q("Segundo Musgrave, a função do governo de corrigir a distribuição de renda, por meio de tributos progressivos e transferências, é a função:",
+      "distributiva", ["alocativa", "estabilizadora", "regulatória de preços", "monetária"],
+      "A função distributiva ajusta a distribuição de renda considerada justa pela sociedade."),
+    Q("Um bem público puro caracteriza-se por ser:",
+      "não rival e não excludente", ["rival e excludente", "rival e não excludente", "não rival e excludente",
+       "ofertado exclusivamente por empresas privadas"],
+      "Não rivalidade e não exclusão fazem o mercado subofertar o bem, por causa do problema do carona."),
+    Q("Um tributo instituído para fazer o poluidor arcar com o custo que impõe à sociedade é chamado:",
+      "pigouviano", ["regressivo", "cumulativo", "de capitação", "neutro"],
+      "Tributos pigouvianos corrigem externalidades negativas, internalizando o custo social."),
+    Q("A situação em que, após contratar um seguro, o segurado passa a ser menos cuidadoso exemplifica:",
+      "risco moral", ["seleção adversa", "externalidade positiva", "bem público", "monopólio natural"],
+      "Risco moral (moral hazard) é a mudança de comportamento depois do contrato; seleção adversa ocorre antes do contrato."),
+]),
+("Financiamento do Estado e princípios da tributação", [
+    "O Estado se financia com tributos, receitas patrimoniais, empréstimos (dívida pública) e emissão de moeda. Princípios de uma boa tributação: equidade, neutralidade (não distorcer decisões econômicas), simplicidade e eficiência arrecadatória.",
+    "Equidade horizontal: quem está em situação igual paga igual. Equidade vertical: quem tem mais capacidade paga mais. O princípio do benefício cobra conforme o benefício recebido; o da capacidade contributiva, conforme a possibilidade de pagar (art. 145, § 1º da CF).",
+    "Tributo progressivo: a alíquota efetiva cresce com a renda. Regressivo: o peso relativo cai com a renda (tributos sobre consumo tendem a ser regressivos). Proporcional: mesma alíquota para todos.",
+    "A incidência econômica de um tributo não depende de quem o recolhe legalmente: depende das elasticidades. O lado menos elástico do mercado (oferta ou demanda) suporta a maior parte do ônus. A curva de Laffer indica que, acima de certa alíquota, a arrecadação pode cair.",
+], [
+    Q("Um imposto cuja alíquota efetiva diminui à medida que a renda do contribuinte aumenta é:",
+      "regressivo", ["progressivo", "proporcional", "neutro", "seletivo"],
+      "No regressivo, o peso relativo do tributo cai com a renda. Tributos sobre consumo tendem a ser regressivos."),
+    Q("O princípio segundo o qual pessoas com maior capacidade econômica devem pagar mais tributos corresponde à:",
+      "equidade vertical", ["equidade horizontal", "neutralidade", "simplicidade", "princípio do benefício"],
+      "Equidade vertical: tratar desigualmente os desiguais. Horizontal: tratar igualmente os iguais."),
+    Q("Quando a demanda por um bem é muito inelástica e a oferta é elástica, o ônus de um imposto sobre esse bem recai:",
+      "principalmente sobre os consumidores", ["principalmente sobre os produtores", "igualmente sobre ambos",
+       "exclusivamente sobre o governo", "sobre quem recolhe o imposto, qualquer que seja a elasticidade"],
+      "O lado menos elástico suporta a maior parte do tributo. Com demanda inelástica, os consumidores não reduzem a compra e arcam com o aumento de preço."),
+    Q("A curva de Laffer sugere que:",
+      "a partir de certa alíquota, aumentos na alíquota podem reduzir a arrecadação",
+      ["a arrecadação sempre cresce com a alíquota", "tributos progressivos são sempre regressivos",
+       "a arrecadação independe da alíquota", "a alíquota ótima é sempre zero"],
+      "Com alíquotas muito altas, a base tributável encolhe (desestímulo, sonegação) e a arrecadação pode cair."),
+]),
+]
