@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-21",
   "pacotes": [
     {
       "id": "ccdv-p",
@@ -26,6 +26,19 @@
       "questoes_lei_seca": 97,
       "arquivo": "pacotes/inss.json",
       "tamanho_kb": 223
+    },
+    {
+      "id": "jogo-da-vida",
+      "nome": "O Jogo da Vida 1925 — Florence Scovel Shinn",
+      "banca": "Estudo do livro",
+      "descricao": "Curso dos 10 capítulos do clássico de 1925 sobre fé, palavras, pensamento, prosperidade, saúde e destino. Resumos próprios a partir do texto original, com as afirmações da autora; as ideias são dela, do movimento Novo Pensamento.",
+      "versao": 1,
+      "atualizado": "2026-12-21",
+      "questoes": 120,
+      "assuntos": 30,
+      "questoes_lei_seca": 0,
+      "arquivo": "pacotes/jogo-da-vida.json",
+      "tamanho_kb": 79
     },
     {
       "id": "rfb-analista",

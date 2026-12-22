@@ -1,0 +1,1861 @@
+{
+ "id": "jogo-da-vida",
+ "nome": "O Jogo da Vida 1925 — Florence Scovel Shinn",
+ "banca": "Estudo do livro",
+ "descricao": "Curso dos 10 capítulos do clássico de 1925 sobre fé, palavras, pensamento, prosperidade, saúde e destino. Resumos próprios a partir do texto original, com as afirmações da autora; as ideias são dela, do movimento Novo Pensamento.",
+ "versao": 1,
+ "atualizado": "2026-12-21",
+ "fonte": "The Game of Life and How to Play It, Florence Scovel Shinn (1925), texto em domínio público do Project Gutenberg (eBook nº 74878). Resumos e traduções das afirmações feitos para este curso.",
+ "materias": [
+  {
+   "nome": "Capítulo 1 · O Jogo",
+   "assuntos": [
+    {
+     "nome": "A vida como jogo de dar e receber",
+     "texto": [
+      "A autora abre o livro com a ideia que dá nome a ele: a maioria das pessoas encara a vida como uma batalha, mas ela não é uma batalha, é um jogo. E é um jogo que só se joga bem com o conhecimento da lei espiritual.",
+      "O jogo é de dar e receber. Tudo o que a pessoa envia, em pensamentos, palavras e atos, volta para ela. Shinn apoia a ideia na frase bíblica 'tudo o que o homem semear, isso também ceifará' (Gálatas 6:7).",
+      "Daí uma das frases centrais da obra: nunca se pode receber o que nunca se deu. Quem quer receber amor, prosperidade ou boa vontade precisa primeiro oferecê-los.",
+      "Ela também cita Provérbios 4:23, 'guarda o teu coração com toda a diligência, porque dele procedem as fontes da vida', para mostrar que o que se guarda por dentro se torna a vida por fora."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-a-vida-como-jogo-de-dar-01",
+       "e": "Segundo Florence Scovel Shinn, como a maioria das pessoas encara a vida, e como a autora a vê?",
+       "o": [
+        "As pessoas a veem como um jogo; a autora, como uma prova",
+        "As pessoas a veem como uma batalha; a autora a vê como um jogo",
+        "As pessoas a veem como sorte; a autora, como destino fixo",
+        "As pessoas a veem como castigo; a autora, como sacrifício"
+       ],
+       "c": 1,
+       "x": "A primeira frase do livro: a maioria considera a vida uma batalha, mas ela não é uma batalha, é um jogo."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-a-vida-como-jogo-de-dar-02",
+       "e": "O jogo da vida, para a autora, é um jogo de:",
+       "o": [
+        "vencer e perder contra os outros",
+        "acaso e sorte",
+        "esforço físico e competição",
+        "dar e receber"
+       ],
+       "c": 3,
+       "x": "Tudo o que se envia em pensamento, palavra e ato volta para quem enviou."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-a-vida-como-jogo-de-dar-03",
+       "e": "Qual frase resume a lei do retorno no capítulo 1?",
+       "o": [
+        "Quem espera sempre alcança.",
+        "Cada um recebe o que merece por nascimento.",
+        "Nunca se pode receber o que nunca se deu.",
+        "O que não se pede, chega sozinho."
+       ],
+       "c": 2,
+       "x": "Para Shinn, o que se recebe corresponde ao que se dá."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-a-vida-como-jogo-de-dar-04",
+       "e": "Para ilustrar que a vida exterior nasce do interior, a autora cita:",
+       "o": [
+        "Salmo 23, 'o Senhor é meu pastor'",
+        "Provérbios 4:23, 'dele procedem as fontes da vida'",
+        "Gênesis 1:1, 'no princípio'",
+        "Eclesiastes 3:1, 'tudo tem o seu tempo'"
+       ],
+       "c": 1,
+       "x": "Ela usa Provérbios 4:23: guardar o coração, porque dele procedem as fontes da vida."
+      }
+     ],
+     "dica": "A vida não é uma batalha, é um jogo. Nunca se recebe o que nunca se deu."
+    },
+    {
+     "nome": "Os três departamentos da mente",
+     "texto": [
+      "Shinn divide a mente em três partes. O subconsciente é pura força, sem direção: faz o que lhe mandam fazer. Tudo o que a pessoa sente profundamente ou imagina com clareza fica impresso nele e se realiza nos menores detalhes.",
+      "O consciente é a mente humana, que vê a vida como ela parece ser: doença, morte, desastre, limitação. Por isso, se não for vigiado, imprime no subconsciente imagens de medo e falta.",
+      "O superconsciente é a Mente de Deus dentro de cada pessoa, o reino das ideias perfeitas. Ali está o Plano Divino, que a autora relaciona ao 'padrão perfeito' de Platão.",
+      "Para ela, existe um Plano Divino para cada pessoa: um lugar que só ela pode ocupar e algo que só ela pode fazer. O trabalho do jogador é deixar esse plano vir do superconsciente para a vida."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-os-tres-departamentos-da-01",
+       "e": "No livro, o subconsciente é descrito como:",
+       "o": [
+        "força sem direção, que faz o que lhe mandam fazer",
+        "a parte que escolhe o que é bom para a pessoa",
+        "a Mente de Deus em cada um",
+        "a razão, que vê a vida como ela parece ser"
+       ],
+       "c": 0,
+       "x": "Para Shinn, o subconsciente é pura força, sem direção própria."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-os-tres-departamentos-da-02",
+       "e": "Qual parte da mente, segundo a autora, vê a vida como ela parece ser?",
+       "o": [
+        "O subconsciente",
+        "O superconsciente",
+        "A intuição",
+        "O consciente"
+       ],
+       "c": 3,
+       "x": "O consciente vê a aparência das coisas e tende a imprimir medo e limitação no subconsciente."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-os-tres-departamentos-da-03",
+       "e": "O superconsciente é, para Shinn:",
+       "o": [
+        "o depósito das lembranças de infância",
+        "a parte que obedece sem escolher",
+        "a Mente de Deus em cada pessoa, o reino das ideias perfeitas",
+        "a voz da opinião dos outros"
+       ],
+       "c": 2,
+       "x": "É onde está o Plano Divino de cada um."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-os-tres-departamentos-da-04",
+       "e": "A autora associa o Plano Divino de cada pessoa a qual ideia?",
+       "o": [
+        "À sorte dos astros",
+        "À herança genética",
+        "Ao horóscopo de nascimento",
+        "Ao padrão perfeito de Platão"
+       ],
+       "c": 3,
+       "x": "Ela relaciona o padrão perfeito de Platão ao Plano Divino, que existe para cada pessoa."
+      }
+     ],
+     "dica": "SUB obedece, CONSCIENTE vê a aparência, SUPER guarda o Plano Divino."
+    },
+    {
+     "nome": "Imaginação, fé e o pedido certo",
+     "texto": [
+      "A imaginação já foi chamada de 'tesoura da mente': ela recorta as imagens que depois aparecem na vida. O que a pessoa imagina, cedo ou tarde se manifesta nos seus assuntos. Por isso, jogar bem exige treinar a capacidade de imaginar.",
+      "O medo é o grande obstáculo. Shinn afirma que o medo é apenas fé invertida: é fé no mal em vez do bem. Nada fica entre a pessoa e seus ideais mais altos, a não ser a dúvida e o medo.",
+      "Ao pedir, deve-se pedir o que é certo, a 'seleção divina', e não uma pessoa ou coisa específica a qualquer custo. Quando uma mulher queria se casar com um homem determinado, a autora disse que pediria pelo homem certo: se fosse ele, ela não o perderia; se não fosse, receberia o equivalente.",
+      "Ela lembra 'pedi e dar-se-vos-á' (Mateus 7:7) e a pergunta de Jesus 'por que temeis, homens de pouca fé?' (Mateus 8:26). Conta ainda o caso de um homem que parou de se preocupar ao ler a placa: 'Por que se preocupar? Provavelmente nunca vai acontecer.'"
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-imaginacao-fe-e-o-pedido-01",
+       "e": "Como a autora diz que a imaginação já foi chamada?",
+       "o": [
+        "Tesoura da mente",
+        "Espelho da alma",
+        "Motor do corpo",
+        "Porta do destino"
+       ],
+       "c": 0,
+       "x": "Ela cita a expressão 'tesoura da mente': a imaginação recorta as imagens que se manifestam na vida."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-imaginacao-fe-e-o-pedido-02",
+       "e": "Para Shinn, o medo é:",
+       "o": [
+        "fé invertida, isto é, fé no mal em vez do bem",
+        "uma proteção natural que deve ser cultivada",
+        "falta de inteligência",
+        "um castigo pelos erros do passado"
+       ],
+       "c": 0,
+       "x": "Frase do capítulo 1: o medo é apenas fé invertida."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-imaginacao-fe-e-o-pedido-03",
+       "e": "Ao pedir algo, a autora recomenda pedir:",
+       "o": [
+        "o que é certo, a seleção divina, em vez de uma pessoa ou coisa específica a qualquer custo",
+        "exatamente a pessoa desejada, com o nome dela",
+        "o máximo possível, sem limite",
+        "apenas o que os outros aprovarem"
+       ],
+       "c": 0,
+       "x": "No caso da mulher que queria um homem determinado, Shinn pediu pelo homem certo; se não fosse ele, viria o equivalente."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-1-o-j-imaginacao-fe-e-o-pedido-04",
+       "e": "Segundo o capítulo 1, o que fica entre a pessoa e seus ideais mais altos?",
+       "o": [
+        "Apenas a dúvida e o medo",
+        "A falta de dinheiro",
+        "A opinião da família",
+        "A idade e a saúde"
+       ],
+       "c": 0,
+       "x": "Para a autora, nada se interpõe entre a pessoa e seus ideais, a não ser a dúvida e o medo."
+      }
+     ],
+     "dica": "Imaginação = tesoura da mente. Medo = fé invertida. Peça o certo, a seleção divina."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 2 · A Lei da Prosperidade",
+   "assuntos": [
+    {
+     "nome": "Deus como fonte do suprimento",
+     "texto": [
+      "O capítulo parte da afirmação de que Deus é a fonte de todo suprimento da pessoa. Uma palavra dita com fé perfeita libera o que já pertence a ela.",
+      "Shinn cita Isaías: a palavra que sai da boca não volta vazia, mas cumpre aquilo para que foi enviada. E Marcos 11:24: tudo o que pedirdes orando, crede que o recebestes, e será vosso.",
+      "O método é falar a palavra, agradecer como se a necessidade já estivesse atendida e confiar que o resultado chegará no tempo certo. A gratidão vem antes, não depois.",
+      "Para a autora, a prosperidade é uma questão de consciência: primeiro a pessoa precisa se sentir rica por dentro, sem medo de falta."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-deus-como-fonte-do-supri-01",
+       "e": "Segundo o capítulo 2, quem é a fonte de suprimento da pessoa?",
+       "o": [
+        "O patrão",
+        "Deus",
+        "O governo",
+        "O próprio esforço físico, apenas"
+       ],
+       "c": 1,
+       "x": "O capítulo parte da ideia de que Deus é o suprimento do ser humano."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-deus-como-fonte-do-supri-02",
+       "e": "A passagem de Marcos 11:24 é usada pela autora para ensinar que se deve:",
+       "o": [
+        "pedir muitas vezes até ser atendido",
+        "pedir apenas pelos outros",
+        "esperar sinais antes de agradecer",
+        "crer que já recebeu aquilo que pediu"
+       ],
+       "c": 3,
+       "x": "Tudo o que pedirdes, crede que o recebestes, e será vosso."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-deus-como-fonte-do-supri-03",
+       "e": "No método da autora, quando a gratidão deve vir?",
+       "o": [
+        "Antes da manifestação, como se a necessidade já estivesse atendida",
+        "Só depois que o resultado aparecer",
+        "Apenas se o resultado for completo",
+        "Nunca, pois agradecer atrasa o pedido"
+       ],
+       "c": 0,
+       "x": "Fala-se a palavra e agradece-se como se já tivesse sido recebido."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-deus-como-fonte-do-supri-04",
+       "e": "A citação de Isaías no capítulo 2 diz que a palavra:",
+       "o": [
+        "deve ser escrita para valer",
+        "só vale se repetida sete vezes",
+        "não volta vazia",
+        "perde força com o tempo"
+       ],
+       "c": 2,
+       "x": "A palavra não volta vazia, mas cumpre aquilo para que foi enviada."
+      }
+     ],
+     "dica": "Falar a palavra, agradecer antes, confiar no tempo certo."
+    },
+    {
+     "nome": "Agir como se já tivesse recebido: cavar as valas",
+     "texto": [
+      "A fé precisa vir com atos. A pessoa deve agir como se já tivesse recebido o que pediu e se preparar antes de qualquer sinal visível.",
+      "A autora conta o caso de uma mulher que enfrentava uma cobrança de 3 mil dólares. Em vez de agir com medo, foi orientada a se comportar como quem já tinha o dinheiro, inclusive pedindo um bom almoço. O valor veio de um primo.",
+      "O exemplo bíblico é o de II Reis: três reis com seus exércitos no deserto, sem água, recebem a ordem de cavar valas no vale seco. Não viram vento nem chuva, mas o vale se encheu de água. Cavar as valas é preparar-se para a resposta.",
+      "Outra aluna, que precisava de um apartamento difícil de conseguir, afirmou 'Espírito Infinito, abre o caminho para o apartamento certo' e comprou cobertores como ato de fé. Conseguiu o imóvel, mesmo com cerca de 200 interessados."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-agir-como-se-ja-tivesse-01",
+       "e": "Na história de II Reis citada pela autora, o que os reis fizeram antes de ver qualquer chuva?",
+       "o": [
+        "Cavaram valas no vale seco",
+        "Voltaram para casa",
+        "Ofereceram sacrifícios no templo",
+        "Atravessaram o deserto à procura de um rio"
+       ],
+       "c": 0,
+       "x": "Cavar as valas é se preparar para a resposta antes de qualquer sinal."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-agir-como-se-ja-tivesse-02",
+       "e": "No caso da mulher com a cobrança de 3 mil dólares, o que a autora recomendou?",
+       "o": [
+        "Esconder-se do credor",
+        "Pedir empréstimo a vários amigos",
+        "Ficar em casa economizando cada centavo",
+        "Agir como quem já tinha o dinheiro"
+       ],
+       "c": 3,
+       "x": "Ela se comportou como se o valor já fosse dela, e o dinheiro veio de um primo."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-agir-como-se-ja-tivesse-03",
+       "e": "A aluna que procurava um apartamento comprou cobertores porque:",
+       "o": [
+        "o inverno estava chegando",
+        "era um ato de fé, preparando-se como se já tivesse o imóvel",
+        "queria revendê-los",
+        "os cobertores eram exigência do contrato"
+       ],
+       "c": 1,
+       "x": "Comprar os cobertores foi o equivalente a cavar as valas."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-agir-como-se-ja-tivesse-04",
+       "e": "Qual afirmação a aluna usou para conseguir o apartamento?",
+       "o": [
+        "Eu mereço o melhor apartamento da cidade.",
+        "Espírito Infinito, abre o caminho para o apartamento certo.",
+        "Que o dono me escolha entre todos.",
+        "Se for da vontade dos outros, eu aceito."
+       ],
+       "c": 1,
+       "x": "Pede-se o 'certo', a seleção divina, abrindo o caminho."
+      }
+     ],
+     "dica": "Cave as valas antes da chuva: aja como quem já recebeu."
+    },
+    {
+     "nome": "Ver-se recebendo e o poder de dois",
+     "texto": [
+      "A pessoa só pode receber aquilo que se vê recebendo. Shinn cita os israelitas em Números, que se viram como gafanhotos diante dos gigantes da terra prometida: a visão pequena limitou o que podiam conquistar.",
+      "Ela também cita Jesus: levantai os olhos e vede os campos, que já estão brancos para a ceifa (João 4:35). Ver a colheita como já pronta é parte do pedido.",
+      "Às vezes outra pessoa, menos envolvida emocionalmente, consegue manter a visão por quem está aflito. A autora cita Mateus 18:19: se dois concordarem na terra acerca de qualquer coisa que pedirem, isso lhes será feito.",
+      "No exemplo do livro, um homem que precisava de 50 mil dólares conseguiu o valor quando faltavam quinze minutos para o prazo, enquanto a autora mantinha a visão do resultado por ele."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-ver-se-recebendo-e-o-pod-01",
+       "e": "Por que a autora cita os israelitas que se viram como gafanhotos?",
+       "o": [
+        "Para ensinar a temer os gigantes",
+        "Para falar de pragas na agricultura",
+        "Para mostrar que a pessoa só recebe o que se vê recebendo",
+        "Para mostrar que a humildade traz riqueza"
+       ],
+       "c": 2,
+       "x": "A visão pequena que tinham de si mesmos limitou o que podiam conquistar."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-ver-se-recebendo-e-o-pod-02",
+       "e": "A passagem 'os campos já estão brancos para a ceifa' é usada para ensinar a:",
+       "o": [
+        "esperar a estação certa para plantar",
+        "trabalhar mais horas no campo",
+        "ver a colheita como já pronta",
+        "desconfiar das aparências"
+       ],
+       "c": 2,
+       "x": "Faz parte do pedido ver o resultado como já realizado."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-ver-se-recebendo-e-o-pod-03",
+       "e": "Segundo a autora, por que uma segunda pessoa pode ajudar a manter a visão?",
+       "o": [
+        "Porque está menos envolvida emocionalmente com o problema",
+        "Porque tem mais dinheiro",
+        "Porque conhece pessoas importantes",
+        "Porque a lei exige duas assinaturas"
+       ],
+       "c": 0,
+       "x": "Quem está fora da aflição mantém a visão com mais firmeza; ela cita Mateus 18:19 sobre dois que concordam."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-2-a-l-ver-se-recebendo-e-o-pod-04",
+       "e": "No exemplo do homem que precisava de 50 mil dólares, o valor chegou:",
+       "o": [
+        "um ano depois",
+        "antes mesmo do pedido",
+        "quando faltavam quinze minutos para o prazo",
+        "em parcelas ao longo de meses"
+       ],
+       "c": 2,
+       "x": "O dinheiro veio a quinze minutos do fim do prazo, enquanto a autora mantinha a visão."
+      }
+     ],
+     "dica": "Só se recebe o que se vê recebendo. Não se veja gafanhoto diante do gigante."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 3 · O Poder da Palavra",
+   "assuntos": [
+    {
+     "nome": "As palavras criam leis",
+     "texto": [
+      "Para Shinn, as palavras da pessoa criam as leis sob as quais ela vive. Ela cita Mateus 12:37: pelas tuas palavras serás justificado e pelas tuas palavras serás condenado.",
+      "O exemplo do livro é o de duas pessoas da mesma família: uma sempre dizia que perdia o transporte, e perdia; a outra dizia que sempre conseguia pegá-lo, e conseguia. Cada uma criou o próprio padrão com o que falava.",
+      "Falar de doença e de falta atrai doença e falta. A autora sugere trocar as conversas sobre problemas por conversas sobre o que se deseja e lembra Provérbios 18:21: a morte e a vida estão no poder da língua.",
+      "Ela interpreta 'Ele restaura a minha alma' (Salmo 23) como a restauração do subconsciente com ideias certas. Para ela, o subconsciente é a alma."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-as-palavras-criam-leis-01",
+       "e": "Segundo a autora, as palavras da pessoa:",
+       "o": [
+        "criam as leis sob as quais ela vive",
+        "não têm efeito sobre a vida",
+        "só valem quando escritas",
+        "afetam apenas os outros"
+       ],
+       "c": 0,
+       "x": "Ela cita Mateus 12:37: pelas tuas palavras serás justificado ou condenado."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-as-palavras-criam-leis-02",
+       "e": "Que versículo a autora usa para dizer que a morte e a vida estão no poder da língua?",
+       "o": [
+        "Salmo 91:1",
+        "João 3:16",
+        "Gênesis 2:7",
+        "Provérbios 18:21"
+       ],
+       "c": 3,
+       "x": "Provérbios 18:21: a morte e a vida estão no poder da língua."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-as-palavras-criam-leis-03",
+       "e": "No exemplo das duas pessoas e do transporte, o que a autora quer mostrar?",
+       "o": [
+        "Cada uma criou o próprio padrão com o que dizia",
+        "Uma delas tinha mais sorte",
+        "O horário do transporte era injusto",
+        "Acordar cedo resolve tudo"
+       ],
+       "c": 0,
+       "x": "Uma dizia que perdia e perdia; a outra dizia que conseguia e conseguia."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-as-palavras-criam-leis-04",
+       "e": "Na interpretação da autora, 'Ele restaura a minha alma' refere-se à restauração:",
+       "o": [
+        "do corpo físico pela medicina",
+        "do subconsciente com ideias certas",
+        "da memória das vidas passadas",
+        "da reputação diante da sociedade"
+       ],
+       "c": 1,
+       "x": "Ela identifica a alma com o subconsciente."
+      }
+     ],
+     "dica": "Pelas tuas palavras serás justificado. A morte e a vida estão no poder da língua."
+    },
+    {
+     "nome": "Um só poder: amuletos e decepções",
+     "texto": [
+      "A autora ensina que só existe um poder, o de Deus. Amuletos e objetos de sorte não têm poder em si; confiar neles no lugar de Deus é um erro. Uma ferradura pode até ajudar, desde que a pessoa reconheça que o único poder é Deus.",
+      "Superstições perdem a força quando enfrentadas. Uma mulher que tinha medo de passar debaixo de escadas passou por baixo de uma, e o medo desapareceu.",
+      "Como há um só poder, até as 'decepções' podem ser rebatizadas: a autora sugere ver uma decepção como uma surpresa feliz que ainda está a caminho.",
+      "O ponto é tirar o poder das aparências e dos objetos e devolvê-lo à fonte única. A atenção deve ficar no bem desejado, não no mal temido."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-um-so-poder-amuletos-e-d-01",
+       "e": "Sobre amuletos e objetos de sorte, a autora ensina que:",
+       "o": [
+        "são indispensáveis para prosperar",
+        "devem ser trocados todo ano",
+        "têm poder igual ao da oração",
+        "não têm poder em si; o único poder é Deus"
+       ],
+       "c": 3,
+       "x": "Uma ferradura pode ajudar só se a pessoa reconhecer que o único poder é Deus."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-um-so-poder-amuletos-e-d-02",
+       "e": "O que aconteceu com a mulher que tinha medo de passar debaixo de escadas?",
+       "o": [
+        "Passou por baixo de uma, e o medo desapareceu",
+        "Passou a evitar todas as escadas",
+        "Mudou de cidade",
+        "Comprou um amuleto contra o azar"
+       ],
+       "c": 0,
+       "x": "Enfrentar a superstição tirou o poder dela."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-um-so-poder-amuletos-e-d-03",
+       "e": "Como a autora sugere encarar uma decepção?",
+       "o": [
+        "Como castigo merecido",
+        "Como uma surpresa feliz que ainda está a caminho",
+        "Como prova de que nada funciona",
+        "Como sinal para desistir do pedido"
+       ],
+       "c": 1,
+       "x": "Como há um só poder, até a decepção pode ser rebatizada como algo bom."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-um-so-poder-amuletos-e-d-04",
+       "e": "A ideia central da parte sobre amuletos e superstições é:",
+       "o": [
+        "colecionar objetos de proteção",
+        "evitar riscos a qualquer custo",
+        "seguir as superstições da família",
+        "tirar o poder das aparências e devolvê-lo à fonte única"
+       ],
+       "c": 3,
+       "x": "Para a autora, só existe um poder."
+      }
+     ],
+     "dica": "Só há um poder. Decepção = surpresa feliz a caminho."
+    },
+    {
+     "nome": "O amor e a boa vontade como proteção",
+     "texto": [
+      "Para a autora, o amor vence todas as jogadas. Ela lembra Romanos 13:10: o amor é o cumprimento da lei.",
+      "Ela atribui doenças e desarmonias ao ressentimento, à crítica e ao ciúme: a desarmonia de fora reflete a desarmonia de dentro. Cita Mateus 10:36: os inimigos do homem serão os da sua própria casa, que ela lê como os pensamentos dentro da própria pessoa. (O livro é de 1925 e reflete o Novo Pensamento; essas ideias não substituem cuidado médico.)",
+      "No livro, uma atriz com problema de pele melhora depois de deixar de odiar o homem que a havia prejudicado. Em outro caso, um vendedor abençoa um concorrente, e a máquina do concorrente para de funcionar, sem que ele precise lutar.",
+      "A bênção e a boa vontade protegem. Ela cita Mateus 5:44 (amai os vossos inimigos, bendizei os que vos maldizem) e Isaías 54:17: nenhuma arma forjada contra ti prosperará."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-o-amor-e-a-boa-vontade-c-01",
+       "e": "A autora usa Romanos 13:10 para afirmar que:",
+       "o": [
+        "o amor é o cumprimento da lei",
+        "a lei vem antes do amor",
+        "a fé sem obras é morta",
+        "o dinheiro é a raiz de todos os males"
+       ],
+       "c": 0,
+       "x": "Para ela, o amor vence todas as jogadas."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-o-amor-e-a-boa-vontade-c-02",
+       "e": "Na leitura da autora, 'os inimigos do homem serão os da sua própria casa' refere-se:",
+       "o": [
+        "aos vizinhos",
+        "aos pensamentos dentro da própria pessoa",
+        "aos parentes que moram junto",
+        "aos empregados da casa"
+       ],
+       "c": 1,
+       "x": "Ela entende a 'casa' como a mente: os inimigos são os pensamentos de ressentimento e medo."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-o-amor-e-a-boa-vontade-c-03",
+       "e": "No caso do vendedor que abençoou o concorrente, o que aconteceu?",
+       "o": [
+        "O vendedor perdeu o emprego",
+        "A máquina do concorrente parou de funcionar, sem que ele precisasse lutar",
+        "Os dois se tornaram sócios",
+        "O concorrente baixou os preços"
+       ],
+       "c": 1,
+       "x": "A bênção e a boa vontade protegem quem as pratica."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-3-o-p-o-amor-e-a-boa-vontade-c-04",
+       "e": "Qual promessa de Isaías 54:17 a autora cita?",
+       "o": [
+        "Os últimos serão os primeiros.",
+        "Pedi e dar-se-vos-á.",
+        "O Senhor é meu pastor.",
+        "Nenhuma arma forjada contra ti prosperará."
+       ],
+       "c": 3,
+       "x": "Isaías 54:17, usado para mostrar a proteção da boa vontade."
+      }
+     ],
+     "dica": "O amor vence todas as jogadas. Nenhuma arma forjada contra ti prosperará."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 4 · A Lei da Não Resistência",
+   "assuntos": [
+    {
+     "nome": "Nada resiste a quem não resiste",
+     "texto": [
+      "A frase-chave do capítulo: nada na terra pode resistir a uma pessoa absolutamente não resistente. A não resistência é a posição mais forte do jogo.",
+      "O modelo é a água. A autora lembra que os chineses consideram a água o elemento mais poderoso justamente por ser totalmente não resistente: ela se amolda a tudo e, ainda assim, desgasta a rocha.",
+      "Jesus disse 'não resistais ao mal' (Mateus 5:39) porque, para a autora, na realidade o mal não existe. O mal vem da crença em dois poderes, o bem e o mal.",
+      "Ela descreve o mal como uma lei falsa que a pessoa cria para si, num 'sono da alma': o subconsciente hipnotizado pela crença coletiva da humanidade."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-nada-resiste-a-quem-nao-01",
+       "e": "Segundo a autora, nada na terra pode resistir a:",
+       "o": [
+        "uma pessoa absolutamente não resistente",
+        "uma pessoa muito rica",
+        "uma pessoa com muitos amigos",
+        "quem luta sem descanso"
+       ],
+       "c": 0,
+       "x": "Frase-chave do capítulo 4."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-nada-resiste-a-quem-nao-02",
+       "e": "Por que a água é o modelo da não resistência no livro?",
+       "o": [
+        "Porque é rara no deserto",
+        "Porque purifica o corpo",
+        "Porque sempre corre para o mar",
+        "Porque, sendo totalmente não resistente, desgasta até a rocha"
+       ],
+       "c": 3,
+       "x": "Os chineses a consideram o elemento mais poderoso por ser não resistente."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-nada-resiste-a-quem-nao-03",
+       "e": "Para Shinn, de onde vem o mal?",
+       "o": [
+        "Da crença em dois poderes, o bem e o mal",
+        "De um poder igual e oposto a Deus",
+        "Da natureza humana, que não muda",
+        "Dos astros no momento do nascimento"
+       ],
+       "c": 0,
+       "x": "Ela afirma que, na realidade, não há mal: há a crença em dois poderes."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-nada-resiste-a-quem-nao-04",
+       "e": "Como a autora descreve o mal?",
+       "o": [
+        "Como uma força eterna",
+        "Como uma lei falsa criada pela pessoa, num sono da alma",
+        "Como uma punição de Deus",
+        "Como um ser que tenta as pessoas"
+       ],
+       "c": 1,
+       "x": "O subconsciente hipnotizado pela crença coletiva cria essa lei falsa."
+      }
+     ],
+     "dica": "Seja como a água: não resiste e desgasta a rocha."
+    },
+    {
+     "nome": "Resistir prende; fugir faz seguir",
+     "texto": [
+      "Resistir a uma situação coloca a pessoa num estado de tormento. E, enquanto se resiste, a situação continua: fugir dela faz com que ela a acompanhe para onde for.",
+      "A saída é 'concilia-te depressa com o teu adversário' (Mateus 5:25): aceitar sem medo, e a situação desaparece por si.",
+      "A mudança começa em quem pede. A autora diz que faz o tratamento para mudar a aluna, não o marido ou o irmão; quando a pessoa muda, os outros mudam com ela.",
+      "No livro, uma mulher que via o chefe como inimigo mudou a forma de vê-lo e passou a ser favorecida por ele."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-resistir-prende-fugir-fa-01",
+       "e": "Segundo o capítulo 4, o que acontece quando se foge de uma situação?",
+       "o": [
+        "Ela se resolve sozinha",
+        "Ela passa para outra pessoa",
+        "Ela acompanha a pessoa para onde for",
+        "Ela fica no lugar de onde se fugiu"
+       ],
+       "c": 2,
+       "x": "Resistir ou fugir mantém a situação; aceitar sem medo faz com que ela se dissolva."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-resistir-prende-fugir-fa-02",
+       "e": "Qual conselho bíblico a autora usa sobre o adversário?",
+       "o": [
+        "Olho por olho, dente por dente.",
+        "Foge do teu inimigo.",
+        "Vence o mal com a força.",
+        "Concilia-te depressa com o teu adversário."
+       ],
+       "c": 3,
+       "x": "Mateus 5:25: entrar em acordo depressa com o adversário."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-resistir-prende-fugir-fa-03",
+       "e": "Ao tratar o problema de uma aluna com o marido, a autora busca mudar:",
+       "o": [
+        "o marido, diretamente",
+        "a família inteira do marido",
+        "a aluna, pois quando ela muda os outros mudam com ela",
+        "as leis do país"
+       ],
+       "c": 2,
+       "x": "A mudança começa em quem pede."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-resistir-prende-fugir-fa-04",
+       "e": "O que aconteceu com a mulher que via o chefe como inimigo?",
+       "o": [
+        "Foi demitida",
+        "Mudou de emprego",
+        "Processou o chefe",
+        "Mudou a forma de vê-lo e passou a ser favorecida"
+       ],
+       "c": 3,
+       "x": "Ao mudar sua visão interior, a situação exterior mudou."
+      }
+     ],
+     "dica": "O que você resiste, fica; do que você foge, segue. Concilia-te depressa."
+    },
+    {
+     "nome": "Dar o mesmo nome a tudo e viver o agora",
+     "texto": [
+      "Uma técnica do capítulo é dar a todos os acontecimentos o mesmo nome. A pessoa pode 'batizar' o fracasso de sucesso, e assim transmutá-lo.",
+      "A autora também alerta para o medo transmitido sem querer: mães que vivem com pensamentos de medo e procuram sintomas nos filhos podem, segundo ela, atrair o que temem.",
+      "O passado e o futuro devem ser abençoados. Se o passado prende a pessoa, é melhor esquecê-lo. O conselho é viver plenamente o presente.",
+      "Não resistir não é passividade: é recusar o medo e a briga interior, manter a calma e deixar que o bem apareça."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-dar-o-mesmo-nome-a-tudo-01",
+       "e": "O que a autora sugere fazer com um fracasso, segundo a técnica do 'mesmo nome'?",
+       "o": [
+        "Esquecê-lo sem comentar",
+        "Batizá-lo de sucesso, para transmutá-lo",
+        "Contar a todos para aliviar",
+        "Registrá-lo para não repetir"
+       ],
+       "c": 1,
+       "x": "Dar a todos os acontecimentos o mesmo nome transmuta o mal aparente."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-dar-o-mesmo-nome-a-tudo-02",
+       "e": "Sobre o passado e o futuro, a autora recomenda:",
+       "o": [
+        "planejar cada detalhe do futuro",
+        "abençoá-los e viver plenamente o presente",
+        "analisar o passado todos os dias",
+        "temer o futuro para se proteger"
+       ],
+       "c": 1,
+       "x": "Se o passado prende, deve ser esquecido; o importante é o agora."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-dar-o-mesmo-nome-a-tudo-03",
+       "e": "Segundo a autora, mães que vivem procurando sintomas nos filhos:",
+       "o": [
+        "protegem melhor as crianças",
+        "tornam as crianças mais fortes",
+        "podem atrair o que temem",
+        "evitam todas as doenças"
+       ],
+       "c": 2,
+       "x": "É um exemplo de medo transmitido sem querer, na visão do livro."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-4-a-l-dar-o-mesmo-nome-a-tudo-04",
+       "e": "Na visão do capítulo 4, não resistir significa:",
+       "o": [
+        "aceitar tudo sem fazer nada nunca",
+        "fugir dos problemas",
+        "recusar o medo e a briga interior, mantendo a calma",
+        "concordar sempre com os outros"
+       ],
+       "c": 2,
+       "x": "A não resistência é uma atitude interior de calma e ausência de medo."
+      }
+     ],
+     "dica": "Batize o fracasso de sucesso. Abençoe o passado e o futuro; viva o agora."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 5 · A Lei do Carma e a Lei do Perdão",
+   "assuntos": [
+    {
+     "nome": "O jogo dos bumerangues",
+     "texto": [
+      "O capítulo começa dizendo que a pessoa só recebe o que dá: o jogo da vida é um jogo de bumerangues. Pensamentos, atos e palavras voltam, cedo ou tarde, com espantosa precisão.",
+      "Carma, palavra do sânscrito, é explicado pela autora como 'retorno', ligado a 'tudo o que o homem semear, isso também ceifará'.",
+      "Ela lê 'Minha é a vingança, eu retribuirei, diz o Senhor' entendendo 'Senhor' como a própria lei: não é Deus quem se vinga, é a lei que devolve.",
+      "Exemplos do livro: uma mulher que respondeu com grosseria à tia ouviu as mesmas palavras de uma companheira de almoço; outra desejou a casa de alguém e viu a perda voltar para a própria vida."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-o-jogo-dos-bumerangues-01",
+       "e": "Como a autora define o jogo da vida no capítulo 5?",
+       "o": [
+        "Um jogo de azar",
+        "Um jogo de cartas marcadas",
+        "Um jogo de bumerangues",
+        "Um jogo de soma zero"
+       ],
+       "c": 2,
+       "x": "Pensamentos, palavras e atos voltam para quem os enviou."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-o-jogo-dos-bumerangues-02",
+       "e": "Segundo o livro, a palavra carma significa:",
+       "o": [
+        "destino fixo",
+        "sorte",
+        "castigo divino",
+        "retorno"
+       ],
+       "c": 3,
+       "x": "A autora traduz o termo sânscrito como 'retorno'."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-o-jogo-dos-bumerangues-03",
+       "e": "Na leitura da autora de 'Minha é a vingança, diz o Senhor', quem 'retribui'?",
+       "o": [
+        "A lei",
+        "Deus, pessoalmente",
+        "A vítima",
+        "A justiça dos homens"
+       ],
+       "c": 0,
+       "x": "Ela entende 'Senhor' como a lei que devolve o que se enviou."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-o-jogo-dos-bumerangues-04",
+       "e": "No caso da mulher que foi grosseira com a tia, o que aconteceu?",
+       "o": [
+        "A tia a perdoou na hora",
+        "Recebeu uma herança",
+        "Ouviu as mesmas palavras de uma companheira de almoço",
+        "Mudou-se de cidade"
+       ],
+       "c": 2,
+       "x": "O que ela enviou voltou na mesma forma."
+      }
+     ],
+     "dica": "A vida é um jogo de bumerangues. Carma = retorno."
+    },
+    {
+     "nome": "A vontade pessoal e o 'ficai quietos'",
+     "texto": [
+      "A liberdade das condições infelizes vem do conhecimento da lei espiritual. A lei só obedece à pessoa quando a pessoa obedece à lei.",
+      "Tudo o que é forçado a se manifestar pela vontade pessoal é, para a autora, 'mal adquirido' e acaba cobrando seu preço. Abrir mão da vontade pessoal deixa a Inteligência Infinita agir.",
+      "Ela cita 'ficai quietos e vede o livramento do Senhor', entendendo de novo 'Senhor' como a lei: ficar quieto é parar de forçar e deixar a lei trabalhar.",
+      "Isso não é preguiça: é agir quando há uma direção clara, sem atropelar os outros nem tentar dobrar a vida à força."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-a-vontade-pessoal-e-o-fi-01",
+       "e": "Segundo a autora, a lei espiritual obedece à pessoa quando:",
+       "o": [
+        "a pessoa obedece à lei",
+        "a pessoa insiste muito",
+        "a pessoa tem muito dinheiro",
+        "a pessoa conta a todos o que quer"
+       ],
+       "c": 0,
+       "x": "A liberdade vem do conhecimento da lei e da obediência a ela."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-a-vontade-pessoal-e-o-fi-02",
+       "e": "O que acontece, segundo o livro, com aquilo que é forçado pela vontade pessoal?",
+       "o": [
+        "Fica para sempre",
+        "Vem mais rápido e melhor",
+        "Passa a ser merecido",
+        "É 'mal adquirido' e acaba cobrando seu preço"
+       ],
+       "c": 3,
+       "x": "Abrir mão da vontade pessoal deixa a Inteligência Infinita agir."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-a-vontade-pessoal-e-o-fi-03",
+       "e": "O conselho 'ficai quietos e vede o livramento' significa, para a autora:",
+       "o": [
+        "não fazer nada pelo resto da vida",
+        "ficar em silêncio com todos",
+        "esperar que outra pessoa resolva",
+        "parar de forçar e deixar a lei trabalhar"
+       ],
+       "c": 3,
+       "x": "Ficar quieto é deixar de lutar com a própria vontade."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-a-vontade-pessoal-e-o-fi-04",
+       "e": "De onde vem a liberdade das condições infelizes, segundo o capítulo 5?",
+       "o": [
+        "Do conhecimento da lei espiritual",
+        "Da sorte",
+        "Da mudança de endereço",
+        "Da aprovação dos outros"
+       ],
+       "c": 0,
+       "x": "Quem conhece a lei pode usá-la a seu favor."
+      }
+     ],
+     "dica": "Forçar é 'mal adquirido'. Ficai quietos e deixai a lei agir."
+    },
+    {
+     "nome": "Graça e perdão acima do carma",
+     "texto": [
+      "Acima da lei do carma está a lei mais alta trazida por Cristo: a graça e o perdão, que libertam a pessoa da cadeia de causa e efeito. A expressão-chave é 'debaixo da graça, e não debaixo da lei' (Romanos 6:14).",
+      "Com o conhecimento da lei, a pessoa pode 'apagar seus erros'. No livro, uma mulher recebeu uma nota falsa e lembrou de uma brincadeira que fizera; perdoou a si mesma e a situação, e o banco acabou devolvendo o valor.",
+      "Quem quer riqueza precisa primeiro ser rico na consciência, e a ordem faz parte disso.",
+      "Guardar por medo traz perda; gastar e dar sem medo, com sabedoria, atrai o suprimento de volta. No exemplo do livro, um homem comprou um casaco caro e, em seguida, recebeu uma grande comissão."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-graca-e-perdao-acima-do-01",
+       "e": "Segundo a autora, o que liberta a pessoa da lei do carma?",
+       "o": [
+        "O castigo",
+        "O esquecimento",
+        "A riqueza material",
+        "A graça e o perdão"
+       ],
+       "c": 3,
+       "x": "A lei mais alta de Cristo, a graça e o perdão, liberta da cadeia de causa e efeito."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-graca-e-perdao-acima-do-02",
+       "e": "Qual expressão resume a libertação do carma no livro?",
+       "o": [
+        "Olho por olho, dente por dente.",
+        "Cada um por si.",
+        "Debaixo da graça, e não debaixo da lei.",
+        "O tempo cura tudo."
+       ],
+       "c": 2,
+       "x": "Romanos 6:14."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-graca-e-perdao-acima-do-03",
+       "e": "No caso da nota falsa, o que a mulher fez para recuperar o valor?",
+       "o": [
+        "Perdoou a si mesma e a situação",
+        "Passou a nota adiante",
+        "Denunciou o comerciante",
+        "Desistiu do dinheiro"
+       ],
+       "c": 0,
+       "x": "Para a autora, o perdão apaga o erro e libera o bem."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-5-a-l-graca-e-perdao-acima-do-04",
+       "e": "Sobre dinheiro, o capítulo 5 ensina que:",
+       "o": [
+        "é preciso guardar tudo para o futuro",
+        "guardar por medo traz perda; dar e gastar sem medo, com sabedoria, atrai suprimento",
+        "gastar é sempre errado",
+        "a riqueza depende só do salário"
+       ],
+       "c": 1,
+       "x": "O exemplo do casaco caro seguido de uma grande comissão ilustra a ideia."
+      }
+     ],
+     "dica": "Debaixo da graça, e não debaixo da lei."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 6 · Lançar o Fardo",
+   "assuntos": [
+    {
+     "nome": "Lançar o fardo no Cristo interior",
+     "texto": [
+      "O subtítulo do capítulo é 'impressionando o subconsciente'. Para a autora, o jeito mais fácil de impressionar o subconsciente é 'lançar o fardo': entregar o problema ao superconsciente, que ela chama de Cristo interior.",
+      "Ela cita o Salmo 55:22, 'lança o teu fardo sobre o Senhor', e Mateus 11:30, 'o meu jugo é suave e o meu fardo é leve'.",
+      "Usa uma imagem da física: um peso só pesa por causa da gravidade; erguido acima do planeta, deixa de pesar. Assim também o fardo entregue ao plano mais alto deixa de pesar.",
+      "A afirmação do capítulo é: 'Lanço este fardo sobre o Cristo interior e fico livre.'"
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-lancar-o-fardo-no-cristo-01",
+       "e": "Qual é o subtítulo do capítulo 6?",
+       "o": [
+        "Vencendo os inimigos",
+        "Impressionando o subconsciente",
+        "A lei da prosperidade",
+        "O plano divino"
+       ],
+       "c": 1,
+       "x": "O capítulo se chama Lançar o Fardo (Impressionando o Subconsciente)."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-lancar-o-fardo-no-cristo-02",
+       "e": "Para a autora, o jeito mais fácil de impressionar o subconsciente é:",
+       "o": [
+        "lançar o fardo sobre o superconsciente, o Cristo interior",
+        "repetir o problema em voz alta",
+        "contar o problema a muitas pessoas",
+        "trabalhar até a exaustão"
+       ],
+       "c": 0,
+       "x": "Entregar o problema ao plano mais alto alivia o subconsciente."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-lancar-o-fardo-no-cristo-03",
+       "e": "A imagem da gravidade no capítulo 6 ensina que:",
+       "o": [
+        "todo fardo deve ser carregado sozinho",
+        "quanto mais alto, mais pesado",
+        "o fardo erguido ao plano mais alto deixa de pesar",
+        "a física contradiz a fé"
+       ],
+       "c": 2,
+       "x": "Um peso acima do planeta não pesa; o fardo entregue também não."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-lancar-o-fardo-no-cristo-04",
+       "e": "Qual é a afirmação central do capítulo 6?",
+       "o": [
+        "Lanço este fardo sobre o Cristo interior e fico livre.",
+        "Eu resolvo tudo sozinho.",
+        "Aceito o fardo como castigo.",
+        "Que os outros carreguem por mim."
+       ],
+       "c": 0,
+       "x": "É a afirmação de entrega do fardo."
+      }
+     ],
+     "dica": "Lanço este fardo sobre o Cristo interior e fico livre."
+    },
+    {
+     "nome": "Fé ativa e repetição",
+     "texto": [
+      "A afirmação deve ser repetida muitas vezes, às vezes por horas, em silêncio ou em voz alta, com calma mas com determinação, até o subconsciente ser convencido.",
+      "Impressionar o subconsciente exige fé ativa: a autora cita 'a fé sem obras é morta' (Tiago 2:26). O ato de fé mostra ao subconsciente que a pessoa realmente acredita.",
+      "No livro, uma aluna que esperava um piano novo alugou o antigo a uma amiga pouco antes de o novo chegar. Outra mulher, abandonada pelo marido, punha todos os dias o lugar dele à mesa, até ele voltar.",
+      "O ato de fé é o mesmo princípio das valas do capítulo 2: preparar-se para o que se pediu, como se já estivesse a caminho."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-fe-ativa-e-repeticao-01",
+       "e": "Como deve ser repetida a afirmação, segundo o capítulo 6?",
+       "o": [
+        "Uma única vez, para não duvidar",
+        "Muitas vezes, às vezes por horas, com calma e determinação",
+        "Apenas por escrito",
+        "Só diante de testemunhas"
+       ],
+       "c": 1,
+       "x": "A repetição convence o subconsciente."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-fe-ativa-e-repeticao-02",
+       "e": "Que frase bíblica a autora usa para falar da fé ativa?",
+       "o": [
+        "Bem-aventurados os mansos.",
+        "No princípio era o Verbo.",
+        "A fé sem obras é morta.",
+        "Amai-vos uns aos outros."
+       ],
+       "c": 2,
+       "x": "Tiago 2:26: a fé precisa vir com atos."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-fe-ativa-e-repeticao-03",
+       "e": "O que fazia a mulher abandonada pelo marido como ato de fé?",
+       "o": [
+        "Escrevia cartas a ele",
+        "Procurava-o pela cidade",
+        "Vendeu a casa",
+        "Punha o lugar dele à mesa todos os dias"
+       ],
+       "c": 3,
+       "x": "Ela se preparava para a volta, até ele voltar."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-fe-ativa-e-repeticao-04",
+       "e": "Por que a aluna alugou o piano antigo antes de o novo chegar?",
+       "o": [
+        "Porque precisava de dinheiro urgente",
+        "Porque o piano antigo estava quebrado",
+        "Como ato de fé, abrindo espaço para o que pediu",
+        "Porque a amiga insistiu muito"
+       ],
+       "c": 2,
+       "x": "Agir como se já tivesse recebido é o mesmo princípio de cavar as valas."
+      }
+     ],
+     "dica": "A fé sem obras é morta: ponha o lugar à mesa, alugue o piano velho."
+    },
+    {
+     "nome": "Enfrentar o medo, música e movimento",
+     "texto": [
+      "A batalha não é da pessoa, mas de Deus (II Crônicas 20:15). Quem entrega o problema pode ficar quieto e deixar a lei agir.",
+      "Perguntada sobre como se livrar do medo, a autora responde: caminhando direto até aquilo que se teme. Quem foge faz o leão correr atrás; quem o encara vê o leão desaparecer.",
+      "Música e dança podem fortalecer a impressão no subconsciente, levando as afirmações com mais força. O ritmo ajuda a fixar a ideia.",
+      "O capítulo une três peças: entregar o fardo, agir com fé e encarar o medo, em vez de fugir dele."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-enfrentar-o-medo-musica-01",
+       "e": "Segundo a passagem de II Crônicas citada, de quem é a batalha?",
+       "o": [
+        "Da pessoa, sozinha",
+        "Do inimigo",
+        "Dos anjos",
+        "De Deus, não da pessoa"
+       ],
+       "c": 3,
+       "x": "A batalha não é vossa, mas de Deus."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-enfrentar-o-medo-musica-02",
+       "e": "Como se livrar do medo, segundo a autora?",
+       "o": [
+        "Fugindo dele o mais rápido possível",
+        "Esquecendo-o com distrações",
+        "Pedindo que outro enfrente por você",
+        "Caminhando direto até aquilo que se teme"
+       ],
+       "c": 3,
+       "x": "Quem foge faz o leão correr atrás; quem encara vê o leão sumir."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-enfrentar-o-medo-musica-03",
+       "e": "Que recursos, segundo o capítulo 6, ajudam a fixar as afirmações no subconsciente?",
+       "o": [
+        "Música e dança",
+        "Jejum prolongado",
+        "Horóscopo diário",
+        "Amuletos"
+       ],
+       "c": 0,
+       "x": "O ritmo leva as afirmações com mais força."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-6-lan-enfrentar-o-medo-musica-04",
+       "e": "Na imagem do leão usada pela autora, o que acontece quando a pessoa foge?",
+       "o": [
+        "O leão corre atrás dela",
+        "O leão vai embora",
+        "O leão dorme",
+        "O leão muda de direção"
+       ],
+       "c": 0,
+       "x": "Fugir do medo faz ele perseguir a pessoa."
+      }
+     ],
+     "dica": "Caminhe até o leão. A batalha é de Deus."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 7 · O Amor",
+   "assuntos": [
+    {
+     "nome": "O amor que não exige",
+     "texto": [
+      "O amor puro e desinteressado atrai para si o que é seu, sem precisar procurar ou exigir. Para a autora, o amor é Deus em manifestação.",
+      "O ciúme é o pior inimigo do amor, porque as imagens criadas pelo medo tendem a se concretizar se não forem neutralizadas.",
+      "Ela repete: nunca se pode receber o que nunca se deu. Quem quer ser amado precisa amar sem medo e sem posse.",
+      "Duas frases bíblicas guiam o capítulo: 'o perfeito amor lança fora o medo' (I João 4:18) e 'o amor é o cumprimento da lei' (Romanos 13:10)."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-o-amor-que-nao-exige-01",
+       "e": "Para a autora, o amor é:",
+       "o": [
+        "um sentimento passageiro",
+        "uma troca de favores",
+        "Deus em manifestação",
+        "uma fraqueza a ser controlada"
+       ],
+       "c": 2,
+       "x": "O amor puro atrai o que é seu, sem exigir."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-o-amor-que-nao-exige-02",
+       "e": "Qual é o pior inimigo do amor, segundo o capítulo 7?",
+       "o": [
+        "A distância",
+        "O ciúme",
+        "A falta de dinheiro",
+        "A diferença de idade"
+       ],
+       "c": 1,
+       "x": "As imagens criadas pelo medo tendem a se concretizar."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-o-amor-que-nao-exige-03",
+       "e": "Qual versículo diz que o perfeito amor lança fora o medo?",
+       "o": [
+        "Salmo 23:1",
+        "Mateus 7:7",
+        "Gênesis 1:27",
+        "I João 4:18"
+       ],
+       "c": 3,
+       "x": "I João 4:18."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-o-amor-que-nao-exige-04",
+       "e": "O amor desinteressado, segundo a autora:",
+       "o": [
+        "precisa ser cobrado para durar",
+        "deve ser escondido",
+        "só vale se for correspondido na hora",
+        "atrai o que é seu sem precisar procurar ou exigir"
+       ],
+       "c": 3,
+       "x": "Não exigir é a marca do amor que atrai."
+      }
+     ],
+     "dica": "O perfeito amor lança fora o medo. Ciúme é o pior inimigo do amor."
+    },
+    {
+     "nome": "Ver o divino no outro",
+     "texto": [
+      "A autora ensina a abençoar o outro vendo nele a divindade. Cita a saudação de uma irmandade da Índia: 'Saúdo a divindade que há em ti.'",
+      "Uma frase muito lembrada do capítulo: nenhum homem é teu inimigo, nenhum homem é teu amigo, todo homem é teu mestre. Cada pessoa ensina algo.",
+      "Para um adversário, a afirmação é: 'Vejo apenas o teu eu divino. Vejo-te como Deus te vê, perfeito, feito à Sua imagem e semelhança.'",
+      "No livro, uma mulher abandonada pelo amado passou a abençoá-lo em vez de odiá-lo, e os dois acabaram se casando. Outra, que nunca se interessara pelo casamento, viu o marido partir, como ela mesma havia dito antes."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-ver-o-divino-no-outro-01",
+       "e": "Qual saudação a autora cita para ensinar a ver o divino no outro?",
+       "o": [
+        "Que a sorte esteja contigo.",
+        "Saúdo a divindade que há em ti.",
+        "Bom dia e boa sorte.",
+        "Paz entre os iguais."
+       ],
+       "c": 1,
+       "x": "Saudação de uma irmandade da Índia citada no capítulo 7."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-ver-o-divino-no-outro-02",
+       "e": "Complete a frase do capítulo 7: 'Nenhum homem é teu inimigo, nenhum homem é teu amigo, ...'",
+       "o": [
+        "todo homem é teu juiz",
+        "todo homem é teu mestre",
+        "todo homem é teu rival",
+        "todo homem é teu servo"
+       ],
+       "c": 1,
+       "x": "Cada pessoa tem algo a ensinar."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-ver-o-divino-no-outro-03",
+       "e": "A afirmação para um adversário diz:",
+       "o": [
+        "Vejo apenas o teu eu divino; vejo-te como Deus te vê, perfeito.",
+        "Que recebas o que mereces.",
+        "Afasto-me de ti para sempre.",
+        "Que a lei te castigue."
+       ],
+       "c": 0,
+       "x": "Ver o outro como Deus o vê dissolve a inimizade."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-ver-o-divino-no-outro-04",
+       "e": "O que aconteceu com a mulher que abençoou o homem que a deixou?",
+       "o": [
+        "Os dois acabaram se casando",
+        "Ela o esqueceu para sempre",
+        "Ele foi punido",
+        "Ela mudou de país"
+       ],
+       "c": 0,
+       "x": "Abençoar em vez de odiar abriu o caminho, segundo o livro."
+      }
+     ],
+     "dica": "Nenhum homem é teu inimigo, nenhum é teu amigo, todo homem é teu mestre."
+    },
+    {
+     "nome": "A lei do uso: dinheiro e bens em circulação",
+     "texto": [
+      "O dinheiro não deve ser desprezado nem acumulado por medo: deve circular. A autora diz que o acúmulo reage com 'vingança implacável'.",
+      "Ela fala da 'lei do uso': coisas guardadas sem uso, como colares nunca usados, acabam se perdendo, e quem as guarda fica paralisado.",
+      "O amor ao próximo também aparece na oração por outros: uma mulher que orou pelo irmão soube depois que ele escapara de uma explosão numa mina.",
+      "No conjunto, o capítulo liga amor, fluxo e confiança: quem ama não retém, deixa circular e confia na fonte."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-a-lei-do-uso-dinheiro-e-01",
+       "e": "Segundo o capítulo 7, o dinheiro deve ser:",
+       "o": [
+        "guardado o máximo possível",
+        "mantido em circulação, sem desprezo nem acúmulo por medo",
+        "desprezado como algo inferior",
+        "escondido em casa"
+       ],
+       "c": 1,
+       "x": "O acúmulo por medo reage com vingança implacável."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-a-lei-do-uso-dinheiro-e-02",
+       "e": "O que diz a 'lei do uso' citada pela autora?",
+       "o": [
+        "Quanto mais se guarda, mais se tem",
+        "Só se deve usar o que é novo",
+        "Coisas guardadas sem uso acabam se perdendo",
+        "Os bens de família não podem ser usados"
+       ],
+       "c": 2,
+       "x": "O exemplo é o dos colares nunca usados."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-a-lei-do-uso-dinheiro-e-03",
+       "e": "No exemplo da oração pelo irmão, o que a mulher soube depois?",
+       "o": [
+        "Que ele ganhara na loteria",
+        "Que ele se casara",
+        "Que ele mudara de emprego",
+        "Que ele escapara de uma explosão numa mina"
+       ],
+       "c": 3,
+       "x": "A oração por outros é uma forma de amor."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-7-o-a-a-lei-do-uso-dinheiro-e-04",
+       "e": "Que ideia une amor e dinheiro no capítulo 7?",
+       "o": [
+        "Amor e dinheiro não se misturam",
+        "O dinheiro compra o amor",
+        "Só se ama quem tem dinheiro",
+        "Quem ama não retém: deixa circular e confia na fonte"
+       ],
+       "c": 3,
+       "x": "Fluxo e confiança aparecem tanto no amor quanto nos bens."
+      }
+     ],
+     "dica": "Deixe circular: o que se guarda por medo se perde."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 8 · Intuição ou Orientação",
+   "assuntos": [
+    {
+     "nome": "Pedir uma direção e segui-la",
+     "texto": [
+      "Depois de falar a palavra, a pessoa deve esperar uma direção (a autora usa 'lead', pista) em vez de agir pelo raciocínio. A intuição é uma faculdade espiritual: não explica, apenas aponta o caminho.",
+      "O pedido de direção é: 'Espírito Infinito, revela-me o caminho, mostra-me se há algo que eu deva fazer.'",
+      "Deve-se pedir 'a posição certa', e não apenas 'uma posição'. A palavra 'certa' entrega a escolha à inteligência maior.",
+      "A afirmação para decisões é: 'Estou sempre sob inspiração direta; tomo decisões certas, rapidamente.' No livro, uma mulher escolheu um emprego depois de 'sentir o cheiro' de Palm Beach, e deu certo."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-8-int-pedir-uma-direcao-e-segu-01",
+       "e": "Segundo o capítulo 8, a intuição:",
+       "o": [
+        "é uma faculdade espiritual que não explica, apenas aponta o caminho",
+        "é um cálculo lógico rápido",
+        "depende de horóscopo",
+        "é sempre igual à opinião da maioria"
+       ],
+       "c": 0,
+       "x": "Frase central do capítulo sobre a intuição."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-pedir-uma-direcao-e-segu-02",
+       "e": "Qual é o pedido de direção ensinado no capítulo 8?",
+       "o": [
+        "Que os astros me orientem.",
+        "Que a maioria decida por mim.",
+        "Espírito Infinito, revela-me o caminho, mostra-me se há algo que eu deva fazer.",
+        "Que eu tenha sorte amanhã."
+       ],
+       "c": 2,
+       "x": "Pede-se uma direção e espera-se a pista antes de agir."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-pedir-uma-direcao-e-segu-03",
+       "e": "Ao procurar trabalho, a autora recomenda pedir:",
+       "o": [
+        "o salário mais alto possível",
+        "a posição certa, e não apenas uma posição",
+        "o cargo do vizinho",
+        "qualquer coisa que aparecer"
+       ],
+       "c": 1,
+       "x": "A palavra 'certa' entrega a escolha à inteligência maior."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-pedir-uma-direcao-e-segu-04",
+       "e": "Complete a afirmação: 'Estou sempre sob inspiração direta; ...'",
+       "o": [
+        "evito decidir qualquer coisa",
+        "tomo decisões certas, rapidamente",
+        "peço a opinião de todos",
+        "decido só depois de um ano"
+       ],
+       "c": 1,
+       "x": "Afirmação para decisões do capítulo 8."
+      }
+     ],
+     "dica": "Estou sempre sob inspiração direta; tomo decisões certas, rapidamente."
+    },
+    {
+     "nome": "Dar abre o caminho para receber",
+     "texto": [
+      "O capítulo retoma a lei do dar: dar abre o caminho para receber. A autora recomenda o dízimo, a décima parte, oferecido com amor e alegria.",
+      "No livro, uma mulher que queria dinheiro recebeu a direção de dar cem dólares. Ela deu, e mais tarde o dinheiro voltou para ela.",
+      "Outra mulher perdera 2 mil dólares emprestados a um parente que morreu sem deixar nada escrito; ela recuperou o valor por meio de um acordo de aluguel.",
+      "Para a autora, a doação deve ser alegre e sem medo; dar com ressentimento não abre o caminho."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-8-int-dar-abre-o-caminho-para-01",
+       "e": "O que a autora recomenda sobre o dízimo?",
+       "o": [
+        "Nunca dar a ninguém",
+        "Dar apenas quando sobra",
+        "Dar a décima parte com amor e alegria",
+        "Dar escondido e com tristeza"
+       ],
+       "c": 2,
+       "x": "Dar abre o caminho para receber."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-dar-abre-o-caminho-para-02",
+       "e": "No caso da mulher que queria dinheiro, qual foi a direção recebida?",
+       "o": [
+        "Pedir um empréstimo",
+        "Dar cem dólares",
+        "Vender a casa",
+        "Mudar de cidade"
+       ],
+       "c": 1,
+       "x": "Ela deu, e o dinheiro voltou depois."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-dar-abre-o-caminho-para-03",
+       "e": "Segundo a autora, a doação abre o caminho quando é feita:",
+       "o": [
+        "com ressentimento",
+        "com alegria e sem medo",
+        "esperando retorno imediato e exato",
+        "só para ser vista"
+       ],
+       "c": 1,
+       "x": "O espírito da doação importa tanto quanto o valor."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-dar-abre-o-caminho-para-04",
+       "e": "Como a mulher que perdeu 2 mil dólares para um parente recuperou o valor?",
+       "o": [
+        "Ganhando na loteria",
+        "Processando a família",
+        "Por meio de um acordo de aluguel",
+        "Vendendo joias"
+       ],
+       "c": 2,
+       "x": "O dinheiro voltou por um caminho inesperado."
+      }
+     ],
+     "dica": "Dar abre o caminho para receber: dízimo com amor e alegria."
+    },
+    {
+     "nome": "Cuidados: plano psíquico, profecias e julgamento",
+     "texto": [
+      "A autora alerta contra o plano psíquico: horóscopos, numerologia e previsões mantêm a pessoa no plano mental ou cármico, em vez de buscar a orientação espiritual.",
+      "Contra profecias de mal, a afirmação é: 'Toda falsa profecia será reduzida a nada.' A pessoa não precisa aceitar previsões ruins.",
+      "Ela lembra 'não julgueis, para que não sejais julgados' (Mateus 7:1): o julgamento lançado volta para quem julga.",
+      "E promete recuperação com Joel 2:25: 'Restituir-vos-ei os anos que comeu o gafanhoto.' Nenhum tempo perdido é perdido para sempre."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-8-int-cuidados-plano-psiquico-01",
+       "e": "O que a autora diz sobre horóscopos, numerologia e previsões?",
+       "o": [
+        "São a melhor forma de orientação",
+        "Mantêm a pessoa no plano mental ou cármico e devem ser evitados",
+        "Devem ser consultados antes de toda decisão",
+        "Complementam a intuição espiritual"
+       ],
+       "c": 1,
+       "x": "Ela recomenda buscar orientação espiritual, não psíquica."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-cuidados-plano-psiquico-02",
+       "e": "Qual afirmação a autora indica contra profecias de mal?",
+       "o": [
+        "Aceito o que foi previsto.",
+        "Toda falsa profecia será reduzida a nada.",
+        "Que a profecia se cumpra logo.",
+        "Vou consultar outro vidente."
+       ],
+       "c": 1,
+       "x": "Não é preciso aceitar previsões ruins."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-cuidados-plano-psiquico-03",
+       "e": "A frase 'Restituir-vos-ei os anos que comeu o gafanhoto' promete:",
+       "o": [
+        "a recuperação do que parecia perdido",
+        "uma praga sobre a colheita",
+        "o fim do mundo",
+        "a volta à juventude física"
+       ],
+       "c": 0,
+       "x": "Joel 2:25: nenhum tempo perdido é perdido para sempre."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-8-int-cuidados-plano-psiquico-04",
+       "e": "Por que a autora cita 'não julgueis, para que não sejais julgados'?",
+       "o": [
+        "Porque juízes são injustos",
+        "Porque o julgamento lançado volta para quem julga",
+        "Porque não se deve ter opinião",
+        "Porque só Deus pode punir"
+       ],
+       "c": 1,
+       "x": "É a lei do bumerangue aplicada ao julgamento."
+      }
+     ],
+     "dica": "Toda falsa profecia será reduzida a nada."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 9 · Expressão Perfeita ou o Plano Divino",
+   "assuntos": [
+    {
+     "nome": "O lugar que só você pode ocupar",
+     "texto": [
+      "Cada pessoa tem um lugar e um trabalho únicos, que ninguém mais pode ocupar. Esse Plano Divino é uma ideia perfeita guardada na Mente Divina e precisa ser 'visto' para se manifestar.",
+      "O pedido é: 'Espírito Infinito, abre o caminho para que o Plano Divino da minha vida se manifeste.'",
+      "O plano perfeito inclui saúde, riqueza, amor e expressão perfeita de si: o que a autora chama de 'quadrado da vida'.",
+      "O trabalho que expressa o plano verdadeiro parece brincadeira, e o suprimento necessário vem junto. E ela resume: aquilo que a pessoa procura está procurando por ela."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-o-lugar-que-so-voce-pode-01",
+       "e": "O que a autora chama de 'quadrado da vida'?",
+       "o": [
+        "Casa, carro, emprego e família",
+        "Fé, esperança, caridade e paz",
+        "Saúde, riqueza, amor e expressão perfeita de si",
+        "Corpo, mente, alma e espírito"
+       ],
+       "c": 2,
+       "x": "Os quatro lados do plano perfeito."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-o-lugar-que-so-voce-pode-02",
+       "e": "Qual é o pedido para que o Plano Divino se manifeste?",
+       "o": [
+        "Quero ser igual a quem admiro.",
+        "Espírito Infinito, abre o caminho para que o Plano Divino da minha vida se manifeste.",
+        "Que eu consiga o emprego do meu vizinho.",
+        "Que o destino decida por mim."
+       ],
+       "c": 1,
+       "x": "Afirmação central do capítulo 9."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-o-lugar-que-so-voce-pode-03",
+       "e": "Segundo o capítulo 9, o trabalho que expressa o plano verdadeiro:",
+       "o": [
+        "é sempre penoso",
+        "não traz dinheiro",
+        "parece brincadeira, e o suprimento vem junto",
+        "deve ser escolhido pelos pais"
+       ],
+       "c": 2,
+       "x": "Quem está no seu lugar trabalha com alegria."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-o-lugar-que-so-voce-pode-04",
+       "e": "Complete a frase da autora: 'Aquilo que a pessoa procura ...'",
+       "o": [
+        "está procurando por ela",
+        "nunca será encontrado",
+        "pertence a outro",
+        "custa muito caro"
+       ],
+       "c": 0,
+       "x": "O bem certo também busca a pessoa."
+      }
+     ],
+     "dica": "Quadrado da vida: saúde, riqueza, amor e expressão perfeita."
+    },
+    {
+     "nome": "Não forçar a imagem nem os filhos",
+     "texto": [
+      "O plano não deve ser forçado com uma imagem mental fabricada. A pessoa deve receber os lampejos de inspiração e então manter essa imagem com firmeza.",
+      "Pais não devem forçar profissões aos filhos. A autora sugere, antes do nascimento, a afirmação: 'Que o Deus nesta criança tenha expressão perfeita.'",
+      "A expressão perfeita de uma mulher pode estar no papel de esposa, mãe ou dona de casa, e não necessariamente numa carreira pública: o que importa é o plano de cada um, não o modelo dos outros.",
+      "Ela volta a Mateus 10:36, 'os inimigos do homem serão os da sua própria casa', lembrando que dúvidas e medos íntimos são os que mais atrasam o plano."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-nao-forcar-a-imagem-nem-01",
+       "e": "Como a autora recomenda lidar com a imagem do Plano Divino?",
+       "o": [
+        "Receber os lampejos de inspiração e manter essa imagem com firmeza",
+        "Inventar a imagem mais luxuosa possível",
+        "Copiar a vida de alguém famoso",
+        "Mudar a imagem todos os dias"
+       ],
+       "c": 0,
+       "x": "Não se força uma imagem fabricada."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-nao-forcar-a-imagem-nem-02",
+       "e": "Que afirmação a autora sugere para uma criança antes do nascimento?",
+       "o": [
+        "Que esta criança seja médica.",
+        "Que esta criança seja rica.",
+        "Que o Deus nesta criança tenha expressão perfeita.",
+        "Que esta criança obedeça sempre."
+       ],
+       "c": 2,
+       "x": "Os pais não devem forçar profissões aos filhos."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-nao-forcar-a-imagem-nem-03",
+       "e": "Segundo o capítulo 9, a expressão perfeita de cada pessoa depende:",
+       "o": [
+        "da profissão dos pais",
+        "do plano próprio dela, e não do modelo dos outros",
+        "do que dá mais status",
+        "da moda da época"
+       ],
+       "c": 1,
+       "x": "Cada um tem um lugar único."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-nao-forcar-a-imagem-nem-04",
+       "e": "No capítulo 9, os 'inimigos da própria casa' que mais atrasam o plano são:",
+       "o": [
+        "os vizinhos",
+        "as dúvidas e os medos íntimos",
+        "os concorrentes",
+        "os parentes distantes"
+       ],
+       "c": 1,
+       "x": "A autora lê Mateus 10:36 como os inimigos interiores."
+      }
+     ],
+     "dica": "Que o Deus nesta criança tenha expressão perfeita."
+    },
+    {
+     "nome": "Calma, conclusão e receber",
+     "texto": [
+      "A consciência constante de Deus, a quietude, a não resistência e o equilíbrio deixam o poder agir através da pessoa. Confiar só na própria personalidade, em vez do 'Pai interior', leva a tropeços.",
+      "Raiva, medo e preocupação são, de novo, 'fé invertida'. O medo se vence encarando aquilo que se teme.",
+      "A falta de conclusão atrasa a manifestação; por isso a autora recomenda afirmar que o resultado já está completo na Mente Divina.",
+      "Receber é tão importante quanto dar: recusar presentes bloqueia o suprimento. O capítulo termina com a parábola dos talentos e o 'muito bem, servo bom e fiel'."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-calma-conclusao-e-recebe-01",
+       "e": "Segundo o capítulo 9, o que acontece com quem confia só na própria personalidade, e não no 'Pai interior'?",
+       "o": [
+        "Tropeça",
+        "Prospera mais rápido",
+        "Fica protegido",
+        "Recebe o dobro"
+       ],
+       "c": 0,
+       "x": "A quietude e a consciência de Deus deixam o poder agir."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-calma-conclusao-e-recebe-02",
+       "e": "Por que recusar presentes é um problema, segundo a autora?",
+       "o": [
+        "Porque ofende quem dá",
+        "Porque os presentes são caros",
+        "Porque é falta de educação",
+        "Porque receber é tão importante quanto dar, e recusar bloqueia o suprimento"
+       ],
+       "c": 3,
+       "x": "O fluxo precisa ir nos dois sentidos."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-calma-conclusao-e-recebe-03",
+       "e": "O que a autora diz sobre a falta de conclusão?",
+       "o": [
+        "Atrasa a manifestação; deve-se afirmar que o resultado já está completo",
+        "É sinal de humildade",
+        "Acelera o resultado",
+        "Não tem importância"
+       ],
+       "c": 0,
+       "x": "Na Mente Divina, tudo já está completo."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-9-exp-calma-conclusao-e-recebe-04",
+       "e": "Com qual parábola o capítulo 9 termina?",
+       "o": [
+        "A do filho pródigo",
+        "A parábola dos talentos, com o 'muito bem, servo bom e fiel'",
+        "A do bom samaritano",
+        "A do semeador"
+       ],
+       "c": 1,
+       "x": "O servo fiel usa seus talentos em vez de enterrá-los."
+      }
+     ],
+     "dica": "Na Mente Divina tudo está completo. Receber é tão importante quanto dar."
+    }
+   ]
+  },
+  {
+   "nome": "Capítulo 10 · Negações e Afirmações",
+   "assuntos": [
+    {
+     "nome": "Decretar a ideia divina",
+     "texto": [
+      "O bem já existe na Mente Divina e é liberado pela palavra falada. Por isso a pessoa deve decretar apenas a ideia divina. A autora cita Jó 22:28: 'Determinarás uma coisa, e ela te será firme.'",
+      "Os pedidos devem ser feitos pela 'seleção divina' e terminar com 'sob a graça, de modo perfeito'. Assim a pessoa não força o caminho e evita resultados que a prejudiquem.",
+      "Expectativas pequenas limitam os resultados. A riqueza, para ela, é questão de consciência.",
+      "Ela cita ainda 'antes que clamem, eu responderei' (Isaías 65:24): o bem já está pronto antes do pedido."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-decretar-a-ideia-divina-01",
+       "e": "Segundo o capítulo 10, onde o bem já existe?",
+       "o": [
+        "Só no futuro distante",
+        "Nas mãos de quem tem poder",
+        "Na sorte de cada dia",
+        "Na Mente Divina, e é liberado pela palavra falada"
+       ],
+       "c": 3,
+       "x": "Por isso se decreta apenas a ideia divina."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-decretar-a-ideia-divina-02",
+       "e": "Com que expressão a autora recomenda terminar os pedidos?",
+       "o": [
+        "Custe o que custar",
+        "Se os outros deixarem",
+        "Sob a graça, de modo perfeito",
+        "O mais rápido possível, de qualquer jeito"
+       ],
+       "c": 2,
+       "x": "A expressão evita que o pedido venha por caminhos que prejudiquem."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-decretar-a-ideia-divina-03",
+       "e": "Qual versículo diz 'Determinarás uma coisa, e ela te será firme'?",
+       "o": [
+        "Jó 22:28",
+        "Provérbios 18:21",
+        "Mateus 7:7",
+        "Salmo 55:22"
+       ],
+       "c": 0,
+       "x": "Jó 22:28, base para decretar a ideia divina."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-decretar-a-ideia-divina-04",
+       "e": "O que limita os resultados, segundo o capítulo 10?",
+       "o": [
+        "Pedir demais",
+        "Agradecer antes",
+        "Ter fé",
+        "Expectativas pequenas"
+       ],
+       "c": 3,
+       "x": "A riqueza é questão de consciência."
+      }
+     ],
+     "dica": "Termine todo pedido com: sob a graça, de modo perfeito."
+    },
+    {
+     "nome": "Negar e afirmar",
+     "texto": [
+      "Negação apaga uma crença falsa; afirmação estabelece a verdade. Toda negação deve ser seguida de uma afirmação, por exemplo: 'Nego esta aparência de doença; ela é irreal' e, em seguida, a afirmação de saúde.",
+      "A manifestação exige não resistência, persistência e não voltar atrás. Desejos impacientes acabam se realizando de formas indesejadas.",
+      "A autora distingue visualizar, que é um processo da razão, de 'visionar', que é intuitivo: receber a imagem verdadeira em vez de fabricar uma. A manifestação forçada trava.",
+      "Ela cita Tiago: quem duvida não pense que receberá alguma coisa do Senhor; e o Salmo 37:7: descansa no Senhor e espera nele."
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-negar-e-afirmar-01",
+       "e": "Segundo a autora, toda negação deve ser seguida de:",
+       "o": [
+        "um silêncio de um dia",
+        "uma afirmação",
+        "outra negação",
+        "uma consulta a outra pessoa"
+       ],
+       "c": 1,
+       "x": "A negação apaga o falso; a afirmação estabelece o verdadeiro."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-negar-e-afirmar-02",
+       "e": "Qual é a diferença entre visualizar e 'visionar' no livro?",
+       "o": [
+        "São a mesma coisa",
+        "Visualizar é um processo da razão; visionar é intuitivo, é receber a imagem verdadeira",
+        "Visualizar é espiritual; visionar é racional",
+        "Visionar é sonhar dormindo"
+       ],
+       "c": 1,
+       "x": "A manifestação forçada trava; a imagem recebida flui."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-negar-e-afirmar-03",
+       "e": "O que acontece, segundo o capítulo 10, com desejos impacientes?",
+       "o": [
+        "Realizam-se mais rápido e melhor",
+        "Acabam se realizando de formas indesejadas",
+        "Nunca se realizam",
+        "Passam a outra pessoa"
+       ],
+       "c": 1,
+       "x": "A manifestação pede persistência e calma, não impaciência."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-negar-e-afirmar-04",
+       "e": "Quais atitudes a manifestação exige, segundo o capítulo 10?",
+       "o": [
+        "Pressa, força e cobrança",
+        "Dúvida, cautela e espera passiva",
+        "Não resistência, persistência e não voltar atrás",
+        "Segredo absoluto e desconfiança"
+       ],
+       "c": 2,
+       "x": "Voltar atrás interrompe o processo."
+      }
+     ],
+     "dica": "Depois de cada negação, uma afirmação. Não volte atrás."
+    },
+    {
+     "nome": "As afirmações por tema",
+     "texto": [
+      "Prosperidade: 'Deus é o meu suprimento infalível, e grandes somas de dinheiro vêm a mim rapidamente, sob a graça, de modos perfeitos.' Fé: 'Deus é tanto o Doador quanto o Dom.'",
+      "Condições certas: 'Todo plano que meu Pai do céu não planejou será dissolvido e dissipado, e a Ideia Divina agora se realiza.' E: 'Só o que é verdade de Deus é verdade de mim, pois eu e o Pai somos UM.'",
+      "Saúde: 'O Amor Divino inunda minha consciência de saúde, e cada célula do meu corpo se enche de luz.' Visão: 'Meus olhos são os olhos de Deus; vejo com os olhos do espírito.' Audição: 'Meus ouvidos são os ouvidos de Deus; ouço com os ouvidos do espírito.'",
+      "Orientação: 'Sou divinamente sensível às minhas intuições e obedeço de imediato à Tua vontade.' Liberdade: 'Lanço este fardo sobre o Cristo interior e fico livre!' Conclusão: 'Na Mente Divina só há conclusão; portanto, minha manifestação está concluída.'"
+     ],
+     "questoes": [
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-as-afirmacoes-por-tema-01",
+       "e": "Complete a afirmação de prosperidade: 'Deus é o meu suprimento infalível, e grandes somas de dinheiro vêm a mim rapidamente, ...'",
+       "o": [
+        "custe o que custar",
+        "se eu trabalhar dobrado",
+        "sob a graça, de modos perfeitos",
+        "quando eu merecer"
+       ],
+       "c": 2,
+       "x": "A afirmação termina com 'sob a graça, de modos perfeitos'."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-as-afirmacoes-por-tema-02",
+       "e": "A afirmação de fé do capítulo 10 diz que Deus é:",
+       "o": [
+        "apenas o juiz",
+        "distante dos assuntos humanos",
+        "um poder entre outros",
+        "tanto o Doador quanto o Dom"
+       ],
+       "c": 3,
+       "x": "Deus é o Doador e o Dom."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-as-afirmacoes-por-tema-03",
+       "e": "Na afirmação de visão, a pessoa diz:",
+       "o": [
+        "Meus olhos nunca vão envelhecer.",
+        "Meus olhos são os olhos de Deus; vejo com os olhos do espírito.",
+        "Vejo o que os outros veem.",
+        "Fecho os olhos para não ver o mal."
+       ],
+       "c": 1,
+       "x": "As afirmações de visão e audição seguem o mesmo modelo."
+      },
+      {
+       "id": "jogo-da-vida-capitulo-10-ne-as-afirmacoes-por-tema-04",
+       "e": "Qual afirmação o capítulo 10 propõe para a liberdade?",
+       "o": [
+        "Fujo de tudo o que me prende.",
+        "Que os outros me libertem.",
+        "Aceito minhas correntes.",
+        "Lanço este fardo sobre o Cristo interior e fico livre!"
+       ],
+       "c": 3,
+       "x": "É a mesma afirmação do capítulo 6."
+      }
+     ],
+     "dica": "Deus é tanto o Doador quanto o Dom."
+    }
+   ]
+  }
+ ]
+}

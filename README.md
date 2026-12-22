@@ -19,6 +19,7 @@ Para atualizar um concurso (apostila nova, mais questões, correções), edite o
 | CCDV-P 2026 — Claude Certified Developer Professional | Exam Guide v1.0 (nov/2026), Anthropic · Pearson | 123, múltipla escolha (4 alternativas), bilíngue inglês e português | `fontes/ccdv-p/` |
 | RFB 2026 — Analista-Tributário da Receita Federal | Edital nº 1/2026 – RFB, de 18/12/2026 (FGV) | 273 + 31 de lei seca (13 artigos do CTN e da CF), múltipla escolha (5 alternativas) | `fontes/rfb-analista/` e `fontes/_comum_rfb/` |
 | RFB 2026 — Auditor-Fiscal da Receita Federal | Edital nº 1/2026 – RFB, de 18/12/2026 (FGV) | 337 + 31 de lei seca (13 artigos do CTN e da CF), múltipla escolha (5 alternativas) | `fontes/rfb-auditor/` e `fontes/_comum_rfb/` |
+| O Jogo da Vida 1925 — Florence Scovel Shinn | Livro *The Game of Life and How to Play It* (1925, domínio público, Project Gutenberg nº 74878) | 120, múltipla escolha (4 alternativas), 10 capítulos e 30 afirmações para decorar | `fontes/jogo-da-vida/` |
 
 Os pacotes gerados a partir de um edital ou apostila ficam com a fonte editável em `fontes/<concurso>/`. O passo a passo completo para criar ou atualizar um concurso está em [`CLAUDE.md`](CLAUDE.md): é o roteiro que o Claude segue no app de computador ou no Claude Code.
 
