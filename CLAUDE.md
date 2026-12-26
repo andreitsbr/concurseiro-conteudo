@@ -74,6 +74,12 @@ Em `meta.py`, ponha `LEIS = "leis"` e crie `fontes/<id>/leis.py` com a lista `LE
 
 Em `meta.py`, ponha `DICAS = "dicas"` e crie `fontes/<id>/dicas.py` com `DICAS = {("Matéria", "Assunto"): "dica"}` (em curso bilíngue, a dica é um par `("inglês", "português")`). Escreva dicas curtas e exatas para os pontos que mais caem: siglas (LIMPE), sequências de números (12-180-10-24) e regras práticas. Use `fontes/inss/dicas.py` como modelo. O app mostra a dica no assunto e na tela de mnemônicos.
 
+## 4-B2b. Como cai na prova e pegadinhas (opcional)
+
+O app monta sozinho, em cada assunto, os cartões "Como cai na prova" (trechos do texto mais cobrados pelas questões, formato da banca e uma questão de exemplo) e "Pegadinhas" (no Certo ou Errado, as afirmações erradas com a forma certa; na múltipla escolha, a alternativa errada mais parecida com a certa e as que o aluno já errou). Por isso, as explicações das questões erradas devem sempre mostrar a forma certa.
+
+Para acrescentar texto próprio, ponha `PROVA_DICAS = "provadicas"` em `meta.py` e crie `fontes/<id>/provadicas.py` com `CAI = {("Matéria", "Assunto"): "como a banca costuma cobrar"}` e `PEG = {("Matéria", "Assunto"): ["troca comum 1", "troca comum 2"]}`. Escreva só o que tiver certeza, de preferência com base em provas anteriores da banca.
+
 ## 4-B3. Estrutura da prova e nota de corte (Termômetro e Prova real)
 
 Em `meta.py`, preencha `PROVA` com o número de itens, o tempo em minutos, se a correção é líquida (Cebraspe: um erro anula um acerto), os blocos com seus mínimos e matérias, o mínimo total e a nota de corte de referência, com a fonte em `corte_nota`. Formato em `ferramentas/gerar_pacote.py`; modelo em `fontes/inss/meta.py`. Pesquise a nota de corte do último concurso numa fonte confiável e diga no `corte_nota` como ela foi obtida, porque o app mostra esse texto ao aluno.

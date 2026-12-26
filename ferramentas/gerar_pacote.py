@@ -102,6 +102,27 @@ def gerar(pasta):
             por_nome[chave]["dica"] = pt
             if en:
                 por_nome[chave]["dica_en"] = en
+    # Como cai na prova e pegadinhas escritas à mão, opcionais: PROVA_DICAS = "provadicas" em meta.py e
+    # fontes/<id>/provadicas.py com CAI = {("Matéria", "Assunto"): "texto"} e
+    # PEG = {("Matéria", "Assunto"): ["pegadinha 1", "pegadinha 2"]} (em curso bilíngue, cada texto é um par).
+    # Sem eles, o app monta os dois cartões sozinho a partir das questões.
+    if getattr(meta, "PROVA_DICAS", None):
+        mod = importlib.import_module(meta.PROVA_DICAS)
+        por_nome = {(m["nome"], a["nome"]): a for m in materias for a in m["assuntos"]}
+        for chave, txt in getattr(mod, "CAI", {}).items():
+            if chave not in por_nome:
+                raise ValueError(f"CAI: assunto inexistente {chave}")
+            pt, en = _bi(txt, str(chave))
+            por_nome[chave]["cai"] = pt
+            if en:
+                por_nome[chave]["cai_en"] = en
+        for chave, itens in getattr(mod, "PEG", {}).items():
+            if chave not in por_nome:
+                raise ValueError(f"PEG: assunto inexistente {chave}")
+            pares = [_bi(t, str(chave)) for t in itens]
+            por_nome[chave]["peg"] = [x[0] for x in pares]
+            if any(x[1] for x in pares):
+                por_nome[chave]["peg_en"] = [x[1] or x[0] for x in pares]
     leis = []
     if getattr(meta, "LEIS", None):
         for nome_l, url, artigos in importlib.import_module(meta.LEIS).LEIS:
