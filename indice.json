@@ -1,6 +1,19 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-30",
   "pacotes": [
+    {
+      "id": "48-leis",
+      "nome": "As 48 Leis do Poder 1998 — Robert Greene",
+      "banca": "Estudo do livro",
+      "descricao": "Curso das 48 leis do clássico de Robert Greene, com os exemplos históricos que o autor usa em cada uma. Resumos próprios para estudo, inclusive para reconhecer e se defender dessas táticas; as ideias são do autor.",
+      "versao": 1,
+      "atualizado": "2026-12-30",
+      "questoes": 192,
+      "assuntos": 48,
+      "questoes_lei_seca": 0,
+      "arquivo": "pacotes/48-leis.json",
+      "tamanho_kb": 124
+    },
     {
       "id": "ccdv-p",
       "nome": "CCDV-P 2026 — Claude Certified Developer Professional",

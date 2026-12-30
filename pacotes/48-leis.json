@@ -1,0 +1,2931 @@
+{
+ "id": "48-leis",
+ "nome": "As 48 Leis do Poder 1998 — Robert Greene",
+ "banca": "Estudo do livro",
+ "descricao": "Curso das 48 leis do clássico de Robert Greene, com os exemplos históricos que o autor usa em cada uma. Resumos próprios para estudo, inclusive para reconhecer e se defender dessas táticas; as ideias são do autor.",
+ "versao": 1,
+ "atualizado": "2026-12-30",
+ "fonte": "The 48 Laws of Power, Robert Greene (Viking, 1998); edição brasileira As 48 Leis do Poder (Rocco). Resumos e questões escritos para este curso, sem reproduzir o texto do livro; as dicas 'para se defender' são do curso.",
+ "materias": [
+  {
+   "nome": "Parte 1 · Leis 1 a 6",
+   "assuntos": [
+    {
+     "nome": "Lei 1 · Nunca ofusque o mestre",
+     "texto": [
+      "A primeira lei manda fazer quem está acima de você se sentir superior. Quem exibe talento demais diante do chefe desperta medo e insegurança, e isso costuma ser punido. O conselho de Greene é deixar o mestre parecer mais brilhante do que é.",
+      "Exemplo contrário: Nicolas Fouquet, ministro das finanças de Luís XIV, deu em 1661 uma festa deslumbrante no seu palácio de Vaux-le-Vicomte. O rei se sentiu ofuscado, e semanas depois Fouquet foi preso e passou o resto da vida na prisão.",
+      "Exemplo a favor: Galileu batizou as luas de Júpiter que descobriu de 'estrelas mediceias', em homenagem aos Médici. Ao dar o brilho ao patrono, ganhou o cargo de matemático e filósofo da corte.",
+      "Greene admite uma exceção: quando o mestre já está em queda, não é preciso temer ofuscá-lo. Para se defender, perceba quando um subordinado está elogiando você só para conseguir algo."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-1-leis-1-lei-1-nunca-ofusque-o-me-01",
+       "e": "Qual é a ideia central da Lei 1?",
+       "o": [
+        "Mostrar todo o seu talento ao chefe para ser promovido",
+        "Nunca aceitar ordens de quem sabe menos",
+        "Ofuscar os rivais da mesma posição",
+        "Fazer quem está acima se sentir superior"
+       ],
+       "c": 3,
+       "x": "A lei manda deixar o mestre parecer mais brilhante; exibir talento demais desperta insegurança nele."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-1-nunca-ofusque-o-me-02",
+       "e": "Por que Nicolas Fouquet caiu em desgraça, segundo o livro?",
+       "o": [
+        "Desviou dinheiro do tesouro real para comprar terras",
+        "Ofuscou Luís XIV com uma festa grandiosa em seu palácio",
+        "Recusou-se a comparecer a uma festa oferecida pelo rei",
+        "Tramou com a Espanha uma aliança contra a França"
+       ],
+       "c": 1,
+       "x": "A festa em Vaux-le-Vicomte (1661) fez o rei se sentir ofuscado; Fouquet foi preso semanas depois."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-1-nunca-ofusque-o-me-03",
+       "e": "Como Galileu aplicou a Lei 1?",
+       "o": [
+        "Batizou as luas de Júpiter em homenagem aos Médici",
+        "Publicou as descobertas sem dedicá-las a nenhum patrono",
+        "Ofereceu as descobertas a vários patronos ao mesmo tempo",
+        "Escondeu as descobertas até ter uma cátedra garantida"
+       ],
+       "c": 0,
+       "x": "Ao dar o brilho ao patrono, Galileu ganhou o cargo de matemático e filósofo da corte."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-1-nunca-ofusque-o-me-04",
+       "e": "Qual exceção Greene admite para a Lei 1?",
+       "o": [
+        "Quando o mestre é seu amigo",
+        "Quando o mestre já está em queda",
+        "Quando você é mais velho que o mestre",
+        "Quando o talento é artístico"
+       ],
+       "c": 1,
+       "x": "Se o mestre já está caindo, não há por que temer ofuscá-lo."
+      }
+     ],
+     "dica": "Fouquet ofuscou o rei e caiu; Galileu deu o brilho aos Médici e subiu."
+    },
+    {
+     "nome": "Lei 2 · Não confie demais nos amigos, aprenda a usar os inimigos",
+     "texto": [
+      "Amigos traem com mais facilidade, diz Greene, porque a inveja nasce da proximidade e eles se sentem no direito de esperar favores. Um antigo inimigo, ao contrário, tem algo a provar e costuma ser mais leal do que um amigo.",
+      "Exemplo contrário: o imperador bizantino Miguel III elevou o amigo Basílio, um cavalariço, até torná-lo coimperador. Basílio mandou matá-lo em 867 e ficou com o trono.",
+      "Exemplo a favor: Zhao Kuangyin, fundador da dinastia Song, reuniu num banquete os generais que o tinham ajudado e os convenceu a se aposentar com terras e honras, evitando que um deles o derrubasse.",
+      "Para se defender: não contrate amigos para cargos em que você não possa cobrar resultados, e mantenha alguns rivais por perto. Um inimigo declarado também ajuda a manter o grupo unido e alerta."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-1-leis-1-lei-2-nao-confie-demais-01",
+       "e": "Por que, segundo a Lei 2, um antigo inimigo pode ser mais leal que um amigo?",
+       "o": [
+        "Porque deve dinheiro a você",
+        "Porque não conhece seus segredos",
+        "Porque nunca sente inveja",
+        "Porque tem algo a provar"
+       ],
+       "c": 3,
+       "x": "O inimigo convertido precisa provar lealdade; o amigo se sente no direito de esperar favores."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-2-nao-confie-demais-02",
+       "e": "O que aconteceu com o imperador Miguel III, que elevou o amigo Basílio?",
+       "o": [
+        "Foi salvo por Basílio de uma conspiração no palácio",
+        "Foi assassinado a mando de Basílio, que ficou com o trono",
+        "Abdicou em favor de Basílio e se retirou num mosteiro",
+        "Mandou exilar Basílio quando percebeu a ambição dele"
+       ],
+       "c": 1,
+       "x": "Basílio, o cavalariço que virou coimperador, mandou matá-lo em 867."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-2-nao-confie-demais-03",
+       "e": "Como Zhao Kuangyin se protegeu dos generais que o ajudaram a chegar ao poder?",
+       "o": [
+        "Mandou executá-los todos logo depois de subir ao trono",
+        "Nomeou-os ministros para mantê-los ocupados na capital",
+        "Convenceu-os num banquete a se aposentar com terras e honras",
+        "Casou as filhas com eles para garantir a lealdade de todos"
+       ],
+       "c": 2,
+       "x": "Com o banquete, ele afastou do comando quem poderia derrubá-lo, sem violência."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-2-nao-confie-demais-04",
+       "e": "Qual é, segundo a lei, a origem do perigo nos amigos?",
+       "o": [
+        "A inveja que nasce da proximidade",
+        "A distância que esfria a amizade",
+        "A falta de interesses comuns",
+        "A diferença de idade"
+       ],
+       "c": 0,
+       "x": "Greene diz que a proximidade gera inveja e expectativa de favores."
+      }
+     ],
+     "dica": "Amigo inveja; inimigo convertido tem algo a provar. Miguel III x Zhao Kuangyin."
+    },
+    {
+     "nome": "Lei 3 · Oculte suas intenções",
+     "texto": [
+      "Quem anuncia o que pretende dá ao adversário tempo de se preparar. A Lei 3 manda manter as pessoas sem saber qual é o seu objetivo, para que não consigam se defender.",
+      "Greene descreve duas técnicas. A primeira é a pista falsa: mostrar interesse num objetivo que não é o verdadeiro. A segunda é a cortina de fumaça: um gesto nobre, uma aparência de franqueza ou um rosto sem expressão que escondem o plano real.",
+      "Uma pessoa que parece sincera e previsível é a melhor disfarçada, porque ninguém desconfia dela. Por isso a franqueza aparente pode ser usada como ferramenta.",
+      "Para se defender: desconfie de quem fala muito de um objetivo e age em outra direção, e observe os atos mais do que as palavras."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-1-leis-1-lei-3-oculte-suas-intenc-01",
+       "e": "Qual é o risco de anunciar o que você pretende, segundo a Lei 3?",
+       "o": [
+        "Perder a motivação para cumprir o plano",
+        "Dar ao adversário tempo de se preparar",
+        "Parecer arrogante diante dos colegas",
+        "Ficar sem aliados dispostos a ajudar"
+       ],
+       "c": 1,
+       "x": "Quem conhece seu objetivo consegue se defender dele."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-3-oculte-suas-intenc-02",
+       "e": "O que Greene chama de pista falsa?",
+       "o": [
+        "Mostrar interesse num objetivo falso",
+        "Espalhar boatos sobre um rival",
+        "Mentir sobre a própria origem",
+        "Deixar rastros de propósito para ser seguido"
+       ],
+       "c": 0,
+       "x": "A pista falsa desvia a atenção para um objetivo que não é o real."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-3-oculte-suas-intenc-03",
+       "e": "Qual destas é um exemplo de cortina de fumaça?",
+       "o": [
+        "Uma ameaça direta ao adversário",
+        "Uma confissão completa dos planos",
+        "Um gesto nobre que esconde o plano real",
+        "Um ataque surpresa"
+       ],
+       "c": 2,
+       "x": "A cortina de fumaça usa nobreza, franqueza aparente ou um rosto neutro para esconder a intenção."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-3-oculte-suas-intenc-04",
+       "e": "Por que a pessoa que parece sincera é a melhor disfarçada?",
+       "o": [
+        "Porque nunca precisa mentir",
+        "Porque fala pouco",
+        "Porque ninguém desconfia dela",
+        "Porque tem muitos amigos"
+       ],
+       "c": 2,
+       "x": "A aparência de franqueza afasta a desconfiança."
+      }
+     ],
+     "dica": "Pista falsa + cortina de fumaça: mostre um alvo, mire em outro."
+    },
+    {
+     "nome": "Lei 4 · Diga sempre menos que o necessário",
+     "texto": [
+      "Quanto mais você fala, mais comum parece e maior a chance de dizer uma tolice. Falar pouco faz a pessoa parecer misteriosa e poderosa, e deixa os outros preenchendo o silêncio.",
+      "Exemplo contrário: Coriolano, herói militar de Roma, perdeu o apoio do povo com discursos arrogantes e acabou banido da cidade.",
+      "Exemplo a favor: Luís XIV respondia a muitos pedidos apenas com 'verei'. A resposta curta mantinha todos inseguros e dependentes da decisão dele.",
+      "Greene lembra que o silêncio também pode levantar suspeitas; às vezes falar muito serve para disfarçar. Para se defender, não se apresse em preencher o silêncio de um negociador."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-1-leis-1-lei-4-diga-sempre-menos-01",
+       "e": "Segundo a Lei 4, o que acontece com quem fala demais?",
+       "o": [
+        "Ganha a confiança de todos pela sinceridade",
+        "Parece comum e arrisca dizer tolices",
+        "Fica mais misterioso e atrai mais atenção",
+        "Domina a negociação e cansa o adversário"
+       ],
+       "c": 1,
+       "x": "Falar pouco faz parecer poderoso; falar muito expõe."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-4-diga-sempre-menos-02",
+       "e": "Por que Coriolano foi banido de Roma?",
+       "o": [
+        "Perdeu uma batalha decisiva contra os volscos",
+        "Foi acusado de desviar o tesouro da cidade",
+        "Perdeu o apoio do povo com discursos arrogantes",
+        "Recusou-se a lutar quando Roma foi atacada"
+       ],
+       "c": 2,
+       "x": "O herói militar se arruinou pelo que disse em público."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-4-diga-sempre-menos-03",
+       "e": "Qual resposta curta Luís XIV dava a muitos pedidos?",
+       "o": [
+        "Sim, majestade",
+        "Verei",
+        "Nunca",
+        "Pergunte ao ministro"
+       ],
+       "c": 1,
+       "x": "O 'verei' mantinha todos inseguros e dependentes da decisão do rei."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-4-diga-sempre-menos-04",
+       "e": "Qual ressalva Greene faz à Lei 4?",
+       "o": [
+        "O silêncio só funciona para quem é rei",
+        "O silêncio também pode levantar suspeitas",
+        "Falar pouco é sempre sinal de fraqueza",
+        "Quem cala consente com tudo o que ouve"
+       ],
+       "c": 1,
+       "x": "Às vezes falar muito serve para disfarçar as intenções."
+      }
+     ],
+     "dica": "Coriolano falou e foi banido; Luís XIV dizia só 'verei'."
+    },
+    {
+     "nome": "Lei 5 · Proteja sua reputação a qualquer custo",
+     "texto": [
+      "A reputação é a base do poder: só ela já intimida e conquista. Uma vez arranhada, deixa a pessoa vulnerável a ataques de todos os lados. Por isso Greene manda protegê-la e ficar atento a qualquer ataque.",
+      "Exemplo a favor: o estrategista chinês Zhuge Liang, sem tropas, abriu os portões da cidade e ficou tocando música nas muralhas. O general inimigo, conhecendo a fama de astúcia dele, temeu uma armadilha e recuou.",
+      "Construa a reputação em torno de uma qualidade marcante, como generosidade, honestidade ou astúcia. Ela passa à frente de você e trabalha por você.",
+      "Greene também mostra o lado ofensivo: abrir buracos na reputação de um rival. Para se defender, não responda a ataques com irritação, porque isso mostra insegurança."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-1-leis-1-lei-5-proteja-sua-reputa-01",
+       "e": "Por que a reputação é chamada de base do poder na Lei 5?",
+       "o": [
+        "Porque garante dinheiro a quem a tem",
+        "Porque sozinha já intimida e conquista",
+        "Porque ninguém consegue atacá-la depois",
+        "Porque substitui o trabalho e o talento"
+       ],
+       "c": 1,
+       "x": "Uma boa reputação abre portas; arranhada, deixa vulnerável."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-5-proteja-sua-reputa-02",
+       "e": "Como Zhuge Liang fez o inimigo recuar sem ter tropas?",
+       "o": [
+        "Mandou um falso mensageiro anunciar a chegada de grandes reforços",
+        "Abriu os portões e tocou música nas muralhas, e o inimigo temeu uma armadilha",
+        "Incendiou o próprio acampamento para fingir que tinha fugido",
+        "Pagou o general inimigo com o ouro que restava na cidade"
+       ],
+       "c": 1,
+       "x": "A fama de astuto fez o general inimigo desconfiar e recuar."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-5-proteja-sua-reputa-03",
+       "e": "Que conselho a Lei 5 dá para construir a reputação?",
+       "o": [
+        "Basear-se numa qualidade marcante",
+        "Mudar de imagem a cada ano",
+        "Esconder todas as qualidades",
+        "Copiar a reputação do chefe"
+       ],
+       "c": 0,
+       "x": "Generosidade, honestidade ou astúcia: uma qualidade que passa à frente de você."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-5-proteja-sua-reputa-04",
+       "e": "Como reagir a ataques à reputação, segundo o curso?",
+       "o": [
+        "Sem demonstrar irritação, que revela insegurança",
+        "Com um processo imediato contra quem atacou",
+        "Com um contra-ataque público e furioso",
+        "Admitindo tudo para encerrar o assunto"
+       ],
+       "c": 0,
+       "x": "Responder com raiva mostra que o golpe atingiu."
+      }
+     ],
+     "dica": "Zhuge Liang venceu só com a fama: portões abertos, inimigo recua."
+    },
+    {
+     "nome": "Lei 6 · Chame atenção a qualquer preço",
+     "texto": [
+      "Para Greene, ser ignorado é pior do que ser criticado. Quem se destaca na multidão atrai interesse, e o interesse vira poder. Ser comentado, mesmo de forma negativa, é melhor do que passar despercebido.",
+      "O livro usa como exemplo o empresário de espetáculos P. T. Barnum, que criava polêmicas e atrações estranhas para que todos falassem do seu museu e dos seus shows.",
+      "Depois de atrair os olhares, o mistério os mantém: quem é imprevisível e um pouco enigmático continua interessante. Quem se mostra por inteiro logo vira rotina.",
+      "O limite: atenção demais pode parecer desespero, e é perigoso brilhar mais que um superior (Lei 1). Para se defender, desconfie de escândalos criados só para chamar atenção."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-1-leis-1-lei-6-chame-atencao-a-qu-01",
+       "e": "O que Greene considera pior que ser criticado?",
+       "o": [
+        "Ser imitado",
+        "Ser elogiado",
+        "Ser ignorado",
+        "Ser temido"
+       ],
+       "c": 2,
+       "x": "Ser comentado, mesmo mal, dá visibilidade; ser ignorado não dá nada."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-6-chame-atencao-a-qu-02",
+       "e": "Qual figura o livro usa como mestre em chamar atenção?",
+       "o": [
+        "Luís XIV",
+        "P. T. Barnum",
+        "Galileu",
+        "Zhuge Liang"
+       ],
+       "c": 1,
+       "x": "Barnum criava polêmicas e atrações para que falassem do seu museu e shows."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-6-chame-atencao-a-qu-03",
+       "e": "Depois de atrair os olhares, o que os mantém, segundo a lei?",
+       "o": [
+        "O mistério",
+        "A repetição",
+        "A humildade",
+        "A franqueza total"
+       ],
+       "c": 0,
+       "x": "Quem é um pouco enigmático continua interessante."
+      },
+      {
+       "id": "48-leis-parte-1-leis-1-lei-6-chame-atencao-a-qu-04",
+       "e": "Qual limite da Lei 6 o curso aponta?",
+       "o": [
+        "Atenção demais pode parecer desespero ou ofuscar o superior",
+        "A atenção negativa nunca pode ser aproveitada por ninguém",
+        "A tática só funciona com artistas e pessoas famosas",
+        "Chamar atenção exige sempre muito dinheiro e uma equipe"
+       ],
+       "c": 0,
+       "x": "A busca de atenção deve respeitar a Lei 1 e não soar desesperada."
+      }
+     ],
+     "dica": "Barnum: falem mal, mas falem de mim. Ser ignorado é pior."
+    }
+   ]
+  },
+  {
+   "nome": "Parte 2 · Leis 7 a 12",
+   "assuntos": [
+    {
+     "nome": "Lei 7 · Faça os outros trabalharem e fique com o crédito",
+     "texto": [
+      "A Lei 7 diz para usar o saber, o tempo e o esforço dos outros em proveito próprio. Assim você economiza energia e ganha fama de eficiente. Quem faz tudo sozinho se esgota.",
+      "O exemplo é Nikola Tesla. Ele trabalhou para Thomas Edison, que prometeu um prêmio de 50 mil dólares se Tesla melhorasse os dínamos da empresa. Quando Tesla conseguiu, Edison disse que era brincadeira, e Tesla saiu da empresa. Edison ficou com o crédito e o lucro.",
+      "Greene vê aí uma lição dura: talento sem habilidade para lidar com o poder é explorado. Ele também admite que, em alguns casos, dividir o crédito é mais esperto, para não despertar ressentimento.",
+      "Para se defender: registre o que você faz, combine por escrito o que vai receber e cuidado com quem promete prêmios vagos."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-2-leis-7-lei-7-faca-os-outros-tra-01",
+       "e": "O que propõe a Lei 7?",
+       "o": [
+        "Dividir sempre o crédito por igual com a equipe",
+        "Usar o trabalho dos outros e ficar com o crédito",
+        "Fazer tudo sozinho para ter controle do resultado",
+        "Recusar a ajuda de colegas para não dever favores"
+       ],
+       "c": 1,
+       "x": "A lei manda aproveitar o esforço alheio em proveito próprio."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-7-faca-os-outros-tra-02",
+       "e": "Qual promessa Edison fez a Tesla e não cumpriu?",
+       "o": [
+        "Um prêmio de 50 mil dólares por melhorar os dínamos",
+        "Sociedade na empresa e uma parte dos lucros futuros",
+        "O cargo de diretor do laboratório de Menlo Park",
+        "Registrar as patentes dos dínamos em nome de Tesla"
+       ],
+       "c": 0,
+       "x": "Quando Tesla conseguiu, Edison disse que era brincadeira."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-7-faca-os-outros-tra-03",
+       "e": "Qual lição Greene tira do caso Tesla?",
+       "o": [
+        "Talento sem habilidade política é explorado",
+        "O talento sempre acaba vencendo no fim",
+        "Quem trabalha muito acaba ficando rico",
+        "Inventores não deveriam ter um chefe"
+       ],
+       "c": 0,
+       "x": "Tesla era genial, mas não soube proteger seu crédito."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-7-faca-os-outros-tra-04",
+       "e": "Que defesa o curso sugere contra essa tática?",
+       "o": [
+        "Trabalhar mais rápido que o chefe para mostrar quem fez",
+        "Nunca aceitar prêmios nem promessas de ninguém",
+        "Registrar o que faz e combinar por escrito o que vai receber",
+        "Esconder o trabalho de todos até que esteja pronto"
+       ],
+       "c": 2,
+       "x": "Combinados por escrito evitam promessas vagas."
+      }
+     ],
+     "dica": "Tesla fez, Edison levou: os 50 mil dólares que viraram piada."
+    },
+    {
+     "nome": "Lei 8 · Faça os outros virem até você, use uma isca se preciso",
+     "texto": [
+      "Quem obriga o adversário a agir está no controle. A Lei 8 manda atrair o outro para o seu terreno, oferecendo algo irresistível, em vez de correr atrás dele.",
+      "Segundo Greene, Talleyrand ajudou a criar as condições para Napoleão fugir do exílio em Elba em 1815. Napoleão voltou ao poder, mas por pouco tempo: a aventura terminou em Waterloo e no exílio definitivo.",
+      "Quem age por impulso gasta energia e se cansa. Quem espera no próprio terreno escolhe o momento e as condições da luta.",
+      "Para se defender: quando algo irresistível aparece de repente, pergunte quem ganha com a sua reação."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-2-leis-7-lei-8-faca-os-outros-vir-01",
+       "e": "Segundo a Lei 8, quem está no controle?",
+       "o": [
+        "Quem toma a iniciativa e age primeiro",
+        "Quem fala mais alto nas reuniões",
+        "Quem consegue reunir mais aliados",
+        "Quem obriga o adversário a agir"
+       ],
+       "c": 3,
+       "x": "Atrair o outro para o seu terreno dá o controle da situação."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-8-faca-os-outros-vir-02",
+       "e": "Qual exemplo histórico o livro associa à Lei 8?",
+       "o": [
+        "Talleyrand e a fuga de Napoleão de Elba",
+        "Fouquet e a festa no palácio de Vaux",
+        "Galileu e as luas dedicadas aos Médici",
+        "Tesla e a promessa não cumprida de Edison"
+       ],
+       "c": 0,
+       "x": "A volta de Napoleão terminou em Waterloo e no exílio definitivo."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-8-faca-os-outros-vir-03",
+       "e": "Qual a vantagem de esperar no próprio terreno?",
+       "o": [
+        "Evitar qualquer luta com o adversário",
+        "Ganhar a simpatia do público que assiste",
+        "Escolher o momento e as condições da luta",
+        "Ficar invisível para os rivais mais fortes"
+       ],
+       "c": 2,
+       "x": "Quem age por impulso se cansa; quem espera escolhe as condições."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-8-faca-os-outros-vir-04",
+       "e": "Qual pergunta ajuda a se defender dessa tática?",
+       "o": [
+        "Quanto custa isso?",
+        "Quem mais sabe disso?",
+        "Quem ganha com a minha reação?",
+        "Há quanto tempo isso existe?"
+       ],
+       "c": 2,
+       "x": "Diante de algo irresistível e repentino, desconfie da isca."
+      }
+     ],
+     "dica": "Talleyrand abriu a porta de Elba; Napoleão saiu e acabou em Waterloo."
+    },
+    {
+     "nome": "Lei 9 · Vença pelas ações, nunca pela discussão",
+     "texto": [
+      "Uma vitória numa discussão costuma ser vazia: o outro guarda ressentimento e não muda de ideia. A Lei 9 manda demonstrar, e não argumentar.",
+      "Exemplo contrário: um engenheiro romano discutiu com um cônsul que pediu um mastro maior e mandou um menor, argumentando que funcionava melhor. Tinha razão, mas o cônsul o mandou açoitar.",
+      "Exemplo a favor: quando Piero Soderini disse que o nariz do Davi estava grande, Michelangelo subiu no andaime, fingiu esculpir e deixou cair pó de mármore que tinha na mão. Soderini se disse satisfeito, e a estátua não mudou.",
+      "Para se defender: quando alguém concorda rápido demais depois de uma discussão, a concordância pode ser só aparente."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-2-leis-7-lei-9-venca-pelas-acoes-01",
+       "e": "Por que a vitória numa discussão é vazia, segundo a Lei 9?",
+       "o": [
+        "Ninguém costuma assistir às discussões",
+        "O outro guarda ressentimento e não muda de ideia",
+        "As discussões são longas e cansativas demais",
+        "O outro lado quase sempre tem razão no fim"
+       ],
+       "c": 1,
+       "x": "Argumentar gera ressentimento; demonstrar convence."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-9-venca-pelas-acoes-02",
+       "e": "O que aconteceu com o engenheiro que discutiu com o cônsul sobre o mastro?",
+       "o": [
+        "Foi açoitado, mesmo tendo razão",
+        "Foi promovido pela franqueza",
+        "Convenceu o cônsul e foi elogiado",
+        "Foi exilado para uma província"
+       ],
+       "c": 0,
+       "x": "Ter razão não o salvou: ele ofendeu o cônsul ao discutir."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-9-venca-pelas-acoes-03",
+       "e": "Como Michelangelo lidou com a crítica ao nariz do Davi?",
+       "o": [
+        "Fingiu esculpir e deixou cair pó de mármore, sem mudar a estátua",
+        "Refez o nariz da estátua conforme o pedido de Soderini",
+        "Discutiu com Soderini até convencê-lo de que estava errado",
+        "Abandonou a obra e deixou Florença por um tempo"
+       ],
+       "c": 0,
+       "x": "Ele agradou o crítico com uma ação, e não com argumentos."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-9-venca-pelas-acoes-04",
+       "e": "O que a Lei 9 manda fazer em vez de argumentar?",
+       "o": [
+        "Ameaçar",
+        "Ceder sempre",
+        "Demonstrar",
+        "Mudar de assunto"
+       ],
+       "c": 2,
+       "x": "Ações convencem mais do que palavras."
+      }
+     ],
+     "dica": "Mastro discutido = açoite; nariz do Davi 'retocado' com pó = aplauso."
+    },
+    {
+     "nome": "Lei 10 · Evite os infelizes e azarados",
+     "texto": [
+      "Greene compara a infelicidade alheia a uma doença contagiosa: quem vive cercado de pessoas instáveis, amarguradas ou sempre em crise acaba arrastado para baixo. A lei manda se associar a pessoas felizes e bem-sucedidas.",
+      "O exemplo é Lola Montez, dançarina do século 19. Os homens que se envolveram com ela tiveram a vida desfeita, e o rei Luís I da Baviera perdeu o trono em 1848, em meio ao escândalo.",
+      "A ideia é que certas pessoas criam crises à sua volta por causa do próprio temperamento, e não por azar. Reconhecê-las pelo histórico evita ser contaminado.",
+      "Esta é uma das leis mais criticadas, por parecer insensível. O curso a apresenta como o autor a escreveu: um alerta contra pessoas que repetem padrões destrutivos, e não contra quem passa por uma dificuldade."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-2-leis-7-lei-10-evite-os-infelize-01",
+       "e": "A que Greene compara a infelicidade alheia na Lei 10?",
+       "o": [
+        "A uma lição de vida",
+        "A uma prova de amizade",
+        "A uma doença contagiosa",
+        "A um investimento"
+       ],
+       "c": 2,
+       "x": "Quem convive com pessoas sempre em crise acaba arrastado."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-10-evite-os-infelize-02",
+       "e": "Qual figura o livro usa como exemplo de 'infecção'?",
+       "o": [
+        "Mata Hari",
+        "Lola Montez",
+        "Joana d'Arc",
+        "Maria Antonieta"
+       ],
+       "c": 1,
+       "x": "Os homens ligados a ela tiveram a vida desfeita."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-10-evite-os-infelize-03",
+       "e": "Qual rei perdeu o trono no escândalo ligado a Lola Montez?",
+       "o": [
+        "Luís XIV da França",
+        "Luís I da Baviera",
+        "Henrique VIII da Inglaterra",
+        "Frederico II da Prússia"
+       ],
+       "c": 1,
+       "x": "Ele abdicou em 1848."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-10-evite-os-infelize-04",
+       "e": "Como reconhecer as pessoas de que a lei fala?",
+       "o": [
+        "Pela aparência e pelo modo de vestir",
+        "Pela classe social e pela profissão",
+        "Pela idade e pelo estado civil",
+        "Pelo histórico de crises que se repetem"
+       ],
+       "c": 3,
+       "x": "A lei fala de padrões repetidos, não de uma dificuldade passageira."
+      }
+     ],
+     "dica": "Lola Montez: a infelicidade contagia (Luís I da Baviera perdeu o trono)."
+    },
+    {
+     "nome": "Lei 11 · Faça as pessoas dependerem de você",
+     "texto": [
+      "Para manter a independência, diz Greene, é preciso ser necessário. Quanto mais os outros dependem de você, mais segura fica a sua posição. Quem pode ser dispensado sem prejuízo um dia é dispensado.",
+      "A dependência vem de ter um saber, um talento ou uma função que ninguém mais tem. Por isso, ensinar tudo o que sabe pode fazer você perder o lugar.",
+      "Greene prefere ser necessário a ser amado: o afeto passa, a necessidade fica. Quem é útil mas substituível tende a ser descartado assim que a tarefa termina.",
+      "O risco é a outra parte se ressentir da dependência. Para se defender, não deixe uma única pessoa controlar um processo essencial do seu negócio."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-2-leis-7-lei-11-faca-as-pessoas-d-01",
+       "e": "Qual é a ideia da Lei 11?",
+       "o": [
+        "Ser necessário para manter a posição",
+        "Depender de muitas pessoas ao mesmo tempo",
+        "Ser amado por todos à sua volta",
+        "Ensinar a todos tudo o que você sabe"
+       ],
+       "c": 0,
+       "x": "Quem pode ser dispensado sem prejuízo acaba dispensado."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-11-faca-as-pessoas-d-02",
+       "e": "Segundo Greene, o que é mais seguro: ser amado ou ser necessário?",
+       "o": [
+        "Ser amado, porque o amor protege mais que tudo",
+        "Ser necessário: o afeto passa, a necessidade fica",
+        "Os dois dão exatamente a mesma segurança",
+        "Nenhum dos dois, porque só o dinheiro protege"
+       ],
+       "c": 1,
+       "x": "Ele prefere a dependência ao afeto."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-11-faca-as-pessoas-d-03",
+       "e": "Por que ensinar tudo o que sabe pode ser arriscado, segundo a lei?",
+       "o": [
+        "Cansa demais quem ensina",
+        "Ninguém aprende de verdade",
+        "Você deixa de ser insubstituível",
+        "Gera inveja nos alunos"
+       ],
+       "c": 2,
+       "x": "A dependência vem de ter um saber que ninguém mais tem."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-11-faca-as-pessoas-d-04",
+       "e": "Que defesa o curso sugere contra essa tática?",
+       "o": [
+        "Demitir quem sabe demais sobre o negócio",
+        "Nunca contratar especialistas de fora da empresa",
+        "Não deixar uma só pessoa controlar um processo essencial",
+        "Pagar menos a quem se torna muito necessário"
+       ],
+       "c": 2,
+       "x": "Dividir o conhecimento essencial evita ficar refém."
+      }
+     ],
+     "dica": "Necessário > amado. Quem é dispensável é dispensado."
+    },
+    {
+     "nome": "Lei 12 · Use a honestidade e a generosidade seletivas para desarmar a vítima",
+     "texto": [
+      "Um único gesto sincero e generoso derruba a guarda até de pessoas desconfiadas. Depois dele, elas tendem a confiar em tudo o mais, e é aí, segundo Greene, que podem ser enganadas.",
+      "O exemplo é o golpista Victor Lustig. Ele pediu 50 mil dólares a Al Capone prometendo dobrá-los e, dois meses depois, devolveu o dinheiro intacto dizendo que o negócio tinha falhado. Impressionado com a honestidade, Capone lhe deu 5 mil dólares, que era o que Lustig queria desde o começo.",
+      "O presente ou a confissão funcionam melhor no início de uma relação, quando a primeira impressão se forma.",
+      "Para se defender: um gesto generoso e inesperado de quem você mal conhece merece atenção redobrada, e não confiança imediata."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-2-leis-7-lei-12-use-a-honestidade-01",
+       "e": "O que um gesto sincero e generoso provoca, segundo a Lei 12?",
+       "o": [
+        "Desperta suspeita imediata em quem recebe",
+        "Cria inimigos entre os que não receberam",
+        "Derruba a guarda até de pessoas desconfiadas",
+        "Não tem efeito em pessoas espertas"
+       ],
+       "c": 2,
+       "x": "Depois dele, a pessoa tende a confiar em tudo o mais."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-12-use-a-honestidade-02",
+       "e": "Como Victor Lustig ganhou dinheiro de Al Capone?",
+       "o": [
+        "Devolveu os 50 mil intactos e ganhou 5 mil pela 'honestidade'",
+        "Dobrou o dinheiro de verdade e ficou com metade do lucro",
+        "Fugiu com os 50 mil e nunca mais foi encontrado",
+        "Vendeu a Capone uma falsa participação num cassino"
+       ],
+       "c": 0,
+       "x": "O objetivo desde o início eram os 5 mil dados pela confiança."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-12-use-a-honestidade-03",
+       "e": "Quando o gesto generoso funciona melhor, segundo a lei?",
+       "o": [
+        "No fim de uma relação",
+        "Depois de uma briga",
+        "No início de uma relação",
+        "Só em público"
+       ],
+       "c": 2,
+       "x": "É quando a primeira impressão se forma."
+      },
+      {
+       "id": "48-leis-parte-2-leis-7-lei-12-use-a-honestidade-04",
+       "e": "Qual atitude o curso sugere diante de um gesto generoso inesperado de um desconhecido?",
+       "o": [
+        "Confiança imediata",
+        "Atenção redobrada",
+        "Retribuir em dobro",
+        "Recusar com grosseria"
+       ],
+       "c": 1,
+       "x": "A generosidade seletiva é uma tática de desarme."
+      }
+     ],
+     "dica": "Lustig devolveu 50 mil a Capone e ganhou 5 mil pela 'honestidade'."
+    }
+   ]
+  },
+  {
+   "nome": "Parte 3 · Leis 13 a 18",
+   "assuntos": [
+    {
+     "nome": "Lei 13 · Ao pedir ajuda, apele ao interesse, nunca à piedade ou à gratidão",
+     "texto": [
+      "Quem pede ajuda lembrando favores antigos ou despertando pena costuma ser ignorado. A Lei 13 manda mostrar o que o outro ganha ao ajudar.",
+      "Exemplo: por volta de 433 a.C., Corcira, em guerra com Corinto, pediu aliança a Atenas. Em vez de falar de gratidão ou justiça, mostrou que sua frota seria útil contra os rivais de Atenas, e conseguiu a aliança.",
+      "Greene observa que as pessoas são movidas pelo interesse próprio e gostam de parecer generosas. Por isso alguns preferem a chance de mostrar generosidade, e cabe descobrir qual dos dois move quem você vai procurar.",
+      "Para se defender: quando alguém apela à sua gratidão para pedir algo grande, separe a dívida antiga do pedido novo."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-3-leis-1-lei-13-ao-pedir-ajuda-ap-01",
+       "e": "A que a Lei 13 manda apelar ao pedir ajuda?",
+       "o": [
+        "À piedade",
+        "À gratidão por favores antigos",
+        "Ao interesse da outra pessoa",
+        "À justiça"
+       ],
+       "c": 2,
+       "x": "Mostre o que o outro ganha ao ajudar."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-13-ao-pedir-ajuda-ap-02",
+       "e": "Como Corcira conseguiu a aliança de Atenas?",
+       "o": [
+        "Lembrou os favores que já tinha prestado a Atenas",
+        "Mostrou que sua frota seria útil a Atenas",
+        "Pediu piedade pelas mortes que a guerra causou",
+        "Ofereceu pagar a Atenas um tributo anual em ouro"
+       ],
+       "c": 1,
+       "x": "O argumento do interesse funcionou onde a gratidão falharia."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-13-ao-pedir-ajuda-ap-03",
+       "e": "Contra qual cidade Corcira estava em guerra?",
+       "o": [
+        "Corinto",
+        "Esparta",
+        "Tebas",
+        "Pérsia"
+       ],
+       "c": 0,
+       "x": "Por volta de 433 a.C., Corcira pediu ajuda a Atenas contra Corinto."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-13-ao-pedir-ajuda-ap-04",
+       "e": "Além do interesse, o que move algumas pessoas a ajudar, segundo Greene?",
+       "o": [
+        "O medo de uma punição",
+        "A pena de quem está pedindo",
+        "A chance de parecer generosas",
+        "Uma obrigação legal de ajudar"
+       ],
+       "c": 2,
+       "x": "Cabe descobrir se a pessoa é movida pelo interesse ou pela vaidade da generosidade."
+      }
+     ],
+     "dica": "Corcira x Corinto: Atenas ajudou por interesse, não por gratidão."
+    },
+    {
+     "nome": "Lei 14 · Finja ser amigo, aja como espião",
+     "texto": [
+      "Conhecer o rival é essencial. A Lei 14 sugere obter informações em conversas sociais e amigáveis, com perguntas indiretas, em vez de perguntar às claras.",
+      "Greene descreve como as pessoas revelam mais do que querem quando estão à vontade. Uma das técnicas é fazer uma confidência, verdadeira ou inventada, para que o outro se sinta à vontade e retribua com uma confidência dele.",
+      "O próprio livro aponta o risco: se a espionagem for descoberta, a confiança se perde, e você pode receber informações falsas de propósito.",
+      "Para se defender: numa conversa descontraída com um concorrente, perceba quando as perguntas indiretas se repetem sobre o mesmo assunto."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-3-leis-1-lei-14-finja-ser-amigo-a-01",
+       "e": "Como a Lei 14 sugere obter informações sobre um rival?",
+       "o": [
+        "Contratando detetives para segui-lo",
+        "Perguntando diretamente o que ele planeja",
+        "Em conversas amigáveis, com perguntas indiretas",
+        "Lendo tudo o que os jornais dizem dele"
+       ],
+       "c": 2,
+       "x": "As pessoas revelam mais quando estão à vontade."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-14-finja-ser-amigo-a-02",
+       "e": "Qual técnica da Lei 14 leva o outro a revelar segredos?",
+       "o": [
+        "Fazer uma confidência para que ele retribua com outra",
+        "Pedir dinheiro emprestado para criar uma dívida",
+        "Elogiar em excesso até que ele baixe a guarda",
+        "Ameaçar revelar um segredo que ele guarda"
+       ],
+       "c": 0,
+       "x": "Uma confidência, verdadeira ou inventada, deixa o outro à vontade para retribuir."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-14-finja-ser-amigo-a-03",
+       "e": "Qual risco o livro aponta para essa tática?",
+       "o": [
+        "Acabar ficando amigo de verdade do rival",
+        "Perder tempo demais com conversas inúteis",
+        "Ser descoberto e receber pistas falsas",
+        "Ser processado por invasão de privacidade"
+       ],
+       "c": 2,
+       "x": "Espionagem descoberta destrói a confiança."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-14-finja-ser-amigo-a-04",
+       "e": "Qual sinal ajuda a perceber que alguém espiona você numa conversa?",
+       "o": [
+        "Muitos elogios ao seu trabalho e à sua equipe",
+        "Silêncio prolongado durante quase toda a conversa",
+        "Pressa para encerrar a conversa e ir embora",
+        "Perguntas indiretas repetidas sobre o mesmo assunto"
+       ],
+       "c": 3,
+       "x": "A curiosidade insistente num único ponto denuncia o objetivo."
+      }
+     ],
+     "dica": "Amigo na conversa, espião na intenção: confidência puxa confidência."
+    },
+    {
+     "nome": "Lei 15 · Aniquile totalmente o inimigo",
+     "texto": [
+      "Um inimigo poupado pela metade se recupera e busca vingança. A Lei 15 diz que, para não deixar brasas acesas, a vitória precisa ser completa: no sentido do livro, tirar do rival qualquer chance de voltar a ameaçar.",
+      "Exemplo contrário: na China do século 3 a.C., Xiang Yu teve Liu Bang nas mãos durante o banquete de Hongmen e o deixou escapar. Liu Bang se reorganizou, derrotou Xiang Yu e fundou a dinastia Han.",
+      "Greene cita também a imperatriz Wu Zetian, que eliminou um a um os rivais na corte até governar a China com poder absoluto.",
+      "No mundo atual, a lei pode ser lida de forma não violenta: resolver um conflito por inteiro, sem deixar pendências que voltem. O curso não endossa a leitura literal."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-3-leis-1-lei-15-aniquile-totalmen-01",
+       "e": "Por que a Lei 15 manda não poupar o inimigo pela metade?",
+       "o": [
+        "Porque a piedade é proibida por lei",
+        "Porque inimigos sempre fogem",
+        "Porque ele se recupera e busca vingança",
+        "Porque o público exige"
+       ],
+       "c": 2,
+       "x": "Brasas acesas voltam a pegar fogo."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-15-aniquile-totalmen-02",
+       "e": "Quem deixou Liu Bang escapar no banquete de Hongmen?",
+       "o": [
+        "Xiang Yu",
+        "Zhuge Liang",
+        "Zhao Kuangyin",
+        "Sun Tzu"
+       ],
+       "c": 0,
+       "x": "Liu Bang depois derrotou Xiang Yu e fundou a dinastia Han."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-15-aniquile-totalmen-03",
+       "e": "Que dinastia Liu Bang fundou?",
+       "o": [
+        "Song",
+        "Qin",
+        "Han",
+        "Ming"
+       ],
+       "c": 2,
+       "x": "Ao escapar de Xiang Yu, ele se reorganizou e venceu."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-15-aniquile-totalmen-04",
+       "e": "Qual imperatriz o livro cita como exemplo da Lei 15?",
+       "o": [
+        "Wu Zetian",
+        "Cixi",
+        "Catarina, a Grande",
+        "Elizabeth I"
+       ],
+       "c": 0,
+       "x": "Ela eliminou os rivais da corte até ter poder absoluto."
+      }
+     ],
+     "dica": "Xiang Yu poupou Liu Bang, que fundou a dinastia Han. Brasa acesa volta a queimar."
+    },
+    {
+     "nome": "Lei 16 · Use a ausência para aumentar o respeito e a honra",
+     "texto": [
+      "O que é escasso vale mais. A Lei 16 diz que, depois de conquistar um lugar, aparecer demais desgasta a imagem, e uma ausência bem calculada faz os outros sentirem a sua falta.",
+      "O exemplo é Deioces, na antiga Média. Respeitado como juiz justo, ele parou de julgar. O caos voltou, e o povo pediu que governasse. Ele aceitou, mas passou a viver recluso num palácio, visto por poucos, e se tornou rei.",
+      "A exceção é importante: a ausência só funciona depois que você estabeleceu presença. No começo, é preciso ser visto. Quem some cedo demais é esquecido.",
+      "Para se defender: não confunda sumiço estratégico com desinteresse, e não aumente o valor de alguém só porque ficou raro."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-3-leis-1-lei-16-use-a-ausencia-pa-01",
+       "e": "Qual princípio sustenta a Lei 16?",
+       "o": [
+        "Quem não é visto não é lembrado",
+        "A presença constante gera confiança",
+        "O líder deve estar sempre visível",
+        "O que é escasso vale mais"
+       ],
+       "c": 3,
+       "x": "Uma ausência calculada faz sentirem a sua falta."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-16-use-a-ausencia-pa-02",
+       "e": "Como Deioces se tornou rei da Média?",
+       "o": [
+        "Parou de julgar, o caos voltou e o povo pediu que governasse",
+        "Venceu uma guerra contra os persas e tomou o trono",
+        "Herdou o trono do pai depois de uma longa regência",
+        "Casou-se com a rainha e passou a governar com ela"
+       ],
+       "c": 0,
+       "x": "Depois, passou a viver recluso e visto por poucos."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-16-use-a-ausencia-pa-03",
+       "e": "Quando a ausência funciona, segundo a lei?",
+       "o": [
+        "Desde o primeiro dia no novo lugar",
+        "Somente em tempos de guerra ou de crise",
+        "Só depois que você estabeleceu presença",
+        "Apenas para reis e governantes"
+       ],
+       "c": 2,
+       "x": "Quem some cedo demais é esquecido."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-16-use-a-ausencia-pa-04",
+       "e": "Como Deioces passou a viver depois de se tornar rei?",
+       "o": [
+        "Viajando pelas cidades do reino",
+        "Recluso num palácio, visto por poucos",
+        "Julgando os casos em praça pública",
+        "No exílio, longe da capital"
+       ],
+       "c": 1,
+       "x": "A reclusão aumentou o respeito por ele."
+      }
+     ],
+     "dica": "Deioces: sumiu, fez falta, virou rei. Ausência só depois de presença."
+    },
+    {
+     "nome": "Lei 17 · Mantenha os outros em suspense: seja imprevisível",
+     "texto": [
+      "As pessoas se sentem seguras quando conseguem prever o comportamento de alguém. A Lei 17 diz que quem age de forma inesperada deixa os outros inseguros e na defensiva, e assim ganha poder sobre eles.",
+      "O exemplo é Bobby Fischer no campeonato mundial de xadrez de 1972, em Reykjavik, contra Boris Spassky. Fischer atrasava, reclamava de tudo, ameaçava não jogar e fazia lances inesperados. Spassky se desestabilizou, e Fischer venceu.",
+      "A imprevisibilidade também serve a quem está em desvantagem: um movimento sem padrão claro confunde quem é mais forte.",
+      "O excesso tem custo: quem só é imprevisível perde a confiança dos aliados. Para se defender, mantenha a própria calma e concentre-se no que você controla."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-3-leis-1-lei-17-mantenha-os-outro-01",
+       "e": "Por que a imprevisibilidade dá poder, segundo a Lei 17?",
+       "o": [
+        "Faz todos confiarem mais em você",
+        "Evita qualquer conflito com os rivais",
+        "Mostra honestidade e transparência",
+        "Deixa os outros inseguros e na defensiva"
+       ],
+       "c": 3,
+       "x": "Quem não consegue prever você fica sem chão."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-17-mantenha-os-outro-02",
+       "e": "Qual partida o livro usa como exemplo da Lei 17?",
+       "o": [
+        "Kasparov contra o Deep Blue",
+        "Karpov contra Kasparov",
+        "Capablanca contra Alekhine",
+        "Fischer contra Spassky em 1972"
+       ],
+       "c": 3,
+       "x": "O comportamento errático de Fischer desestabilizou Spassky."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-17-mantenha-os-outro-03",
+       "e": "Onde foi disputado o campeonato Fischer x Spassky?",
+       "o": [
+        "Reykjavik",
+        "Moscou",
+        "Nova York",
+        "Buenos Aires"
+       ],
+       "c": 0,
+       "x": "O mundial foi em Reykjavik, na Islândia, em 1972."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-17-mantenha-os-outro-04",
+       "e": "Qual custo do excesso de imprevisibilidade o curso aponta?",
+       "o": [
+        "Perder a confiança dos aliados",
+        "Ficar famoso demais",
+        "Ganhar inimigos poderosos demais",
+        "Ficar sem dinheiro"
+       ],
+       "c": 0,
+       "x": "Aliados precisam de algum grau de previsibilidade."
+      }
+     ],
+     "dica": "Fischer x Spassky, Reykjavik 1972: o imprevisível venceu."
+    },
+    {
+     "nome": "Lei 18 · Não se isole em fortalezas",
+     "texto": [
+      "Isolar-se para se proteger parece seguro, mas tira de você as informações e os aliados de que precisa. A Lei 18 diz que o isolamento é perigoso: quem se fecha não percebe as ameaças que se formam.",
+      "Exemplo contrário: Qin Shi Huang, o primeiro imperador da China, viveu cada vez mais recluso nos palácios, com medo de atentados, e foi perdendo o controle do que acontecia no império.",
+      "Exemplo a favor: Luís XIV levou a nobreza para Versalhes e governou cercado da corte. Assim, sabia o que se passava e mantinha os possíveis rivais sob seus olhos.",
+      "Para se defender: quando estiver sob pressão, a tendência de se fechar aumenta. É justamente aí que vale circular, ouvir e manter contatos."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-3-leis-1-lei-18-nao-se-isole-em-f-01",
+       "e": "Por que o isolamento é perigoso, segundo a Lei 18?",
+       "o": [
+        "Gera inveja em quem fica do lado de fora",
+        "Tira as informações e os aliados",
+        "Custa caro manter guardas e muralhas",
+        "Cansa quem precisa viver trancado"
+       ],
+       "c": 1,
+       "x": "Quem se fecha não percebe as ameaças que se formam."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-18-nao-se-isole-em-f-02",
+       "e": "Qual governante o livro usa como exemplo do perigo do isolamento?",
+       "o": [
+        "Luís XIV",
+        "Zhao Kuangyin",
+        "Qin Shi Huang",
+        "Elizabeth I"
+       ],
+       "c": 2,
+       "x": "Recluso por medo de atentados, foi perdendo o controle do império."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-18-nao-se-isole-em-f-03",
+       "e": "Como Luís XIV aplicou a Lei 18?",
+       "o": [
+        "Fechou-se num castelo isolado, longe dos nobres",
+        "Viajou pela Europa para conhecer outros reis",
+        "Levou a nobreza para perto de si, em Versalhes",
+        "Dissolveu a corte para cortar os gastos do reino"
+       ],
+       "c": 2,
+       "x": "Assim, mantinha os possíveis rivais sob seus olhos."
+      },
+      {
+       "id": "48-leis-parte-3-leis-1-lei-18-nao-se-isole-em-f-04",
+       "e": "Quando a tendência a se isolar aumenta, segundo o curso?",
+       "o": [
+        "Sob pressão",
+        "Em momentos de vitória",
+        "Nas férias",
+        "No início da carreira"
+       ],
+       "c": 0,
+       "x": "É justamente sob pressão que vale circular e ouvir."
+      }
+     ],
+     "dica": "Qin Shi Huang trancado perdeu o império; Luís XIV em Versalhes vigiava todos."
+    }
+   ]
+  },
+  {
+   "nome": "Parte 4 · Leis 19 a 24",
+   "assuntos": [
+    {
+     "nome": "Lei 19 · Saiba com quem está lidando: não ofenda a pessoa errada",
+     "texto": [
+      "Pessoas diferentes reagem de formas diferentes à mesma tática. A Lei 19 manda avaliar bem com quem se lida antes de agir, porque ofender a pessoa errada pode custar caro.",
+      "Greene descreve cinco tipos perigosos: o arrogante e orgulhoso, que reage com fúria a qualquer desfeita; o inseguro, que se vinga em pequenas doses; o desconfiado, que vê inimigos em todo lugar; a serpente de memória longa, que espera anos para revidar; e a pessoa simples e pouco imaginativa, que não morde a isca e faz você perder tempo.",
+      "Nunca confie só no instinto: observe o histórico de cada um antes de enganá-lo, provocá-lo ou pedir algo.",
+      "Para se defender: conhecer esses tipos também ajuda a entender reações exageradas e a não provocar quem guarda rancor."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-4-leis-1-lei-19-saiba-com-quem-es-01",
+       "e": "O que a Lei 19 manda fazer antes de agir?",
+       "o": [
+        "Avaliar bem com quem se está lidando",
+        "Agir rápido para surpreender o outro",
+        "Tratar todos exatamente do mesmo jeito",
+        "Consultar um superior antes de tudo"
+       ],
+       "c": 0,
+       "x": "A mesma tática dá resultados diferentes com pessoas diferentes."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-19-saiba-com-quem-es-02",
+       "e": "Qual destes é um dos cinco tipos perigosos descritos por Greene?",
+       "o": [
+        "A serpente de memória longa",
+        "O amigo leal e prestativo",
+        "O mestre generoso e paciente",
+        "O rival declarado e franco"
+       ],
+       "c": 0,
+       "x": "Ela espera anos para revidar."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-19-saiba-com-quem-es-03",
+       "e": "Qual tipo reage à desfeita se vingando em pequenas doses?",
+       "o": [
+        "O arrogante",
+        "O desconfiado",
+        "O inseguro",
+        "O simples"
+       ],
+       "c": 2,
+       "x": "O arrogante explode; o inseguro se vinga aos poucos."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-19-saiba-com-quem-es-04",
+       "e": "Por que a pessoa simples e pouco imaginativa é perigosa para quem quer enganá-la?",
+       "o": [
+        "Não morde a isca e faz você perder tempo",
+        "Revida qualquer ofensa com violência",
+        "É desconfiada demais de todo mundo",
+        "Conta tudo o que ouve a todos"
+       ],
+       "c": 0,
+       "x": "As táticas sutis não fazem efeito nela."
+      }
+     ],
+     "dica": "Cinco perigosos: arrogante, inseguro, desconfiado, serpente de memória longa e o simples."
+    },
+    {
+     "nome": "Lei 20 · Não se comprometa com ninguém",
+     "texto": [
+      "Quem toma partido cedo perde a liberdade e vira alvo do lado contrário. A Lei 20 diz para manter a independência e deixar que os outros disputem o seu apoio.",
+      "O exemplo é Elizabeth I da Inglaterra. Ela nunca se casou e manteve vários pretendentes de casas reais em disputa por anos. Assim, usava a esperança de um casamento como moeda diplomática sem se submeter a ninguém.",
+      "Ficar acima das disputas também faz os outros virem até você em busca de mediação, o que aumenta seu poder.",
+      "O risco é parecer desleal demais e acabar sem aliado nenhum. Para se defender, desconfie de quem promete apoio a todos os lados."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-4-leis-1-lei-20-nao-se-comprometa-01",
+       "e": "Qual é o perigo de tomar partido cedo, segundo a Lei 20?",
+       "o": [
+        "Ganhar amigos demais para administrar",
+        "Perder a liberdade e virar alvo",
+        "Ficar famoso antes da hora certa",
+        "Ser promovido cedo demais e errar"
+       ],
+       "c": 1,
+       "x": "A lei manda manter a independência."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-20-nao-se-comprometa-02",
+       "e": "Como Elizabeth I aplicou a Lei 20?",
+       "o": [
+        "Casou-se com um rei espanhol para selar a paz",
+        "Abdicou em favor da prima Maria Stuart",
+        "Nunca se casou e manteve vários pretendentes em disputa",
+        "Aliou-se para sempre à França contra a Espanha"
+       ],
+       "c": 2,
+       "x": "A esperança de casamento virou moeda diplomática."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-20-nao-se-comprometa-03",
+       "e": "Que vantagem extra tem quem fica acima das disputas?",
+       "o": [
+        "Não precisa trabalhar para manter o lugar",
+        "Nunca é criticado por nenhum dos lados",
+        "Ganha todas as disputas sem lutar",
+        "Os outros vêm até ele em busca de mediação"
+       ],
+       "c": 3,
+       "x": "O mediador ganha influência sobre os dois lados."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-20-nao-se-comprometa-04",
+       "e": "Qual risco da Lei 20 o curso aponta?",
+       "o": [
+        "Casar-se cedo demais por conveniência",
+        "Ficar rico demais e atrair ladrões",
+        "Ser invejado pelos próprios parentes",
+        "Parecer desleal e ficar sem nenhum aliado"
+       ],
+       "c": 3,
+       "x": "Neutralidade em excesso pode isolar."
+      }
+     ],
+     "dica": "Elizabeth I nunca casou: pretendentes em disputa, rainha livre."
+    },
+    {
+     "nome": "Lei 21 · Faça-se de bobo para pegar os bobos: pareça mais tolo que o alvo",
+     "texto": [
+      "Ninguém gosta de se sentir menos inteligente do que o outro. A Lei 21 diz que, ao parecer um pouco mais ingênuo que o alvo, você o deixa confiante e desatento às suas reais intenções.",
+      "Fingir menos inteligência, menos gosto ou menos ambição faz o outro baixar a guarda e até sentir simpatia. Quem se acha esperto demais não desconfia de quem parece simples.",
+      "Greene lembra que a aparência de tolice não deve ser exagerada a ponto de prejudicar sua reputação nos assuntos em que você precisa ser respeitado.",
+      "Para se defender: quem parece ingênuo demais numa negociação importante pode estar só deixando você confiante."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-4-leis-1-lei-21-faca-se-de-bobo-p-01",
+       "e": "Qual é a ideia da Lei 21?",
+       "o": [
+        "Mostrar logo que você é o mais inteligente da sala",
+        "Nunca negociar com pessoas que parecem bobas",
+        "Imitar o alvo em tudo para ganhar a simpatia dele",
+        "Parecer mais tolo que o alvo para que ele baixe a guarda"
+       ],
+       "c": 3,
+       "x": "Ninguém gosta de se sentir menos inteligente; parecer ingênuo desarma."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-21-faca-se-de-bobo-p-02",
+       "e": "Por que a tática funciona, segundo o livro?",
+       "o": [
+        "Todos admiram a ingenuidade nos negócios",
+        "Os tolos são sempre mais confiáveis",
+        "Ninguém tem coragem de mentir para um tolo",
+        "Ninguém gosta de se sentir menos esperto"
+       ],
+       "c": 3,
+       "x": "Quem se acha mais esperto fica confiante e desatento."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-21-faca-se-de-bobo-p-03",
+       "e": "Qual limite Greene impõe a essa tática?",
+       "o": [
+        "Só usar a tática com amigos próximos",
+        "Não exagerar a ponto de manchar a reputação",
+        "Usar a tática apenas uma vez na vida",
+        "Nunca usar a tática no trabalho"
+       ],
+       "c": 1,
+       "x": "Você precisa continuar respeitado nos assuntos importantes."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-21-faca-se-de-bobo-p-04",
+       "e": "Que sinal deve deixar você alerta numa negociação importante?",
+       "o": [
+        "A outra parte faz muitas perguntas",
+        "A outra parte está atrasada",
+        "A outra parte parece ingênua demais",
+        "A outra parte traz um advogado"
+       ],
+       "c": 2,
+       "x": "A ingenuidade aparente pode ser a tática da Lei 21."
+      }
+     ],
+     "dica": "Pareça mais bobo que o esperto: ele baixa a guarda."
+    },
+    {
+     "nome": "Lei 22 · Use a tática da rendição: transforme fraqueza em poder",
+     "texto": [
+      "Quando você é mais fraco, lutar só por honra pode destruí-lo. A Lei 22 manda se render na aparência, ganhar tempo e esperar a chance de virar o jogo. A rendição tira do vencedor o prazer e o motivo de continuar atacando.",
+      "O exemplo é Bertolt Brecht, chamado em 1947 a depor no comitê de atividades antiamericanas do Congresso dos Estados Unidos. Em vez de enfrentar o comitê, foi cortês e deu respostas vagas e evasivas. Foi liberado e logo deixou o país.",
+      "Render-se não é desistir: é guardar forças e observar o adversário de perto.",
+      "Para se defender: um rival que cede rápido demais pode estar só ganhando tempo."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-4-leis-1-lei-22-use-a-tatica-da-r-01",
+       "e": "O que a Lei 22 manda fazer quando você é o mais fraco?",
+       "o": [
+        "Lutar até o fim por honra, mesmo sem chance",
+        "Render-se na aparência e esperar a chance de virar o jogo",
+        "Fugir para sempre e começar de novo em outro lugar",
+        "Pedir piedade ao vencedor e aceitar suas condições"
+       ],
+       "c": 1,
+       "x": "A rendição tira do vencedor o motivo de continuar atacando."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-22-use-a-tatica-da-r-02",
+       "e": "Qual exemplo o livro usa para a Lei 22?",
+       "o": [
+        "Galileu diante do tribunal da Inquisição",
+        "Napoleão no exílio na ilha de Elba",
+        "Tesla diante da promessa de Edison",
+        "Brecht diante do Congresso americano"
+       ],
+       "c": 3,
+       "x": "Brecht foi cortês e evasivo, saiu ileso e deixou o país."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-22-use-a-tatica-da-r-03",
+       "e": "Em que ano Brecht depôs no comitê?",
+       "o": [
+        "1933",
+        "1955",
+        "1947",
+        "1961"
+       ],
+       "c": 2,
+       "x": "Foi em 1947, no comitê de atividades antiamericanas."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-22-use-a-tatica-da-r-04",
+       "e": "Segundo o curso, render-se nesse sentido significa:",
+       "o": [
+        "Desistir de vez dos próprios objetivos",
+        "Guardar forças e observar o adversário de perto",
+        "Mudar de lado de vez e servir ao vencedor",
+        "Pedir desculpas em público pelos erros"
+       ],
+       "c": 1,
+       "x": "A rendição é uma tática, não uma desistência."
+      }
+     ],
+     "dica": "Brecht em 1947: cortês, vago, liberado. Render-se para virar o jogo."
+    },
+    {
+     "nome": "Lei 23 · Concentre suas forças",
+     "texto": [
+      "Espalhar energia e recursos por muitas frentes enfraquece. A Lei 23 manda concentrar forças num ponto, num objetivo ou numa fonte de poder, porque a intensidade vence a dispersão.",
+      "O exemplo é a família Rothschild. No século 19, os irmãos montaram bancos em várias capitais da Europa, mas mantiveram os negócios e os casamentos dentro da família, concentrando o poder e a confiança num só grupo.",
+      "Greene também aconselha procurar um único patrono forte, em vez de servir a vários ao mesmo tempo.",
+      "Para se defender: cuidado com propostas que tiram você do seu ponto forte para várias frentes ao mesmo tempo."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-4-leis-1-lei-23-concentre-suas-fo-01",
+       "e": "Qual é a ideia central da Lei 23?",
+       "o": [
+        "A intensidade vence a dispersão",
+        "Quanto mais frentes, melhor",
+        "Diversificar sempre",
+        "Delegar tudo"
+       ],
+       "c": 0,
+       "x": "Concentrar forças num ponto dá mais poder."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-23-concentre-suas-fo-02",
+       "e": "Qual família o livro usa como exemplo da Lei 23?",
+       "o": [
+        "Médici",
+        "Rothschild",
+        "Borgia",
+        "Habsburgo"
+       ],
+       "c": 1,
+       "x": "Os negócios e casamentos ficaram dentro da família."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-23-concentre-suas-fo-03",
+       "e": "Que conselho a lei dá sobre patronos?",
+       "o": [
+        "Procurar um único patrono forte",
+        "Servir a vários patronos",
+        "Nunca ter patrono",
+        "Trocar de patrono todo ano"
+       ],
+       "c": 0,
+       "x": "Servir a vários ao mesmo tempo dispersa a lealdade."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-23-concentre-suas-fo-04",
+       "e": "O que os Rothschild mantiveram dentro da família?",
+       "o": [
+        "Apenas o dinheiro do banco",
+        "Apenas os segredos do negócio",
+        "Apenas os títulos de nobreza",
+        "Os negócios e os casamentos"
+       ],
+       "c": 3,
+       "x": "Assim concentraram o poder e a confiança num só grupo."
+      }
+     ],
+     "dica": "Rothschild: bancos em toda a Europa, poder numa só família."
+    },
+    {
+     "nome": "Lei 24 · Seja o cortesão perfeito",
+     "texto": [
+      "Num ambiente em que o poder depende de agradar quem está no topo, o cortesão hábil prospera. Greene se inspira no 'Livro do Cortesão', de Baldassare Castiglione (1528).",
+      "Algumas regras: evitar a ostentação, não falar demais de si, nunca ser o portador de más notícias, não se aproximar demais nem ficar distante demais do mestre, e adaptar o estilo a cada pessoa.",
+      "A elegância deve parecer natural: Castiglione chama de sprezzatura a arte de fazer o difícil parecer fácil, ideia que volta na Lei 30.",
+      "Para se defender: num ambiente desses, observe quem sabe ler o clima da sala e quem só bajula; o bom cortesão é sutil."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-4-leis-1-lei-24-seja-o-cortesao-p-01",
+       "e": "Em que livro Greene se inspira na Lei 24?",
+       "o": [
+        "O Príncipe, de Maquiavel",
+        "A Arte da Guerra, de Sun Tzu",
+        "Da Guerra, de Carl von Clausewitz",
+        "O Livro do Cortesão, de Castiglione"
+       ],
+       "c": 3,
+       "x": "Baldassare Castiglione publicou o livro em 1528."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-24-seja-o-cortesao-p-02",
+       "e": "Qual destas é uma regra do cortesão perfeito?",
+       "o": [
+        "Exibir sempre a riqueza",
+        "Falar muito de si",
+        "Ficar o mais perto possível do mestre o tempo todo",
+        "Nunca ser o portador de más notícias"
+       ],
+       "c": 3,
+       "x": "Quem traz más notícias fica associado a elas."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-24-seja-o-cortesao-p-03",
+       "e": "O que Castiglione chama de sprezzatura?",
+       "o": [
+        "Desprezar os inferiores",
+        "Falar várias línguas",
+        "Fazer o difícil parecer fácil",
+        "Esconder a origem humilde"
+       ],
+       "c": 2,
+       "x": "A elegância deve parecer natural."
+      },
+      {
+       "id": "48-leis-parte-4-leis-1-lei-24-seja-o-cortesao-p-04",
+       "e": "Qual distância do mestre o bom cortesão mantém?",
+       "o": [
+        "Sempre o mais perto possível",
+        "Sempre o mais longe possível",
+        "Depende só do salário que recebe",
+        "Nem perto demais, nem distante demais"
+       ],
+       "c": 3,
+       "x": "Próximo demais irrita; distante demais é esquecido."
+      }
+     ],
+     "dica": "Cortesão: sem ostentação, sem más notícias, nem perto nem longe demais."
+    }
+   ]
+  },
+  {
+   "nome": "Parte 5 · Leis 25 a 30",
+   "assuntos": [
+    {
+     "nome": "Lei 25 · Recrie-se",
+     "texto": [
+      "Não aceite o papel que a sociedade dá a você. A Lei 25 manda criar uma identidade própria que chame atenção e nunca canse o público, como um ator que escolhe o próprio personagem.",
+      "Júlio César é o exemplo de líder teatral: sabia encenar grandes gestos e aparições, e o povo o via como uma figura maior que a vida.",
+      "Outro exemplo é a escritora George Sand, nome adotado por Aurore Dupin. Ela usava roupas masculinas e um pseudônimo de homem, e com essa persona ganhou espaço num meio literário fechado às mulheres.",
+      "A recriação exige domínio de si: controlar as emoções em público e saber o efeito de cada gesto. Para se defender, lembre que a imagem pública de alguém é, em boa parte, construída."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-5-leis-2-lei-25-recrie-se-01",
+       "e": "O que a Lei 25 manda fazer com o papel que a sociedade dá a você?",
+       "o": [
+        "Recusá-lo e criar um personagem próprio",
+        "Aceitá-lo com humildade e paciência",
+        "Imitar o papel que o chefe escolheu",
+        "Escondê-lo de todos à sua volta"
+       ],
+       "c": 0,
+       "x": "Como um ator, você escolhe o próprio personagem."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-25-recrie-se-02",
+       "e": "Qual nome verdadeiro da escritora George Sand?",
+       "o": [
+        "Ninon de Lenclos",
+        "Lola Montez",
+        "Aurore Dupin",
+        "Marie Curie"
+       ],
+       "c": 2,
+       "x": "Ela adotou um pseudônimo e uma persona masculina."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-25-recrie-se-03",
+       "e": "Que governante romano o livro usa como exemplo de líder teatral?",
+       "o": [
+        "Nero",
+        "Coriolano",
+        "Augusto",
+        "Júlio César"
+       ],
+       "c": 3,
+       "x": "César encenava grandes gestos e aparições."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-25-recrie-se-04",
+       "e": "O que a recriação exige, segundo a lei?",
+       "o": [
+        "Muito dinheiro para mudar a imagem",
+        "Domínio de si e das emoções em público",
+        "Mudar de país e começar do zero",
+        "Um padrinho poderoso que apresente você"
+       ],
+       "c": 1,
+       "x": "É preciso saber o efeito de cada gesto."
+      }
+     ],
+     "dica": "Aurore Dupin virou George Sand: escolha o seu personagem."
+    },
+    {
+     "nome": "Lei 26 · Mantenha as mãos limpas",
+     "texto": [
+      "Erros e tarefas sujas precisam parecer obra de outra pessoa. A Lei 26 diz para preservar a própria imagem usando bodes expiatórios e intermediários.",
+      "O exemplo é César Bórgia. Ele usou o duro Remirro de Orco para pacificar a Romanha com violência. Quando o povo passou a odiar Remirro, Bórgia o mandou executar e exibir o corpo em Cesena, em 1502, aparecendo como o libertador.",
+      "Greene chama o intermediário de 'pata do gato', lembrando a fábula do macaco que usa a pata do gato para tirar castanhas do fogo: o gato se queima e o macaco come.",
+      "Para se defender: se alguém insiste para que você faça o trabalho desagradável em nome dele, pergunte quem vai levar a culpa se der errado."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-5-leis-2-lei-26-mantenha-as-maos-01",
+       "e": "Qual é a ideia da Lei 26?",
+       "o": [
+        "Assumir a culpa pelos erros da equipe para ganhar lealdade",
+        "Fazer pessoalmente todas as tarefas difíceis e desagradáveis",
+        "Fazer os erros e tarefas sujas parecerem obra de outra pessoa",
+        "Evitar qualquer conflito, mesmo quando é necessário agir"
+       ],
+       "c": 2,
+       "x": "Bodes expiatórios e intermediários preservam a imagem."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-26-mantenha-as-maos-02",
+       "e": "Quem César Bórgia usou e depois sacrificou para pacificar a Romanha?",
+       "o": [
+        "Nicolau Maquiavel",
+        "Remirro de Orco",
+        "Lourenço de Médici",
+        "Savonarola"
+       ],
+       "c": 1,
+       "x": "Bórgia o executou quando o povo passou a odiá-lo."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-26-mantenha-as-maos-03",
+       "e": "Onde o corpo de Remirro de Orco foi exibido?",
+       "o": [
+        "Em Roma",
+        "Em Florença",
+        "Em Veneza",
+        "Em Cesena"
+       ],
+       "c": 3,
+       "x": "Foi em 1502, e Bórgia apareceu como libertador."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-26-mantenha-as-maos-04",
+       "e": "O que significa a 'pata do gato' na Lei 26?",
+       "o": [
+        "Um ataque rápido e silencioso contra o rival",
+        "Um amigo leal que nunca abandona você",
+        "Um intermediário que corre o risco no seu lugar",
+        "Uma fuga discreta antes que o perigo chegue"
+       ],
+       "c": 2,
+       "x": "Na fábula, o gato se queima e o macaco come as castanhas."
+      }
+     ],
+     "dica": "Bórgia usou Remirro e o exibiu em Cesena: a pata do gato se queima."
+    },
+    {
+     "nome": "Lei 27 · Use a necessidade de acreditar para criar seguidores",
+     "texto": [
+      "As pessoas têm um forte desejo de acreditar em algo. A Lei 27 descreve como charlatães e líderes exploraram esse desejo para criar grupos de seguidores fiéis.",
+      "Greene aponta cinco passos: manter a mensagem vaga e simples; dar ênfase ao visual e ao sensorial; imitar as formas de uma religião, com rituais e hierarquia; esconder de onde vem o dinheiro; e criar um 'nós contra eles' para unir o grupo.",
+      "Promessas grandes e vagas atraem mais do que propostas claras, porque cada pessoa enche o vazio com o próprio desejo.",
+      "Esta lei é sobretudo um alerta. Para se defender: promessas vagas, rituais, segredo sobre o dinheiro e um inimigo comum, juntos, são sinais clássicos de manipulação."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-5-leis-2-lei-27-use-a-necessidade-01",
+       "e": "Que desejo humano a Lei 27 explora?",
+       "o": [
+        "O de ficar rico logo",
+        "O de viajar pelo mundo",
+        "O de acreditar em algo",
+        "O de ser lembrado"
+       ],
+       "c": 2,
+       "x": "Charlatães usam esse desejo para criar seguidores."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-27-use-a-necessidade-02",
+       "e": "Qual destes é um dos cinco passos descritos por Greene?",
+       "o": [
+        "Esconder de onde vem o dinheiro",
+        "Publicar as contas do grupo",
+        "Explicar tudo em detalhes",
+        "Evitar símbolos visuais"
+       ],
+       "c": 0,
+       "x": "O segredo sobre a renda é um dos passos."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-27-use-a-necessidade-03",
+       "e": "Por que promessas vagas atraem mais, segundo a lei?",
+       "o": [
+        "Porque são mais baratas de cumprir",
+        "Cada um preenche o vazio com o seu desejo",
+        "Porque são mais honestas que as claras",
+        "Porque ninguém consegue entendê-las"
+       ],
+       "c": 1,
+       "x": "O vago deixa espaço para a imaginação de cada um."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-27-use-a-necessidade-04",
+       "e": "Para que serve o 'nós contra eles', segundo a lei?",
+       "o": [
+        "Para unir o grupo",
+        "Para atrair novos inimigos",
+        "Para pedir dinheiro",
+        "Para encerrar o grupo"
+       ],
+       "c": 0,
+       "x": "Um inimigo comum fortalece a coesão dos seguidores."
+      }
+     ],
+     "dica": "Seita em 5 passos: vago, visual, ritual, dinheiro escondido, nós contra eles."
+    },
+    {
+     "nome": "Lei 28 · Aja com ousadia",
+     "texto": [
+      "A hesitação abre brechas e mostra insegurança. A Lei 28 diz que, se for agir, aja com ousadia: o ousado inspira respeito e até medo, e esconde as próprias falhas.",
+      "Greene observa que os erros cometidos com ousadia são corrigidos com mais ousadia, enquanto a timidez convida o adversário a avançar.",
+      "A ousadia também ajuda em negociações: quem pede mais com segurança costuma conseguir mais do que quem pede pouco com medo.",
+      "A ousadia não substitui o planejamento (Lei 29). Para se defender, não confunda segurança na voz com competência."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-5-leis-2-lei-28-aja-com-ousadia-01",
+       "e": "O que a hesitação provoca, segundo a Lei 28?",
+       "o": [
+        "Abre brechas e mostra insegurança",
+        "Gera respeito pela prudência",
+        "Evita os erros mais graves",
+        "Desarma o adversário mais forte"
+       ],
+       "c": 0,
+       "x": "O ousado inspira respeito; o tímido convida o ataque."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-28-aja-com-ousadia-02",
+       "e": "Como corrigir um erro cometido com ousadia, segundo Greene?",
+       "o": [
+        "Com mais ousadia",
+        "Com um pedido de desculpas",
+        "Recuando de vez",
+        "Esperando passar"
+       ],
+       "c": 0,
+       "x": "A timidez depois do erro só piora a situação."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-28-aja-com-ousadia-03",
+       "e": "O que a ousadia faz em negociações, segundo a lei?",
+       "o": [
+        "Quem pede menos sempre sai ganhando no fim",
+        "Quem pede mais com segurança costuma conseguir mais",
+        "A ousadia irrita a outra parte e faz perder",
+        "Não faz diferença nenhuma no resultado final"
+       ],
+       "c": 1,
+       "x": "A segurança no pedido influencia o resultado."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-28-aja-com-ousadia-04",
+       "e": "Qual cuidado o curso aponta sobre a ousadia?",
+       "o": [
+        "Ela não substitui o planejamento",
+        "Ela só vale para militares",
+        "Ela deve ser evitada sempre",
+        "Ela funciona só entre amigos"
+       ],
+       "c": 0,
+       "x": "A Lei 29 manda planejar até o fim."
+      }
+     ],
+     "dica": "Ousadia corrige o erro ousado; timidez convida o ataque."
+    },
+    {
+     "nome": "Lei 29 · Planeje até o fim",
+     "texto": [
+      "O fim é tudo. A Lei 29 manda planejar até o final, prevendo as consequências, os obstáculos e as reviravoltas, para não ser levado pelas circunstâncias nem deixar outros colherem o fruto do seu esforço.",
+      "Muitos fracassos, diz Greene, vêm de quem planeja só o começo e se deixa levar pela empolgação da primeira vitória, sem pensar no que vem depois.",
+      "Com o fim claro, fica mais fácil dizer não a oportunidades que desviam do objetivo e reagir com calma aos imprevistos.",
+      "Para se defender: diante de uma proposta animadora, pergunte o que acontece no fim e quem fica com o resultado."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-5-leis-2-lei-29-planeje-ate-o-fim-01",
+       "e": "O que a Lei 29 manda prever no plano?",
+       "o": [
+        "As consequências, os obstáculos e as reviravoltas até o fim",
+        "Apenas o primeiro passo, deixando o resto para depois",
+        "Só o lucro imediato que o plano pode trazer",
+        "Apenas os riscos financeiros envolvidos no plano"
+       ],
+       "c": 0,
+       "x": "O fim é tudo."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-29-planeje-ate-o-fim-02",
+       "e": "De onde vêm muitos fracassos, segundo Greene?",
+       "o": [
+        "De planejar demais e acabar perdendo o momento de agir",
+        "Da falta de sorte nos momentos decisivos",
+        "De planejar só o começo e se empolgar com a primeira vitória",
+        "De ter aliados demais opinando sobre o plano"
+       ],
+       "c": 2,
+       "x": "Quem não pensa no depois é levado pelas circunstâncias."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-29-planeje-ate-o-fim-03",
+       "e": "Que vantagem tem quem tem o fim claro?",
+       "o": [
+        "Nunca mais enfrentar imprevistos no caminho",
+        "Não precisar de aliados para chegar lá",
+        "Poder agir sempre por impulso, sem medo",
+        "Recusar oportunidades que desviam do objetivo"
+       ],
+       "c": 3,
+       "x": "O objetivo final serve de filtro para as decisões."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-29-planeje-ate-o-fim-04",
+       "e": "Qual pergunta ajuda a se defender, segundo o curso?",
+       "o": [
+        "Quanto custa para começar o projeto?",
+        "Quem fica com o resultado no fim?",
+        "Quem mais está participando disso?",
+        "Quando exatamente o projeto começa?"
+       ],
+       "c": 1,
+       "x": "Planejar até o fim protege de quem colhe o seu esforço."
+      }
+     ],
+     "dica": "O fim é tudo: planeje até o resultado e quem fica com ele."
+    },
+    {
+     "nome": "Lei 30 · Faça suas conquistas parecerem fáceis",
+     "texto": [
+      "Mostrar o suor e o esforço reduz a admiração. A Lei 30 manda esconder o trabalho e os truques, para que os feitos pareçam naturais e quase mágicos.",
+      "O livro retoma a sprezzatura de Castiglione, a arte de fazer o difícil parecer fácil, e cita mágicos como Houdini, que escondiam os anos de treino por trás de cada número.",
+      "Revelar os truques tira o mistério e ensina os outros a fazer o mesmo. Por isso a lei manda guardar o segredo de como as coisas são feitas.",
+      "Para se defender: o que parece fácil para alguém quase sempre esconde preparo; não se compare com a aparência de facilidade."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-5-leis-2-lei-30-faca-suas-conquis-01",
+       "e": "O que a Lei 30 manda esconder?",
+       "o": [
+        "O esforço e os truques dos feitos",
+        "Os resultados que você alcançou",
+        "Os aliados que ajudaram você",
+        "Os erros que os outros cometeram"
+       ],
+       "c": 0,
+       "x": "Feitos que parecem fáceis causam mais admiração."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-30-faca-suas-conquis-02",
+       "e": "Qual mágico o livro cita como exemplo da Lei 30?",
+       "o": [
+        "Merlin",
+        "Houdini",
+        "Cagliostro",
+        "David Copperfield"
+       ],
+       "c": 1,
+       "x": "Ele escondia anos de treino por trás dos números."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-30-faca-suas-conquis-03",
+       "e": "Por que não revelar os truques, segundo a lei?",
+       "o": [
+        "Tira o mistério e ensina os outros",
+        "Porque revelar truques é proibido por lei",
+        "Porque ninguém entenderia a explicação",
+        "Porque cansa explicar tudo a todo mundo"
+       ],
+       "c": 0,
+       "x": "O segredo mantém a admiração."
+      },
+      {
+       "id": "48-leis-parte-5-leis-2-lei-30-faca-suas-conquis-04",
+       "e": "Qual ideia de Castiglione volta na Lei 30?",
+       "o": [
+        "A virtù",
+        "O carpe diem",
+        "A razão de Estado",
+        "A sprezzatura"
+       ],
+       "c": 3,
+       "x": "É a arte de fazer o difícil parecer fácil."
+      }
+     ],
+     "dica": "Houdini e a sprezzatura: o difícil parece fácil, o truque fica guardado."
+    }
+   ]
+  },
+  {
+   "nome": "Parte 6 · Leis 31 a 36",
+   "assuntos": [
+    {
+     "nome": "Lei 31 · Controle as opções: faça os outros jogarem com as cartas que você dá",
+     "texto": [
+      "A melhor forma de enganar é dar ao outro a impressão de que ele escolhe livremente. A Lei 31 manda oferecer opções em que você ganha qualquer que seja a escolha.",
+      "Greene chama uma das formas de 'chifres do dilema': as duas saídas oferecidas são ruins para o outro e boas para você. Quem escolhe sente que decidiu, e por isso resiste menos.",
+      "O exemplo é Ivan, o Terrível, que em 1564 se retirou de Moscou e ameaçou abdicar. Diante da escolha entre o caos e a volta do czar, o povo pediu que voltasse, e ele voltou com poderes ainda maiores.",
+      "Para se defender: quando receber só duas opções, pergunte por que não há uma terceira."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-6-leis-3-lei-31-controle-as-opcoe-01",
+       "e": "Qual é a ideia da Lei 31?",
+       "o": [
+        "Deixar o outro escolher livremente entre todas as saídas",
+        "Nunca dar opções, para que ninguém possa recusar",
+        "Oferecer opções em que você ganha qualquer que seja a escolha",
+        "Escolher sempre pelo outro, abertamente e sem disfarce"
+       ],
+       "c": 2,
+       "x": "O outro sente que escolheu e resiste menos."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-31-controle-as-opcoe-02",
+       "e": "O que Greene chama de 'chifres do dilema'?",
+       "o": [
+        "Duas saídas boas para os dois lados",
+        "Um ataque ao adversário pelos dois lados",
+        "Um empate negociado entre os rivais",
+        "Duas saídas ruins para o outro e boas para você"
+       ],
+       "c": 3,
+       "x": "Qualquer escolha favorece quem montou as opções."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-31-controle-as-opcoe-03",
+       "e": "O que fez Ivan, o Terrível, em 1564?",
+       "o": [
+        "Abdicou de vez em favor do filho e se retirou num mosteiro",
+        "Declarou guerra à Polônia para unir o povo contra um inimigo",
+        "Mudou a capital para outra cidade para fugir dos nobres",
+        "Retirou-se de Moscou e ameaçou abdicar, voltando com mais poder"
+       ],
+       "c": 3,
+       "x": "O povo pediu sua volta, e ele voltou com poderes maiores."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-31-controle-as-opcoe-04",
+       "e": "Que pergunta ajuda a se defender dessa tática?",
+       "o": [
+        "Qual delas é a mais barata?",
+        "Por que não há uma terceira opção?",
+        "Quem escolheu antes de mim?",
+        "Quanto tempo eu tenho para pensar?"
+       ],
+       "c": 1,
+       "x": "Opções controladas escondem as alternativas reais."
+      }
+     ],
+     "dica": "Chifres do dilema: qualquer escolha é sua. Ivan, o Terrível, 1564."
+    },
+    {
+     "nome": "Lei 32 · Jogue com as fantasias das pessoas",
+     "texto": [
+      "A verdade costuma ser dura e desagradável. A Lei 32 diz que quem oferece uma fantasia, um sonho ou uma promessa de mudança atrai multidões, enquanto quem só traz a realidade é evitado.",
+      "O livro conta o caso de um alquimista que, no século 16, prometeu a Veneza fabricar ouro. A cidade em crise o recebeu como salvador, até a promessa se revelar vazia.",
+      "As fantasias mais fortes respondem às frustrações de cada época: riqueza rápida, saúde, aventura, romance. Elas funcionam melhor quando nunca chegam a ser postas à prova por completo.",
+      "Para se defender: quanto mais uma promessa responde exatamente ao que você deseja, mais ela merece ser verificada."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-6-leis-3-lei-32-jogue-com-as-fant-01",
+       "e": "Por que a fantasia atrai mais do que a verdade, segundo a Lei 32?",
+       "o": [
+        "A verdade costuma custar caro demais",
+        "Ninguém conhece a verdade por inteiro",
+        "A fantasia é sempre mais real que a verdade",
+        "A verdade costuma ser dura e desagradável"
+       ],
+       "c": 3,
+       "x": "Quem oferece um sonho atrai multidões."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-32-jogue-com-as-fant-02",
+       "e": "Que caso o livro conta para a Lei 32?",
+       "o": [
+        "Um general que prometeu a Roma vencer todas as guerras",
+        "Um banqueiro que prometeu a Londres juros altíssimos",
+        "Um profeta que anunciou a Florença o fim do mundo",
+        "Um alquimista que prometeu fabricar ouro para Veneza"
+       ],
+       "c": 3,
+       "x": "A cidade em crise o recebeu como salvador."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-32-jogue-com-as-fant-03",
+       "e": "Quando as fantasias funcionam melhor, segundo a lei?",
+       "o": [
+        "Quando nunca são postas à prova por completo",
+        "Quando são realizadas logo no começo",
+        "Quando são explicadas em todos os detalhes",
+        "Quando custam caro a quem acredita"
+       ],
+       "c": 0,
+       "x": "A promessa mantém o poder enquanto não é testada."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-32-jogue-com-as-fant-04",
+       "e": "Qual atitude o curso sugere diante de uma promessa perfeita demais?",
+       "o": [
+        "Verificá-la com mais cuidado",
+        "Aceitá-la logo, antes que acabe",
+        "Divulgá-la a amigos e parentes",
+        "Pagar adiantado para garantir"
+       ],
+       "c": 0,
+       "x": "Quanto mais encaixa no seu desejo, mais merece verificação."
+      }
+     ],
+     "dica": "Ouro para Veneza: a fantasia atrai mais que a verdade."
+    },
+    {
+     "nome": "Lei 33 · Descubra o ponto fraco de cada um",
+     "texto": [
+      "Toda pessoa tem um ponto fraco, uma brecha na armadura: uma insegurança, uma emoção que não controla, um prazer secreto ou a necessidade de ser reconhecida. A Lei 33 diz que, ao achá-lo, é possível influenciar a pessoa.",
+      "Greene sugere observar gestos e sinais involuntários, olhar para as carências que vêm da infância e prestar atenção aos contrastes: quem exibe muita coragem pode esconder medo.",
+      "Numa organização, também há um elo fraco: alguém que, sem estar no topo, influencia quem decide.",
+      "Para se defender: conheça os seus próprios pontos fracos, porque são exatamente eles que um manipulador procura."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-6-leis-3-lei-33-descubra-o-ponto-01",
+       "e": "Qual destes é um ponto fraco citado na Lei 33?",
+       "o": [
+        "A necessidade de ser reconhecido",
+        "A pontualidade nos compromissos",
+        "A boa memória para detalhes",
+        "A disciplina no trabalho"
+       ],
+       "c": 0,
+       "x": "Insegurança, emoção sem controle, prazer secreto e necessidade de reconhecimento são exemplos."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-33-descubra-o-ponto-02",
+       "e": "O que os contrastes revelam, segundo Greene?",
+       "o": [
+        "Quem fala pouco sempre sabe muito",
+        "Quem é rico é sempre feliz",
+        "Coragem exibida demais pode esconder medo",
+        "Quem é calmo é sempre fraco"
+       ],
+       "c": 2,
+       "x": "O traço exagerado pode encobrir o oposto."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-33-descubra-o-ponto-03",
+       "e": "O que é o 'elo fraco' numa organização?",
+       "o": [
+        "Alguém que, sem estar no topo, influencia quem decide",
+        "O funcionário mais novo, que ainda não conhece as regras",
+        "O setor com menos verba e menos gente da empresa",
+        "O líder mais fraco entre todos os que decidem"
+       ],
+       "c": 0,
+       "x": "Achar quem influencia o decisor abre caminho até ele."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-33-descubra-o-ponto-04",
+       "e": "Qual a melhor defesa contra essa tática, segundo o curso?",
+       "o": [
+        "Não ter amigos próximos",
+        "Esconder as emoções sempre",
+        "Mudar de emprego com frequência",
+        "Conhecer os próprios pontos fracos"
+       ],
+       "c": 3,
+       "x": "É justamente o que o manipulador procura."
+      }
+     ],
+     "dica": "Brecha na armadura: insegurança, emoção, prazer secreto, reconhecimento."
+    },
+    {
+     "nome": "Lei 34 · Seja nobre ao seu modo: aja como rei para ser tratado como rei",
+     "texto": [
+      "O modo como você se trata define como os outros vão tratá-lo. A Lei 34 diz que quem age com dignidade e confiança, como se merecesse respeito, acaba recebendo respeito.",
+      "O exemplo é Cristóvão Colombo. Sem dinheiro nem nobreza, ele exigiu dos reis da Espanha o título de almirante, o governo das terras descobertas e parte dos lucros. A ousadia do pedido convenceu a corte do seu valor.",
+      "Greene acrescenta a ideia de 'pedir alto': quem estabelece o próprio preço lá em cima é visto como valioso.",
+      "O limite é a arrogância: a nobreza deve parecer natural, não desprezo pelos outros. Para se defender, não deixe a postura de alguém substituir a prova do que ele sabe fazer."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-6-leis-3-lei-34-seja-nobre-ao-seu-01",
+       "e": "Segundo a Lei 34, o que define como os outros tratam você?",
+       "o": [
+        "O modo como você se trata",
+        "O seu salário",
+        "A sua família",
+        "O cargo que você ocupa"
+       ],
+       "c": 0,
+       "x": "Quem age com dignidade recebe respeito."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-34-seja-nobre-ao-seu-02",
+       "e": "Qual exemplo o livro usa para a Lei 34?",
+       "o": [
+        "Fernão de Magalhães",
+        "Vasco da Gama",
+        "Pedro Álvares Cabral",
+        "Cristóvão Colombo"
+       ],
+       "c": 3,
+       "x": "Colombo exigiu títulos e lucros aos reis da Espanha."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-34-seja-nobre-ao-seu-03",
+       "e": "O que Colombo exigiu dos reis da Espanha?",
+       "o": [
+        "Apenas um navio e a tripulação para a primeira viagem",
+        "Um castelo na Espanha e uma pensão para a família",
+        "O título de almirante, o governo das terras e parte dos lucros",
+        "Casar com uma princesa e entrar para a família real"
+       ],
+       "c": 2,
+       "x": "A ousadia do pedido convenceu a corte do seu valor."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-34-seja-nobre-ao-seu-04",
+       "e": "Qual limite da Lei 34 o curso aponta?",
+       "o": [
+        "Nunca pedir nada",
+        "Só agir assim com reis",
+        "Não cair na arrogância",
+        "Esconder a origem"
+       ],
+       "c": 2,
+       "x": "A nobreza deve parecer natural."
+      }
+     ],
+     "dica": "Colombo pediu título de almirante e parte dos lucros: aja como rei."
+    },
+    {
+     "nome": "Lei 35 · Domine a arte do momento certo",
+     "texto": [
+      "Nunca pareça apressado: a pressa denuncia falta de controle. A Lei 35 manda ser paciente quando é preciso esperar e rápido quando chega a hora, sabendo ler o espírito do tempo.",
+      "O exemplo é Joseph Fouché, que sobreviveu à Revolução Francesa, ao Terror, a Napoleão e à volta dos reis, mudando de lado sempre no momento certo.",
+      "Greene distingue o tempo longo, de espera paciente, do tempo forçado, em que você impõe o ritmo ao adversário, e do tempo final, em que se age com rapidez e decisão.",
+      "Para se defender: quem pressiona você a decidir já, sem motivo claro, está tentando controlar o seu tempo."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-6-leis-3-lei-35-domine-a-arte-do-01",
+       "e": "O que a pressa denuncia, segundo a Lei 35?",
+       "o": [
+        "Competência",
+        "Coragem",
+        "Honestidade",
+        "Falta de controle"
+       ],
+       "c": 3,
+       "x": "Nunca pareça apressado."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-35-domine-a-arte-do-02",
+       "e": "Qual figura o livro usa como mestre do momento certo?",
+       "o": [
+        "Robespierre",
+        "Danton",
+        "Marat",
+        "Joseph Fouché"
+       ],
+       "c": 3,
+       "x": "Ele sobreviveu a vários regimes mudando de lado na hora certa."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-35-domine-a-arte-do-03",
+       "e": "Como deve ser a ação no 'tempo final', segundo Greene?",
+       "o": [
+        "Lenta e cautelosa",
+        "Adiada ao máximo",
+        "Rápida e decidida",
+        "Feita por outra pessoa"
+       ],
+       "c": 2,
+       "x": "Depois da espera, a ação deve ser rápida."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-35-domine-a-arte-do-04",
+       "e": "Qual sinal o curso aponta de que alguém quer controlar o seu tempo?",
+       "o": [
+        "Um prazo combinado com antecedência",
+        "Um pedido de opinião",
+        "Uma reunião marcada",
+        "Pressão para decidir já, sem motivo claro"
+       ],
+       "c": 3,
+       "x": "A urgência artificial é uma tática."
+      }
+     ],
+     "dica": "Fouché atravessou todos os regimes: paciência, depois rapidez."
+    },
+    {
+     "nome": "Lei 36 · Despreze o que não pode ter: ignorar é a melhor vingança",
+     "texto": [
+      "Dar atenção a um problema pequeno aumenta seu tamanho, e reconhecer um rival menor dá importância a ele. A Lei 36 diz que, muitas vezes, a melhor resposta é o desprezo.",
+      "O livro cita a expedição americana enviada em 1916 atrás do revolucionário mexicano Pancho Villa. A perseguição fracassou e só aumentou a fama de Villa.",
+      "Quando algo está fora do seu alcance, mostrar desdém por ele protege a imagem. Correr atrás e falhar revela fraqueza.",
+      "Para se defender: separe o que precisa de resposta do que só quer provocar; nem toda provocação merece atenção."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-6-leis-3-lei-36-despreze-o-que-na-01",
+       "e": "Qual é a melhor resposta a um rival pequeno, segundo a Lei 36?",
+       "o": [
+        "O desprezo",
+        "O ataque imediato",
+        "Um processo judicial",
+        "Uma aliança"
+       ],
+       "c": 0,
+       "x": "Reconhecer o rival dá importância a ele."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-36-despreze-o-que-na-02",
+       "e": "Que exemplo o livro usa para a Lei 36?",
+       "o": [
+        "A caça a Napoleão depois da fuga de Elba",
+        "A perseguição do Congresso a Bertolt Brecht",
+        "A expedição americana de 1916 atrás de Pancho Villa",
+        "A prisão de Fouquet depois da festa de Vaux"
+       ],
+       "c": 2,
+       "x": "A perseguição fracassou e aumentou a fama de Villa."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-36-despreze-o-que-na-03",
+       "e": "O que acontece quando se corre atrás de algo e se falha, segundo a lei?",
+       "o": [
+        "Ganha-se respeito pelo esforço",
+        "A falha revela fraqueza",
+        "Ninguém percebe",
+        "O rival desiste"
+       ],
+       "c": 1,
+       "x": "Mostrar desdém protege a imagem."
+      },
+      {
+       "id": "48-leis-parte-6-leis-3-lei-36-despreze-o-que-na-04",
+       "e": "O que dar atenção a um problema pequeno provoca, segundo a lei?",
+       "o": [
+        "Aumenta seu tamanho",
+        "Resolve-o de vez",
+        "Não tem efeito",
+        "Diminui sua importância"
+       ],
+       "c": 0,
+       "x": "A atenção amplia o problema."
+      }
+     ],
+     "dica": "Pancho Villa ficou famoso com a perseguição: ignorar é a melhor vingança."
+    }
+   ]
+  },
+  {
+   "nome": "Parte 7 · Leis 37 a 42",
+   "assuntos": [
+    {
+     "nome": "Lei 37 · Crie espetáculos irresistíveis",
+     "texto": [
+      "Imagens e símbolos atingem as emoções mais rápido do que palavras e argumentos. A Lei 37 manda usar espetáculos, cerimônias e símbolos para cercar sua imagem de grandeza.",
+      "O exemplo é Luís XIV, que adotou o Sol como símbolo, vivia cercado de rituais em Versalhes e chegou a dançar em balés no papel de Apolo. A imagem do Rei Sol dizia mais do que qualquer discurso.",
+      "Um símbolo forte resume uma ideia complexa e é lembrado por todos. Um espetáculo também desvia a atenção de questões incômodas.",
+      "Para se defender: pergunte o que o espetáculo está deixando de mostrar."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-7-leis-3-lei-37-crie-espetaculos-01",
+       "e": "Por que a Lei 37 prefere imagens a argumentos?",
+       "o": [
+        "Imagens são mais baratas",
+        "Argumentos são proibidos",
+        "Imagens atingem as emoções mais rápido",
+        "Imagens não podem ser contestadas"
+       ],
+       "c": 2,
+       "x": "Símbolos e espetáculos falam direto às emoções."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-37-crie-espetaculos-02",
+       "e": "Que símbolo Luís XIV adotou?",
+       "o": [
+        "O Sol",
+        "A águia",
+        "O leão",
+        "A flor-de-lis apenas"
+       ],
+       "c": 0,
+       "x": "Ele ficou conhecido como o Rei Sol."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-37-crie-espetaculos-03",
+       "e": "Que papel Luís XIV dançou em balés da corte?",
+       "o": [
+        "Apolo",
+        "Júpiter",
+        "Marte",
+        "Hércules"
+       ],
+       "c": 0,
+       "x": "A imagem divina reforçava o seu poder."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-37-crie-espetaculos-04",
+       "e": "Que pergunta ajuda a se defender de um espetáculo, segundo o curso?",
+       "o": [
+        "Quanto custou para montar?",
+        "Quem foi convidado para ver?",
+        "O que ele está deixando de mostrar?",
+        "Quanto tempo ele vai durar ao todo?"
+       ],
+       "c": 2,
+       "x": "O espetáculo também serve para desviar a atenção."
+      }
+     ],
+     "dica": "Rei Sol dançando de Apolo: imagem vale mais que discurso."
+    },
+    {
+     "nome": "Lei 38 · Pense como quiser, mas comporte-se como os outros",
+     "texto": [
+      "Exibir ideias e valores contrários aos do grupo desperta desconfiança e hostilidade. A Lei 38 diz para guardar as ideias pouco convencionais para os amigos de confiança e, em público, seguir os costumes.",
+      "Quem ostenta a própria originalidade parece se achar superior, e os outros reagem tentando derrubá-lo.",
+      "As mudanças de pensamento, quando necessárias, são introduzidas aos poucos e com cuidado, sem chocar o grupo. A ideia combina com a Lei 45, sobre reformar gradualmente.",
+      "Para se defender: aparências convencionais podem esconder ideias muito diferentes; não julgue alguém só pela conformidade aparente."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-7-leis-3-lei-38-pense-como-quiser-01",
+       "e": "O que a Lei 38 aconselha fazer com ideias pouco convencionais?",
+       "o": [
+        "Exibi-las em público para atrair seguidores e chamar atenção",
+        "Guardá-las para amigos de confiança e seguir os costumes em público",
+        "Abandoná-las de vez para não ter problemas com o grupo",
+        "Escrevê-las em jornais para que todos possam debatê-las"
+       ],
+       "c": 1,
+       "x": "Ostentar a diferença desperta hostilidade."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-38-pense-como-quiser-02",
+       "e": "Como o grupo reage a quem ostenta originalidade, segundo a lei?",
+       "o": [
+        "Passa a imitá-lo e o segue como exemplo",
+        "Ignora-o até que ele desista da ideia",
+        "Tenta derrubá-lo, por achá-lo arrogante",
+        "Promove-o a líder pela coragem que mostrou"
+       ],
+       "c": 2,
+       "x": "A ostentação parece arrogância."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-38-pense-como-quiser-03",
+       "e": "Com qual outra lei a Lei 38 combina?",
+       "o": [
+        "A Lei 15, sobre aniquilar o inimigo",
+        "A Lei 6, sobre chamar atenção",
+        "A Lei 45, sobre reformar gradualmente",
+        "A Lei 28, sobre ousadia"
+       ],
+       "c": 2,
+       "x": "As mudanças devem vir aos poucos, sem chocar."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-38-pense-como-quiser-04",
+       "e": "Que alerta o curso tira da Lei 38?",
+       "o": [
+        "No fundo, todos pensam exatamente igual",
+        "Quem segue os costumes não pensa por si",
+        "A aparência comum pode esconder ideias diferentes",
+        "Ideias diferentes são sempre perigosas"
+       ],
+       "c": 2,
+       "x": "Não julgue alguém só pela conformidade aparente."
+      }
+     ],
+     "dica": "Pense como quiser, vista-se como todos."
+    },
+    {
+     "nome": "Lei 39 · Agite as águas para pegar o peixe",
+     "texto": [
+      "A raiva e a emoção atrapalham o raciocínio. A Lei 39 diz que quem mantém a calma enquanto provoca o adversário ganha vantagem: o outro, irritado, age sem pensar e se expõe.",
+      "Greene recomenda nunca mostrar a própria irritação, que revela fraqueza, e estudar o que tira o adversário do sério.",
+      "A provocação calculada pode levar o rival a cometer um erro em público, que depois pesa contra ele.",
+      "Para se defender: quando perceber que alguém está tentando irritar você, adie a resposta. A pausa desmonta a tática."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-7-leis-3-lei-39-agite-as-aguas-pa-01",
+       "e": "Por que irritar o adversário dá vantagem, segundo a Lei 39?",
+       "o": [
+        "Irritado, ele age sem pensar e se expõe",
+        "Irritado, ele desiste da disputa",
+        "Irritado, ele pede desculpas e recua",
+        "Irritado, ele fica mais esperto e atento"
+       ],
+       "c": 0,
+       "x": "A emoção atrapalha o raciocínio."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-39-agite-as-aguas-pa-02",
+       "e": "O que a própria irritação revela, segundo Greene?",
+       "o": [
+        "Força",
+        "Sinceridade",
+        "Fraqueza",
+        "Liderança"
+       ],
+       "c": 2,
+       "x": "Por isso ele manda nunca mostrar a sua."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-39-agite-as-aguas-pa-03",
+       "e": "Qual defesa o curso sugere quando alguém tenta irritar você?",
+       "o": [
+        "Responder na hora com força",
+        "Revidar em público",
+        "Adiar a resposta",
+        "Ir embora para sempre"
+       ],
+       "c": 2,
+       "x": "A pausa desmonta a provocação."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-39-agite-as-aguas-pa-04",
+       "e": "Que estudo a Lei 39 recomenda sobre o adversário?",
+       "o": [
+        "O que o tira do sério",
+        "Quanto ele ganha",
+        "Onde ele mora",
+        "Quem são os pais dele"
+       ],
+       "c": 0,
+       "x": "Conhecendo os gatilhos, a provocação fica precisa."
+      }
+     ],
+     "dica": "Calmo provoca, irritado erra. Adie a resposta à provocação."
+    },
+    {
+     "nome": "Lei 40 · Despreze o que é de graça",
+     "texto": [
+      "O que é oferecido de graça costuma esconder um custo: uma dívida, uma obrigação ou uma armadilha. A Lei 40 manda pagar o preço justo e manter-se livre de favores.",
+      "Pagar o preço cheio também evita gratidão forçada e chantagem futura. Quem aceita tudo de graça acaba preso a quem deu.",
+      "Greene vê a generosidade bem usada como sinal de poder: quem pode dar sem esperar retorno imediato mostra força e ganha boa vontade.",
+      "Para se defender: diante de uma oferta grátis, pergunte o que estão esperando de você depois."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-7-leis-3-lei-40-despreze-o-que-e-01",
+       "e": "O que a oferta grátis costuma esconder, segundo a Lei 40?",
+       "o": [
+        "Nada além de pura generosidade",
+        "Um custo, como uma dívida ou obrigação",
+        "Um produto melhor que o pago",
+        "Um presente de luxo sem condições"
+       ],
+       "c": 1,
+       "x": "O grátis cria obrigações."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-40-despreze-o-que-e-02",
+       "e": "Qual a vantagem de pagar o preço cheio?",
+       "o": [
+        "Ficar mais pobre e mais humilde",
+        "Ganhar descontos maiores depois",
+        "Evitar gratidão forçada e chantagem futura",
+        "Impressionar o vendedor com o gesto"
+       ],
+       "c": 2,
+       "x": "Quem aceita tudo de graça fica preso a quem deu."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-40-despreze-o-que-e-03",
+       "e": "Como Greene vê a generosidade bem usada?",
+       "o": [
+        "Como fraqueza",
+        "Como sinal de poder",
+        "Como ingenuidade",
+        "Como desperdício"
+       ],
+       "c": 1,
+       "x": "Dar sem esperar retorno imediato mostra força."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-40-despreze-o-que-e-04",
+       "e": "Que pergunta ajuda a se defender de uma oferta grátis?",
+       "o": [
+        "Quanto isso vale no mercado?",
+        "Quem mais já ganhou isso?",
+        "Até quando a oferta vale?",
+        "O que vão esperar de mim depois?"
+       ],
+       "c": 3,
+       "x": "O custo do grátis aparece depois."
+      }
+     ],
+     "dica": "Grátis sai caro: pague o preço cheio e fique livre."
+    },
+    {
+     "nome": "Lei 41 · Evite ocupar o lugar de um grande homem",
+     "texto": [
+      "Quem sucede uma figura marcante é sempre comparado a ela e dificilmente se destaca. A Lei 41 manda criar um caminho próprio, diferente do antecessor, em vez de tentar repeti-lo.",
+      "O exemplo é Alexandre, o Grande, filho de Filipe II da Macedônia. Ainda jovem, reclamava que o pai não deixaria nada para ele conquistar. Em vez de manter o reino herdado, buscou conquistas muito maiores e criou a própria glória.",
+      "Mudar de estilo, de projeto ou até de lugar ajuda a sair da sombra do antecessor.",
+      "Para se defender: se você assumir o lugar de alguém muito admirado, não tente imitá-lo; mostre logo o que é diferente em você."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-7-leis-3-lei-41-evite-ocupar-o-lu-01",
+       "e": "Qual é o problema de suceder uma figura marcante, segundo a Lei 41?",
+       "o": [
+        "Ser sempre comparado a ela",
+        "Herdar as dívidas dela",
+        "Perder os amigos antigos",
+        "Ter pouco trabalho a fazer"
+       ],
+       "c": 0,
+       "x": "A comparação impede o sucessor de se destacar."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-41-evite-ocupar-o-lu-02",
+       "e": "Quem o livro usa como exemplo da Lei 41?",
+       "o": [
+        "Júlio César",
+        "Luís XIV",
+        "Alexandre, o Grande",
+        "Napoleão"
+       ],
+       "c": 2,
+       "x": "Ele criou a própria glória em vez de repetir o pai."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-41-evite-ocupar-o-lu-03",
+       "e": "Quem era o pai de Alexandre?",
+       "o": [
+        "Dario III",
+        "Ciro, o Grande",
+        "Péricles",
+        "Filipe II da Macedônia"
+       ],
+       "c": 3,
+       "x": "Alexandre reclamava que o pai não deixaria nada para conquistar."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-41-evite-ocupar-o-lu-04",
+       "e": "Que conselho a lei dá ao sucessor?",
+       "o": [
+        "Imitar o antecessor em tudo para manter a confiança",
+        "Criar um caminho próprio, diferente do antecessor",
+        "Desfazer de uma vez tudo o que o antecessor fez",
+        "Recusar o cargo para não ser comparado a ninguém"
+       ],
+       "c": 1,
+       "x": "Mudar de estilo ajuda a sair da sombra."
+      }
+     ],
+     "dica": "Alexandre não repetiu Filipe II: faça o seu próprio caminho."
+    },
+    {
+     "nome": "Lei 42 · Ataque o pastor e as ovelhas se dispersam",
+     "texto": [
+      "Em muitos grupos, os problemas vêm de uma pessoa só: um líder informal, alguém que agita ou que espalha o descontentamento. A Lei 42 diz que, ao isolar essa pessoa, o grupo se acalma.",
+      "Esperar que o problema se resolva sozinho, ou tentar negociar com todos ao mesmo tempo, costuma fortalecer o agitador.",
+      "O isolamento pode ser físico, social ou político: tirar a pessoa da posição de influência e cortar sua ligação com o grupo.",
+      "Para se defender: se você é o pastor de um grupo, saiba que os adversários vão mirar em você para desfazer o grupo inteiro."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-7-leis-3-lei-42-ataque-o-pastor-e-01",
+       "e": "Qual é a ideia central da Lei 42?",
+       "o": [
+        "Negociar com todos ao mesmo tempo",
+        "Esperar o problema passar",
+        "Isolar a pessoa que agita o grupo",
+        "Punir o grupo inteiro"
+       ],
+       "c": 2,
+       "x": "Sem o pastor, as ovelhas se dispersam."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-42-ataque-o-pastor-e-02",
+       "e": "O que costuma fortalecer o agitador, segundo a lei?",
+       "o": [
+        "Isolá-lo do grupo logo no começo",
+        "Tirá-lo da posição de influência",
+        "Esperar o problema se resolver sozinho",
+        "Cortar a ligação dele com o grupo"
+       ],
+       "c": 2,
+       "x": "A espera dá tempo para o descontentamento crescer."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-42-ataque-o-pastor-e-03",
+       "e": "Que formas de isolamento a lei menciona?",
+       "o": [
+        "Apenas a física",
+        "Física, social ou política",
+        "Apenas a financeira",
+        "Apenas a jurídica ou legal"
+       ],
+       "c": 1,
+       "x": "O objetivo é cortar a influência sobre o grupo."
+      },
+      {
+       "id": "48-leis-parte-7-leis-3-lei-42-ataque-o-pastor-e-04",
+       "e": "Que alerta o curso faz a quem lidera um grupo?",
+       "o": [
+        "Ninguém costuma atacar quem lidera um grupo",
+        "O grupo sempre protege o líder de qualquer ataque",
+        "Os adversários vão mirar no líder para desfazer o grupo",
+        "Os líderes nunca são isolados pelos adversários"
+       ],
+       "c": 2,
+       "x": "A lei também mostra onde você é vulnerável."
+      }
+     ],
+     "dica": "Isole o pastor e as ovelhas se dispersam."
+    }
+   ]
+  },
+  {
+   "nome": "Parte 8 · Leis 43 a 48",
+   "assuntos": [
+    {
+     "nome": "Lei 43 · Conquiste os corações e as mentes",
+     "texto": [
+      "A força cria resistência; a sedução cria aliados. A Lei 43 diz para trabalhar as emoções e os interesses das pessoas, para que elas queiram estar do seu lado.",
+      "Exemplo contrário: Maria Antonieta, rainha da França, ficou marcada pela imagem de indiferença ao sofrimento do povo e pela vida de luxo. Sem o apoio popular, acabou guilhotinada em 1793.",
+      "Greene recomenda conhecer o que move cada pessoa, falar à emoção e criar ligações com quem está na base, e não só com os poderosos.",
+      "Para se defender: diferencie quem conquista você com atitudes coerentes de quem só usa palavras emotivas."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-8-leis-4-lei-43-conquiste-os-cora-01",
+       "e": "Qual é a ideia da Lei 43?",
+       "o": [
+        "Usar a força e o medo para que todos obedeçam sem questionar",
+        "Trabalhar as emoções e interesses para que queiram estar do seu lado",
+        "Ignorar a opinião pública e decidir só com os conselheiros",
+        "Falar só com os poderosos, porque a base segue os líderes"
+       ],
+       "c": 1,
+       "x": "A força cria resistência; a sedução cria aliados."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-43-conquiste-os-cora-02",
+       "e": "Quem o livro usa como exemplo contrário da Lei 43?",
+       "o": [
+        "Maria Antonieta",
+        "Elizabeth I",
+        "Catarina de Médici",
+        "Wu Zetian"
+       ],
+       "c": 0,
+       "x": "A imagem de indiferença ao povo a deixou sem apoio."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-43-conquiste-os-cora-03",
+       "e": "Em que ano Maria Antonieta foi guilhotinada?",
+       "o": [
+        "1789",
+        "1799",
+        "1793",
+        "1815"
+       ],
+       "c": 2,
+       "x": "Sem apoio popular, foi executada em 1793."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-43-conquiste-os-cora-04",
+       "e": "Com quem a Lei 43 manda criar ligações, além dos poderosos?",
+       "o": [
+        "Só com estrangeiros",
+        "Só com inimigos",
+        "Só com a família",
+        "Com quem está na base"
+       ],
+       "c": 3,
+       "x": "O apoio da base sustenta o poder."
+      }
+     ],
+     "dica": "Maria Antonieta perdeu o povo e a cabeça (1793): conquiste corações."
+    },
+    {
+     "nome": "Lei 44 · Desarme e enfureça com o efeito espelho",
+     "texto": [
+      "Imitar o comportamento do outro, como um espelho, pode desarmar, seduzir ou irritar. A Lei 44 descreve como refletir alguém faz com que ele se veja e perca a iniciativa.",
+      "Greene descreve quatro efeitos. O neutralizador: imitar o adversário para que ele não consiga ler as suas intenções. O de Narciso: refletir os desejos do outro para seduzi-lo. O moral: dar ao outro o mesmo tratamento que ele deu, para ensinar uma lição. O alucinatório: criar uma cópia tão perfeita que o outro a toma pelo original.",
+      "O espelho incomoda porque obriga a pessoa a ver o próprio comportamento de fora.",
+      "Para se defender: se alguém repete os seus gestos, gostos e opiniões rápido demais, pode estar usando o efeito de Narciso."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-8-leis-4-lei-44-desarme-e-enfurec-01",
+       "e": "Quantos efeitos espelho Greene descreve na Lei 44?",
+       "o": [
+        "Quatro",
+        "Dois",
+        "Três",
+        "Cinco"
+       ],
+       "c": 0,
+       "x": "Neutralizador, de Narciso, moral e alucinatório."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-44-desarme-e-enfurec-02",
+       "e": "O que faz o efeito de Narciso?",
+       "o": [
+        "Reflete os desejos do outro para seduzi-lo",
+        "Devolve o mesmo tratamento para ensinar uma lição",
+        "Imita para esconder as intenções",
+        "Cria uma cópia tomada pelo original"
+       ],
+       "c": 0,
+       "x": "É o espelho da sedução."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-44-desarme-e-enfurec-03",
+       "e": "Qual efeito dá ao outro o mesmo tratamento que ele deu, para ensinar uma lição?",
+       "o": [
+        "O neutralizador",
+        "O moral",
+        "O de Narciso",
+        "O alucinatório"
+       ],
+       "c": 1,
+       "x": "Sentir o próprio comportamento na pele ensina."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-44-desarme-e-enfurec-04",
+       "e": "Por que o espelho incomoda?",
+       "o": [
+        "Porque imitar alguém é sempre uma ofensa grave",
+        "Porque custa caro copiar os gestos de outra pessoa",
+        "Porque a imitação é proibida em muitos lugares",
+        "Obriga a pessoa a ver o próprio comportamento de fora"
+       ],
+       "c": 3,
+       "x": "Ser imitado tira a iniciativa e expõe."
+      }
+     ],
+     "dica": "Quatro espelhos: neutralizador, Narciso, moral e alucinatório."
+    },
+    {
+     "nome": "Lei 45 · Pregue a mudança, mas não reforme demais de uma vez",
+     "texto": [
+      "As pessoas querem mudanças no discurso, mas resistem a elas na prática, porque os hábitos dão segurança. A Lei 45 manda reformar aos poucos e dar às novidades uma aparência de continuidade com o passado.",
+      "Exemplo contrário: Thomas Cromwell, ministro de Henrique VIII, conduziu mudanças rápidas e profundas na Igreja da Inglaterra, como o fechamento dos mosteiros. Acumulou inimigos e foi executado em 1540.",
+      "Usar símbolos e rituais antigos para apresentar ideias novas reduz a resistência.",
+      "Para se defender: quem promete mudar tudo de uma vez costuma enfrentar reação forte; avalie se a mudança proposta tem chance de se sustentar."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-8-leis-4-lei-45-pregue-a-mudanca-01",
+       "e": "Por que as pessoas resistem às mudanças na prática, segundo a Lei 45?",
+       "o": [
+        "Porque não querem mudança nenhuma",
+        "Porque os hábitos dão segurança",
+        "Porque as mudanças são caras",
+        "Porque não entendem o discurso"
+       ],
+       "c": 1,
+       "x": "No discurso querem mudança; na prática, resistem."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-45-pregue-a-mudanca-02",
+       "e": "Quem o livro usa como exemplo de reforma rápida demais?",
+       "o": [
+        "Oliver Cromwell",
+        "Thomas Cromwell",
+        "Thomas More",
+        "Francis Bacon"
+       ],
+       "c": 1,
+       "x": "O ministro de Henrique VIII foi executado em 1540."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-45-pregue-a-mudanca-03",
+       "e": "Qual mudança conduzida por Thomas Cromwell o curso cita?",
+       "o": [
+        "A criação do Parlamento",
+        "A fundação de Oxford",
+        "A conquista da Irlanda",
+        "O fechamento dos mosteiros"
+       ],
+       "c": 3,
+       "x": "As mudanças rápidas na Igreja acumularam inimigos."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-45-pregue-a-mudanca-04",
+       "e": "O que ajuda a reduzir a resistência a ideias novas?",
+       "o": [
+        "Anunciá-las todas de uma vez, com firmeza",
+        "Proibir as ideias antigas logo no começo",
+        "Mantê-las em segredo até estarem prontas",
+        "Apresentá-las com símbolos e rituais antigos"
+       ],
+       "c": 3,
+       "x": "A aparência de continuidade tranquiliza."
+      }
+     ],
+     "dica": "Thomas Cromwell mudou rápido demais e foi executado em 1540: devagar com a reforma."
+    },
+    {
+     "nome": "Lei 46 · Nunca pareça perfeito demais",
+     "texto": [
+      "Parecer melhor que os outros em tudo desperta inveja, e a inveja cria inimigos silenciosos. A Lei 46 manda mostrar de propósito alguns defeitos inofensivos e não ostentar o sucesso.",
+      "O exemplo é Cosimo de Médici, o banqueiro que dominou Florença no século 15. Apesar da riqueza e do poder, vivia de forma discreta, sem ostentar, e evitava despertar a inveja dos cidadãos.",
+      "Admitir um vício pequeno ou um erro sem importância torna a pessoa mais humana e acessível.",
+      "Para se defender: a inveja raramente se declara; ela aparece como críticas indiretas, falta de apoio ou pequenas sabotagens."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-8-leis-4-lei-46-nunca-pareca-perf-01",
+       "e": "O que parecer perfeito demais desperta, segundo a Lei 46?",
+       "o": [
+        "Admiração sem nenhum risco",
+        "Lealdade de todos à volta",
+        "Inveja e inimigos silenciosos",
+        "Indiferença dos colegas"
+       ],
+       "c": 2,
+       "x": "A inveja cria inimigos que não se declaram."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-46-nunca-pareca-perf-02",
+       "e": "Quem o livro usa como exemplo da Lei 46?",
+       "o": [
+        "César Bórgia",
+        "Luís XIV",
+        "Cosimo de Médici",
+        "Nicolas Fouquet"
+       ],
+       "c": 2,
+       "x": "Ele vivia de forma discreta apesar do poder."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-46-nunca-pareca-perf-03",
+       "e": "O que a lei manda mostrar de propósito?",
+       "o": [
+        "Alguns defeitos inofensivos",
+        "Todas as conquistas",
+        "Os segredos mais íntimos",
+        "As fraquezas graves"
+       ],
+       "c": 0,
+       "x": "Um vício pequeno torna a pessoa mais humana."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-46-nunca-pareca-perf-04",
+       "e": "Como a inveja costuma aparecer, segundo o curso?",
+       "o": [
+        "Em ataques abertos e declarados diante de todos",
+        "Em elogios sinceros e frequentes ao seu trabalho",
+        "Em críticas indiretas, falta de apoio e pequenas sabotagens",
+        "Em pedidos de ajuda e de conselhos sobre a carreira"
+       ],
+       "c": 2,
+       "x": "A inveja raramente se declara."
+      }
+     ],
+     "dica": "Cosimo de Médici, rico e discreto: um defeito pequeno afasta a inveja."
+    },
+    {
+     "nome": "Lei 47 · Não vá além do alvo; na vitória, saiba parar",
+     "texto": [
+      "O momento da vitória é perigoso: a euforia leva a avançar demais e a criar inimigos desnecessários. A Lei 47 manda saber quando parar e consolidar o que se ganhou.",
+      "O exemplo é Ciro, o Grande, fundador do Império Persa. Depois de muitas conquistas, decidiu atacar os masságetas. A rainha deles, Tômiris, o derrotou, e Ciro morreu na batalha, por volta de 530 a.C.",
+      "Greene recomenda não deixar o sucesso subir à cabeça e ter um objetivo definido, para reconhecer quando ele foi atingido.",
+      "Para se defender: depois de uma grande vitória, desconfie da vontade de 'aproveitar a onda' sem um novo plano."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-8-leis-4-lei-47-nao-va-alem-do-al-01",
+       "e": "Por que o momento da vitória é perigoso, segundo a Lei 47?",
+       "o": [
+        "Porque todos ficam com inveja",
+        "Porque o dinheiro acaba",
+        "A euforia leva a avançar demais",
+        "Porque os aliados vão embora"
+       ],
+       "c": 2,
+       "x": "Saber parar protege o que foi conquistado."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-47-nao-va-alem-do-al-02",
+       "e": "Quem o livro usa como exemplo da Lei 47?",
+       "o": [
+        "Alexandre, o Grande",
+        "Dario I",
+        "Xerxes",
+        "Ciro, o Grande"
+       ],
+       "c": 3,
+       "x": "Ciro avançou demais e morreu atacando os masságetas."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-47-nao-va-alem-do-al-03",
+       "e": "Quem derrotou Ciro, o Grande?",
+       "o": [
+        "Tômiris, rainha dos masságetas",
+        "Leônidas, rei de Esparta",
+        "Cleópatra, rainha do Egito",
+        "Boudica, rainha dos icenos"
+       ],
+       "c": 0,
+       "x": "Ciro morreu na batalha, por volta de 530 a.C."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-47-nao-va-alem-do-al-04",
+       "e": "Que conselho a lei dá para saber quando parar?",
+       "o": [
+        "Avançar enquanto houver forças",
+        "Ter um objetivo definido",
+        "Parar no primeiro obstáculo",
+        "Deixar os aliados decidirem"
+       ],
+       "c": 1,
+       "x": "Com um objetivo claro, você reconhece quando ele foi atingido."
+      }
+     ],
+     "dica": "Ciro foi além e Tômiris o derrotou: na vitória, pare."
+    },
+    {
+     "nome": "Lei 48 · Assuma a ausência de forma",
+     "texto": [
+      "Um plano rígido e visível dá ao adversário um alvo. A Lei 48, a última do livro, manda ser adaptável como a água, sem forma fixa, mudando conforme as circunstâncias.",
+      "O exemplo é a comparação entre Esparta e Atenas. Esparta, rígida e fechada, se tornou uma potência militar mas não se adaptou depois de vencer a guerra contra Atenas e entrou em declínio. Atenas, mais flexível, se reergueu como centro de comércio e de cultura.",
+      "Greene vê na falta de forma a forma mais alta de poder: quem não se prende a uma posição não pode ser atacado nela. Tudo muda, e quem se apega ao passado fica para trás.",
+      "Para se defender: não deixe a sua estratégia se tornar previsível; revise-a quando o ambiente mudar."
+     ],
+     "questoes": [
+      {
+       "id": "48-leis-parte-8-leis-4-lei-48-assuma-a-ausencia-01",
+       "e": "Qual é a imagem usada para a ausência de forma na Lei 48?",
+       "o": [
+        "A água",
+        "A rocha",
+        "A muralha",
+        "A montanha"
+       ],
+       "c": 0,
+       "x": "A água se adapta a qualquer recipiente."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-48-assuma-a-ausencia-02",
+       "e": "Que comparação histórica o livro usa para a Lei 48?",
+       "o": [
+        "Roma, rígida, e Cartago, flexível",
+        "Pérsia, rígida, e Grécia, flexível",
+        "Esparta, rígida, e Atenas, flexível",
+        "França, rígida, e Inglaterra, flexível"
+       ],
+       "c": 2,
+       "x": "Esparta não se adaptou; Atenas se reergueu."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-48-assuma-a-ausencia-03",
+       "e": "Por que um plano rígido e visível é perigoso, segundo a lei?",
+       "o": [
+        "Dá ao adversário um alvo",
+        "Custa caro demais manter",
+        "Ninguém da equipe entende",
+        "Cansa os aliados com regras"
+       ],
+       "c": 0,
+       "x": "Quem não tem forma fixa não pode ser atacado nela."
+      },
+      {
+       "id": "48-leis-parte-8-leis-4-lei-48-assuma-a-ausencia-04",
+       "e": "Como Greene vê a falta de forma?",
+       "o": [
+        "Como fraqueza",
+        "Como a forma mais alta de poder",
+        "Como falta de caráter",
+        "Como algo só para militares"
+       ],
+       "c": 1,
+       "x": "É a conclusão das 48 leis."
+      }
+     ],
+     "dica": "Seja água: Esparta rígida caiu, Atenas flexível se reergueu."
+    }
+   ]
+  }
+ ]
+}

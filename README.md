@@ -20,6 +20,7 @@ Para atualizar um concurso (apostila nova, mais questões, correções), edite o
 | RFB 2026 — Analista-Tributário da Receita Federal | Edital nº 1/2026 – RFB, de 18/12/2026 (FGV) | 273 + 31 de lei seca (13 artigos do CTN e da CF), múltipla escolha (5 alternativas) | `fontes/rfb-analista/` e `fontes/_comum_rfb/` |
 | RFB 2026 — Auditor-Fiscal da Receita Federal | Edital nº 1/2026 – RFB, de 18/12/2026 (FGV) | 337 + 31 de lei seca (13 artigos do CTN e da CF), múltipla escolha (5 alternativas) | `fontes/rfb-auditor/` e `fontes/_comum_rfb/` |
 | O Jogo da Vida 1925 — Florence Scovel Shinn | Livro *The Game of Life and How to Play It* (1925, domínio público, Project Gutenberg nº 74878) | 120, múltipla escolha (4 alternativas), 10 capítulos e 30 afirmações para decorar | `fontes/jogo-da-vida/` |
+| As 48 Leis do Poder 1998 — Robert Greene | Livro *The 48 Laws of Power* (1998; edição brasileira da Rocco), com resumos próprios | 192, múltipla escolha (4 alternativas), 48 leis em 8 partes | `fontes/48-leis/` |
 
 Os pacotes gerados a partir de um edital ou apostila ficam com a fonte editável em `fontes/<concurso>/`. O passo a passo completo para criar ou atualizar um concurso está em [`CLAUDE.md`](CLAUDE.md): é o roteiro que o Claude segue no app de computador ou no Claude Code.
 
